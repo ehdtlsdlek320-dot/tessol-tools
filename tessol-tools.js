@@ -667,6 +667,9 @@ var IND=[['pharma','제약·바이오'],['hospital','병원·혈액원·검사�
 function css(){if(document.getElementById('tt-pfnav-css'))return;var s=document.createElement('style');s.id='tt-pfnav-css';
 s.textContent='.tt-pf1>.menu__link{text-decoration:none}'
 +'.mega--ind .mega__col--product+.mega__col--product{border-left:1px solid rgba(0,0,0,.08)}'+'.mega--ind .mega__heading.tt-blank{visibility:hidden}'
++'.gnb-wrap .mega--products.mega--ind .mega__col--product a.mega__item:is(.is-current,.is-active):not(.tt-cur):not(:hover):not(:focus-visible){background:transparent;color:#5e5e5e;border-color:transparent}'+'.mega--ind a.mega__item:is(.is-current,.is-active):not(.tt-cur):not(:hover):not(:focus-visible) .mega__chevron--on{display:none}'+'.mega--ind a.mega__item:is(.is-current,.is-active):not(.tt-cur):not(:hover):not(:focus-visible) .mega__chevron--off{display:block}'
++'.gnb-wrap .mega--products.mega--ind .mega__col--product a.mega__item.tt-cur{background:#154670;color:#fff;border-color:transparent}.mega--ind a.mega__item.tt-cur .mega__chevron--on{display:block}.mega--ind a.mega__item.tt-cur .mega__chevron--off{display:none}'
++'.mega--products.mega--ind,.mega--products.mega--ind .mega__inner.container,.mega--products.mega--ind .mega__inner{height:auto!important;min-height:0!important;max-height:none!important}.mega--products.mega--ind .mega__col,.mega--ind .tt-ind-side{height:auto!important;min-height:0!important}.mega--ind .mega__col--product{padding-bottom:24px}'
 +'.tt-ind-side{box-sizing:border-box;min-width:0;overflow:hidden;white-space:normal;word-break:keep-all;background:#fff;padding:40px 32px;display:flex;flex-direction:column;justify-content:center;gap:12px}'
 +'.tt-ind-side .tt-ind-k{font-size:12px;font-weight:600;letter-spacing:.08em;color:#2070b6;margin:0}'
 +'.tt-ind-side .tt-ind-t{font-size:26px;font-weight:700;color:#131313;margin:0;line-height:1.3}'
@@ -682,9 +685,10 @@ return '<div class="mega mega--products mega--ind" hidden aria-hidden="true" ine
 +'<div class="mega__col mega__col--product"><p class="mega__heading tt-blank" aria-hidden="true">'+LT+'</p><ul class="mega__list" role="list">'+b+'</ul></div>'
 +'<div class="tt-ind-side"><p class="tt-ind-k">SOLUTIONS BY INDUSTRY</p><p class="tt-ind-t">'+LT+'</p><p class="tt-ind-d">분야와 용도를 차례로 고르시면 사양과 관련 규정에 맞는 제품을 안내해 드립니다.</p><a class="tt-ind-b" href="'+U+'">전체 분야 보기</a></div>'
 +'</div></div>'}
+function cur(m){var ind='';if(location.pathname===U){var g=(location.search.match(/[?&]q=([^&]*)/)||[])[1];if(g)ind=decodeURIComponent(g).split('.')[0]}m.querySelectorAll('.mega__item').forEach(function(a){var on=!!ind&&a.getAttribute('href')===q(ind);a.classList.toggle('tt-cur',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
 function hide(o){o.classList.remove('is-open');var om=o.querySelector(':scope>.mega');if(om){om.hidden=true;om.setAttribute('aria-hidden','true');om.setAttribute('inert','')}var b=o.querySelector(':scope>.menu__link');if(b)b.setAttribute('aria-expanded','false')}
 function bind(it){var m=it.querySelector('.mega--ind'),tm;
-function open(){clearTimeout(tm);it.parentNode.querySelectorAll(':scope>.menu__item.is-open').forEach(function(o){if(o!==it)hide(o)});
+function open(){clearTimeout(tm);cur(m);it.parentNode.querySelectorAll(':scope>.menu__item.is-open').forEach(function(o){if(o!==it)hide(o)});
 it.classList.add('is-open');m.hidden=false;m.setAttribute('aria-hidden','false');m.removeAttribute('inert');it.querySelector('.menu__link').setAttribute('aria-expanded','true')}
 function close(){clearTimeout(tm);tm=setTimeout(function(){hide(it)},120)}
 it.addEventListener('mouseenter',open);it.addEventListener('mouseleave',close);it.addEventListener('focusin',open);it.addEventListener('focusout',function(e){if(!it.contains(e.relatedTarget))close()});
