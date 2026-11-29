@@ -598,6 +598,23 @@
     var s = document.createElement('style'); s.id = 'tt-fq-css'; var X = '.editorjs-content .tessol-faq ', Y = '.editorjs-content ul.t-lc';
     /* '함께 볼 글' 둥근 카드도 가로줄 목록으로 */
     s.textContent = '.editorjs-content .tessol-faq{padding-bottom:0!important}' + Y + '{gap:0!important;grid-template-columns:1fr!important;border-top:1px solid #d6dce1}' + Y + '>li{border-radius:0!important}' + Y + ' a.t-card{border:0!important;border-bottom:1px solid #d6dce1!important;border-radius:0!important;background:none!important;box-shadow:none!important;padding:16px 0!important}' + Y + ' a.t-card .t-bd{padding:0!important}' + Y + '>li{margin:0!important}' + Y + ' a.t-card .t-th:empty,' + Y + ' a.t-card .t-ds:empty{display:none!important}';
+    /* 밸 게시판 본문 블록을 교정 게시판과 같은 담백한 모양으로: 사진 테두리 안 빈 띠 제거, 제품 소개 회색 둥근 상자·잘림 제거, 견적 안내 남색 둥근 상자·TESSOL 글자 제거, 모바일 좌우 여백 3중 겹침 정리 */
+    if (/^\/val\//.test(location.pathname)) { var V = '.val-story__content .editorjs-content--sections ';
+      s.textContent += V + '.image-tool__image img{margin:0!important}'
+        + V + '.tessol-callout{gap:32px!important;padding:28px 0!important;border:0!important;border-top:2px solid #0e1a24!important;border-bottom:1px solid #d6dce1!important;border-radius:0!important;background:none!important;color:#0e1a24!important;max-width:min(840px,100%)!important;box-shadow:none!important}'
+        + V + '.tessol-callout::before,' + V + '.tessol-callout::after{content:none!important;display:none!important}'
+        + V + '.tessol-callout .tessol-callout__text{color:#0e1a24!important;font-size:18px!important;font-weight:500!important;line-height:1.7!important;max-width:576px!important}'
+        + V + 'a.tessol-callout__cta{background:#154670!important;color:#fff!important;border-radius:4px!important;box-shadow:none!important}'
+        + V + '.tessol-mixed{gap:32px!important;grid-template-columns:200px minmax(0,1fr)!important;align-items:center!important;padding:28px 0!important;border-top:1px solid #d6dce1!important;max-width:min(840px,100%)!important}'
+        + V + '.tessol-mixed__media{order:0!important;width:200px!important;height:200px!important;max-width:200px!important;aspect-ratio:auto!important;border-radius:0!important;background:#fff!important;overflow:hidden}'
+        + V + '.tessol-mixed__media img{margin:0!important;width:100%!important;height:100%!important;object-fit:contain!important;aspect-ratio:auto!important;border-radius:0!important}'
+        + V + '.tessol-mixed__title{margin:0 0 8px!important;font-size:20px!important;font-weight:700!important;line-height:1.4!important}'
+        + V + '.tessol-mixed__text{margin:0 0 16px!important;color:#4a5560!important;font-size:16px!important;line-height:1.7!important}'
+        + V + 'a.tessol-mixed__cta{border-radius:4px!important;box-shadow:none!important}'
+        + '@media (max-width:767px){section.val-page-body{padding-left:0!important;padding-right:0!important}.val-page-body__inner{padding-left:24px!important;padding-right:24px!important}' + V + '.tessol-section>.container{padding-left:0!important;padding-right:0!important}'
+        + V + '.tessol-callout{display:block!important}' + V + '.tessol-callout .tessol-callout__text{margin:0 0 16px!important}'
+        + V + '.tessol-mixed{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}' + V + '.tessol-mixed__media{width:140px!important;height:140px!important;max-width:140px!important}' + V + '.tessol-mixed__title{font-size:17px!important}' + V + '.tessol-mixed__text{font-size:15px!important}}';
+    }
     if (/^\/val\//.test(location.pathname)) s.textContent += X + 'ul.faq{margin:0!important;padding:0!important;list-style:none!important;border-top:2px solid #0e1a24!important}'
       + X + 'li.faq-item,' + X + 'li.faq-item:hover,' + X + 'li.faq-item:has(a.faq-title.active){margin:0!important;padding:0!important;list-style:none!important;border:0!important;border-bottom:1px solid #d6dce1!important;border-radius:0!important;background:none!important;box-shadow:none!important;transform:none!important}'
       + X + '.faq-item__inner{display:block!important;margin:0!important;padding:0!important}'
@@ -609,12 +626,52 @@
       + X + '.faq-item__answer{margin:0!important;padding:0!important;font-size:16px!important;line-height:1.75!important;color:#1f2933!important}';
     document.head.appendChild(s);
   }
+  /* 교정·밸 게시판 '함께 볼 글': 사이트 공통 카드(큰 사진·둥근 카드·제품 사진·&quot; 노출) 대신 작은 썸네일+제목·요약 가로줄 목록(2026-11-29) */
+  function rlcss() {
+    if (document.getElementById('tt-rl-css')) return;
+    var s = document.createElement('style'); s.id = 'tt-rl-css';
+    s.textContent = 'ul.tt-rl{display:block!important;list-style:none!important;margin:24px 0 0!important;padding:0!important;max-width:none!important;border-top:1px solid #d6dce1}'
+      + 'ul.tt-rl>li{display:block!important;list-style:none!important;margin:0!important;padding:0!important;border-bottom:1px solid #d6dce1}ul.tt-rl>li:last-child{border-bottom:0!important}ul.tt-rl>li::before,ul.tt-rl>li::marker{content:none!important;display:none!important}'
+      + 'a.tt-rc{display:flex!important;align-items:center!important;gap:24px!important;margin:0!important;padding:20px 0!important;color:inherit!important;text-decoration:none!important;border:0!important;background:none!important}'
+      + '.tt-rc .tt-rc__th{flex:0 0 192px;aspect-ratio:3/2;overflow:hidden;background:#eef2f6}.tt-rc .tt-rc__th{display:block!important;margin:0!important;padding:0!important;line-height:0}.tt-rc .tt-rc__th img{display:block!important;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;object-fit:cover!important;aspect-ratio:auto!important}.tt-rc .tt-rc__th:empty{display:none}'
+      + '.tt-rc .tt-rc__bd{min-width:0;display:flex;flex-direction:column;gap:6px}'
+      + '.tt-rc .tt-rc__tt{font-size:17px;font-weight:700;line-height:1.45;letter-spacing:-.02em;color:#0e1a24;word-break:keep-all}'
+      + '.tt-rc .tt-rc__ds{font-size:15px;line-height:1.65;color:#5a6672;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}.tt-rc .tt-rc__ds:empty{display:none}'
+      + 'a.tt-rc:hover .tt-rc__tt{text-decoration:underline;text-underline-offset:3px}'
+      + '@media (max-width:599px){a.tt-rc{gap:16px!important;padding:18px 0!important;align-items:flex-start!important}.tt-rc .tt-rc__th{flex-basis:104px}.tt-rc .tt-rc__tt{font-size:16px}.tt-rc .tt-rc__ds{font-size:14px;line-height:1.6}}';
+    document.head.appendChild(s);
+  }
+  function dec(t) { var a = document.createElement('textarea'); for (var i = 0; i < 3 && /&(quot|amp|#39|lt|gt|nbsp);/.test(t); i++) { a.innerHTML = t; t = a.value; } return t.replace(/\s+/g, ' ').trim(); }
+  function relList(root, n) {
+    var RX = /^\/(?!\/)[^\s]*\/view\/\d+/, lists = root.querySelectorAll('ul:not(.tt-rl)'), hit = 0;
+    Array.prototype.forEach.call(lists, function (ul) {
+      var li = Array.prototype.filter.call(ul.children, function (x) { return x.tagName === 'LI'; });
+      if (!li.length || !li.every(function (x) { var a = x.querySelectorAll('a'); return a.length === 1 && RX.test((a[0].getAttribute('href') || '').replace(/^https?:\/\/(www\.)?tessol\.com/, '')); })) return;
+      hit = 1; rlcss(); ul.className = 'tt-rl'; ul.setAttribute('data-lc', '');
+      li.forEach(function (x) {
+        var a0 = x.querySelector('a'), href = a0.getAttribute('href'), tt = txt(a0.querySelector('.t-tt') || a0);
+        x.className = ''; var a = document.createElement('a'); a.className = 'tt-rc'; a.href = href;
+        a.innerHTML = '<span class="tt-rc__th"></span><span class="tt-rc__bd"><span class="tt-rc__tt"></span><span class="tt-rc__ds"></span></span>';
+        a.querySelector('.tt-rc__tt').textContent = tt; x.innerHTML = ''; x.appendChild(a);
+        var key = 'ttrc1:' + a.href.split('#')[0], c = null; try { c = JSON.parse(sessionStorage.getItem(key)); } catch (e) {}
+        function fill(c) { if (c.i) { var im = new Image(); im.alt = ''; im.decoding = 'async'; im.src = c.i; a.querySelector('.tt-rc__th').appendChild(im); } a.querySelector('.tt-rc__ds').textContent = c.d || ''; }
+        if (c) return fill(c);
+        fetch(a.href.split('#')[0], { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
+          var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; };
+          c = { i: g('meta[property="og:image"]'), d: dec(g('meta[property="og:description"]') || g('meta[name="description"]')) };
+          try { sessionStorage.setItem(key, JSON.stringify(c)); } catch (e) {} fill(c);
+        }).catch(function () {});
+      });
+    });
+    if (!hit && (n || 0) < 12) setTimeout(function () { relList(root, (n || 0) + 1); }, 400);
+  }
   var WHO = { '한동엽': 'hanD', '서상덕': 'seoS', '전일남': 'jeon', '설대환': 'seol', '양도현': 'yang', '박소현': 'park', '장지훈': 'jang', '한승우': 'han', '김동신': 'kimM', '정광호': 'jung', '이종승': 'lee' };
   /* 교정·밸 게시판 글: 본문 끝 '작성 … · 편집 … · 게시 …' 문단을 작성·편집·감수 상자로 바꿔 표시(2026-11-29) */
   function board(path) {
     var root = document.querySelector('.editorjs-content--sections') || document.querySelector('.editorjs-content'); if (!root) return 0;
     var ps = root.querySelectorAll('p'), ap = null, mm;
     for (var i = ps.length - 1; i >= 0; i--) { if (/^작성\s/.test(txt(ps[i]))) { ap = ps[i]; break; } }
+    relList(root);
     var rk = /^\/cal\//.test(path) ? 'seol' : 'yang', k = '', ed = 'park', dt = '';
     if (ap) {
       var t = txt(ap);
@@ -907,3 +964,23 @@ document.addEventListener("mouseover",function(e){var a=e.target&&e.target.close
 var c=".cal-solution__card--wide:not(.cal-solution__card--dark) .cal-solution__card-media[data-t-photo]{filter:brightness(.48)}.cal-solution__card--wide:not(.cal-solution__card--dark) :is(.cal-solution__card-body,.cal-solution__card-title,.cal-solution__card-text){color:#fff!important;-webkit-text-fill-color:#fff!important}.cal-quick__card{padding-left:18px!important;padding-right:18px!important;box-sizing:border-box}.cal-quick__card-text{white-space:normal!important;word-break:keep-all}";
 function add(){if(document.getElementById("tt-phfix-css"))return;var s=document.createElement("style");s.id="tt-phfix-css";s.textContent=c;(document.head||document.documentElement).appendChild(s)}
 add();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add)})();
+/* 교정·밸 마이크로 페이지 화면 보정(2026-11-29 전체 점검): 원본 게시판 목록 주소 → 마이크로 목록, 교정 메인 솔루션 좌우 여백, 조직도 카드 넘침 */
+;(function(){if(window.__TESSOL_MFIX)return;window.__TESSOL_MFIX="1";
+var p=location.pathname.replace(/\/+$/,"");
+var LM={"/cal/cal_news":"/cal/service/news","/val/val_stories":"/val/cases/stories"};
+if(LM[p]&&!/[?&](category_id|sfield|skeyword|page)=/.test(location.search)){location.replace(LM[p]);return}
+if(!/^\/(cal|val)(\/|$)/.test(p))return;
+var c=""
++"@media (min-width:768px){.cal-solution__inner{box-sizing:border-box!important;max-width:1440px!important;padding-left:clamp(24px,4.17vw,60px)!important;padding-right:clamp(24px,4.17vw,60px)!important}}"
++"@media (min-width:1140px){.cal-org__row--division{width:auto!important;max-width:100%!important;gap:20px!important;justify-content:center!important}.cal-org__row--division>.cal-org__card{flex:0 0 260px!important;width:260px!important;min-width:0!important}.cal-org__bridge--division{width:840px!important;max-width:840px!important;margin-left:auto!important;margin-right:auto!important}}"
++"@media (max-width:1139px){.cal-org__row{flex-direction:column!important;align-items:stretch!important;width:auto!important;max-width:560px!important;margin-left:auto!important;margin-right:auto!important;gap:16px!important}.cal-org__row>.cal-org__card{flex:none!important;width:auto!important;max-width:none!important}.cal-org__bridge{width:1px!important;min-width:0!important;margin-left:auto!important;margin-right:auto!important}.cal-org__bridge::after,.cal-org__bridge>*{display:none!important}}";
+c+=".val-csv__table thead th:first-child{width:112px!important}.val-csv__table th,.val-csv__table td{word-break:keep-all!important;overflow-wrap:break-word!important;border-left:0!important;border-right:0!important;border-color:#dde3ea!important}.val-csv__table thead th{background:#eef2f6!important;color:#0e1a24!important;font-weight:700!important}.val-csv__table tbody th{white-space:normal!important;padding-right:12px!important;background:#fff!important;color:#0e1a24!important;font-weight:700!important}";
+/* 하위 페이지 본문 문단의 강제 줄바꿈 때문에 한두 낱말만 다음 줄로 떨어지는 문제: 문단 안 br은 자연 줄바꿈으로 */
+if(/^\/(cal|val)\/./.test(p))c+="main :is(p,li,td,dd):not([class*=hero]):not([class*=title]) br{display:none!important}";
+c+=".cal-manage__logo{display:none!important}";
+function add(){if(!document.getElementById("tt-mfix-css")){var s=document.createElement("style");s.id="tt-mfix-css";s.textContent=c;(document.head||document.documentElement).appendChild(s)}
+/* 모바일에서 줄바꿈(br)을 숨길 때 앞뒤 낱말이 붙는 문제: br 앞에 공백을 넣음 / '무료' 문구 제거(작성 지침) */
+[].forEach.call(document.querySelectorAll("main br"),function(br){var a=br.previousSibling,b=br.nextSibling;if(a&&b&&a.nodeType===3&&/\S$/.test(a.textContent)&&(b.nodeType!==3||/^\S/.test(b.textContent)))a.textContent+=" "});
+var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while((n=tw.nextNode()))if(n.textContent.indexOf("무료")>-1&&!/SCRIPT|STYLE/.test(n.parentNode.nodeName))n.textContent=n.textContent.replace(/\s*무료\s*(견적|상담)/g," $1").replace(/^ /,"");
+[].forEach.call(document.querySelectorAll('a[href]'),function(a){var h=a.getAttribute("href").replace(/^https?:\/\/(www\.)?tessol\.com/,"").replace(/\/+$/,"");if(LM[h])a.setAttribute("href",LM[h])})}
+add();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add);window.addEventListener("load",add)})();
