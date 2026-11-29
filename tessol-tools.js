@@ -543,8 +543,11 @@
     jang: ['장지훈', '대표이사'], han: ['한승우', '영업본부 총괄이사'],
     kimI: ['김동신', '영업본부 계측기사업부', 'kim'], kimM: ['김동신', '마케팅팀 팀장', 'kim'],
     jung: ['정광호', '영업본부 계측기사업부 총괄'], lee: ['이종승', '영업본부 바이오메디컬사업부 총괄'],
-    yang: ['양도현', '밸리데이션사업부 총괄'], seol: ['설대환', '교정사업부 교정1팀 팀장'], park: ['박소현', '마케팅팀 에디터']
+    yang: ['양도현', '밸리데이션사업부 총괄'], seol: ['설대환', '교정사업부 교정1팀 팀장'], park: ['박소현', '마케팅팀 에디터'],
+    hanD: ['한동엽', '교정사업부 교정2팀 팀장'], seoS: ['서상덕', '교정사업부 교정3팀 팀장'], jeon: ['전일남', '밸리데이션사업부 부팀장']
   };
+  /* 작성·감수진 페이지에 아직 소개가 없는 사람은 링크 없이 이름만 표시(2026-11-29) */
+  var NOL = { hanD: 1, seoS: 1, jeon: 1 };
   var CAT = {
     cases: { '제약·바이오': 'yang', '병원·의료': 'lee', '연구소·대학': 'kimI', '식품·농업': 'kimI', '물류·콜드체인': 'yang', '제조·전자·반도체': 'jung', '에너지·시설·건설': 'jung', '품질·교정': 'seol' },
     guide: { '온도·습도': 'kimI', '밸리데이션·데이터 무결성': 'yang', '교정·불확도': 'seol', '전기·전력': 'jung', '유량·압력·진동': 'jung', '무선·IoT·시간 동기': 'kimI' },
@@ -588,7 +591,45 @@
     s.textContent = '.tt-by{margin-top:56px;margin-bottom:0}.tt-by__in{padding:16px 0 0;border-top:1px solid #dcdcdc;font-size:14px;line-height:1.8;color:#555}.tt-by p{margin:0}.tt-by b{display:inline-block;min-width:44px;margin-right:10px;font-weight:600;color:#222}.tt-by a{color:inherit;text-decoration:underline;text-underline-offset:3px}.tt-by-meta{font-size:inherit;color:inherit}';
     document.head.appendChild(s);
   }
-  function line(role, k) { return '<p><b>' + role + '</b><a href="' + PG + '#' + aid(k) + '">' + P[k][0] + '</a> ' + P[k][1] + '</p>'; }
+  function line(role, k) { if (role === '게시') return '<p><b>게시</b>' + k + '</p>'; return '<p><b>' + role + '</b>' + (NOL[k] ? P[k][0] : '<a href="' + PG + '#' + aid(k) + '">' + P[k][0] + '</a>') + ' ' + P[k][1] + '</p>'; }
+  /* 교정·밸리데이션 게시판 FAQ: 밸 사이트 기본 스타일(둥근 흰 카드·들여쓰기·밑줄 링크)을 교정 사이트와 같은 가로줄형으로 맞춤(2026-11-29) */
+  function fqcss() {
+    if (document.getElementById('tt-fq-css')) return;
+    var s = document.createElement('style'); s.id = 'tt-fq-css'; var X = '.editorjs-content .tessol-faq ', Y = '.editorjs-content ul.t-lc';
+    /* '함께 볼 글' 둥근 카드도 가로줄 목록으로 */
+    s.textContent = '.editorjs-content .tessol-faq{padding-bottom:0!important}' + Y + '{gap:0!important;grid-template-columns:1fr!important;border-top:1px solid #d6dce1}' + Y + '>li{border-radius:0!important}' + Y + ' a.t-card{border:0!important;border-bottom:1px solid #d6dce1!important;border-radius:0!important;background:none!important;box-shadow:none!important;padding:16px 0!important}' + Y + ' a.t-card .t-bd{padding:0!important}' + Y + '>li{margin:0!important}' + Y + ' a.t-card .t-th:empty,' + Y + ' a.t-card .t-ds:empty{display:none!important}';
+    if (/^\/val\//.test(location.pathname)) s.textContent += X + 'ul.faq{margin:0!important;padding:0!important;list-style:none!important;border-top:2px solid #0e1a24!important}'
+      + X + 'li.faq-item,' + X + 'li.faq-item:hover,' + X + 'li.faq-item:has(a.faq-title.active){margin:0!important;padding:0!important;list-style:none!important;border:0!important;border-bottom:1px solid #d6dce1!important;border-radius:0!important;background:none!important;box-shadow:none!important;transform:none!important}'
+      + X + '.faq-item__inner{display:block!important;margin:0!important;padding:0!important}'
+      + X + 'a.faq-title{display:block!important;margin:0!important;padding:22px 0 12px!important;color:#0e1a24!important;text-decoration:none!important;cursor:default!important;pointer-events:none}'
+      + X + '.faq-item__question{margin:0!important;font-size:17px!important;font-weight:700!important;line-height:1.5!important;color:#0e1a24!important}'
+      + X + '.faq-item__subject{text-decoration:none!important;color:inherit!important}'
+      + X + '.faq-item__mark,' + X + '.faq-item__chevron{display:none!important}'
+      + X + '.answer{display:block!important;height:auto!important;margin:0!important;padding:0 0 22px!important}'
+      + X + '.faq-item__answer{margin:0!important;padding:0!important;font-size:16px!important;line-height:1.75!important;color:#1f2933!important}';
+    document.head.appendChild(s);
+  }
+  var WHO = { '한동엽': 'hanD', '서상덕': 'seoS', '전일남': 'jeon', '설대환': 'seol', '양도현': 'yang', '박소현': 'park', '장지훈': 'jang', '한승우': 'han', '김동신': 'kimM', '정광호': 'jung', '이종승': 'lee' };
+  /* 교정·밸 게시판 글: 본문 끝 '작성 … · 편집 … · 게시 …' 문단을 작성·편집·감수 상자로 바꿔 표시(2026-11-29) */
+  function board(path) {
+    var root = document.querySelector('.editorjs-content--sections') || document.querySelector('.editorjs-content'); if (!root) return 0;
+    var ps = root.querySelectorAll('p'), ap = null, mm;
+    for (var i = ps.length - 1; i >= 0; i--) { if (/^작성\s/.test(txt(ps[i]))) { ap = ps[i]; break; } }
+    var rk = /^\/cal\//.test(path) ? 'seol' : 'yang', k = '', ed = 'park', dt = '';
+    if (ap) {
+      var t = txt(ap);
+      if ((mm = t.match(/작성\s+(\S+)/))) k = WHO[mm[1]] || '';
+      if ((mm = t.match(/편집\s+(\S+)/))) ed = WHO[mm[1]] || 'park';
+      if ((mm = t.match(/게시\s+([0-9]{4}년\s*[0-9]{1,2}월\s*[0-9]{1,2}일)/))) dt = mm[1];
+    }
+    var rows = []; if (k) rows.push(['작성', k]); rows.push(['편집', ed]); if (rk !== k) rows.push(['감수', rk]); if (dt) rows.push(['게시', dt]);
+    put(null); css();
+    var d = document.createElement('div'); d.className = 'tt-by'; d.innerHTML = '<div class="tt-by__in">' + rows.map(function (r) { return line(r[0], r[1]); }).join('') + '</div>';
+    if (ap) { ap.parentNode.insertBefore(d, ap); ap.style.display = 'none'; }
+    else { var cs = root.querySelectorAll(':scope > .tessol-section > .container'); (cs.length ? cs[cs.length - 1] : root).appendChild(d); }
+    if (k) { meta(k); ldPatch(function (o) { if (!/Article/.test(o['@type'])) return 0; o.author = person(k); o.editor = person(ed); return 1; }); }
+    page([rk]); return 1;
+  }
   function put(after, rows, inside) {
     var old = document.querySelectorAll('.tt-by'); for (var i = 0; i < old.length; i++) old[i].parentNode.removeChild(old[i]);
     if (!after) return; css();
@@ -635,6 +676,7 @@
     }
     var tk = /^\/tools\//.test(path) && TOOL[path.split('/').pop()];
     if (tk) { put(document.querySelector('.editorjs-content'), [['감수', tk]], true); return; }
+    if (/^\/(cal|val)\/[^\/]+\/view\/\d+/.test(path)) { fqcss(); if (board(path)) return; }
     var fq = document.querySelector('.faq-item');
     var fk = /^\/cal\//.test(path) ? 'seol' : /^\/val\//.test(path) ? 'yang' : /^\/support\/faq/.test(path) ? 'han' : '';
     if (fq && fk) { var all = document.querySelectorAll('.faq-item'), last = all[all.length - 1].parentNode; put(last, [['감수', fk]], false); page([fk]); return; }
