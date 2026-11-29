@@ -611,6 +611,13 @@
         + V + '.tessol-mixed__title{margin:0 0 8px!important;font-size:20px!important;font-weight:700!important;line-height:1.4!important}'
         + V + '.tessol-mixed__text{margin:0 0 16px!important;color:#4a5560!important;font-size:16px!important;line-height:1.7!important}'
         + V + 'a.tessol-mixed__cta{border-radius:4px!important;box-shadow:none!important}'
+        /* 11-29 사용자: 넓은 화면에서 가운데만 좁게(본문 724px) → 본문 약 960px, 과한 세로 여백 축소 */
+        + '@media (min-width:1024px){section.val-page-body:has(.val-story){padding-top:72px!important}.val-page-body__inner:has(.val-story){max-width:1104px!important}'
+        + '.val-story__head{margin-bottom:0!important}' + V.replace(/ $/, '') + '>.tessol-section:first-child>.container{padding-top:8px!important}'
+        + V + '.tessol-section>.container{padding-left:0!important;padding-right:0!important}'
+        + V + '.tessol-mixed,' + V + '.tessol-callout{max-width:100%!important}}'
+        + '@media (min-width:768px){' + V + '.tessol-section+.tessol-section{margin-top:56px!important}' + V + '.ej-heading--e2{margin-top:88px!important;margin-bottom:0!important}' + V + '.tessol-section>.container>.ej-heading--e2:first-child{margin-top:0!important}'
+        + V + '.image-tool{margin-top:48px!important}' + V + '.image-tool+p{margin-top:40px!important}}'
         + '@media (max-width:767px){section.val-page-body{padding-left:0!important;padding-right:0!important}.val-page-body__inner{padding-left:24px!important;padding-right:24px!important}' + V + '.tessol-section>.container{padding-left:0!important;padding-right:0!important}'
         + V + '.tessol-callout{display:block!important}' + V + '.tessol-callout .tessol-callout__text{margin:0 0 16px!important}'
         + V + '.tessol-mixed{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}' + V + '.tessol-mixed__media{width:140px!important;height:140px!important;max-width:140px!important}' + V + '.tessol-mixed__title{font-size:17px!important}' + V + '.tessol-mixed__text{font-size:15px!important}}';
