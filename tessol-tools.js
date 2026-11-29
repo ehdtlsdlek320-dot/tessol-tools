@@ -1001,12 +1001,6 @@ c+=".val-csv__table thead th:first-child{width:112px!important}.val-csv__table t
 /* 하위 페이지 본문 문단의 강제 줄바꿈 때문에 한두 낱말만 다음 줄로 떨어지는 문제: 문단 안 br은 자연 줄바꿈으로 */
 if(/^\/(cal|val)\/./.test(p))c+="main :is(p,li,td,dd):not([class*=hero]):not([class*=title]) br{display:none!important}";
 c+=".cal-manage__logo{display:none!important}";
-/* 밸 메인 솔루션 카드가 아래 카드에 덮여 첫 카드 설명·버튼이 가려지는 문제(11-29) */
-c+=".val-solution__card+.val-solution__card{margin-top:0!important}.val-solution__card{transform:none!important}";
-/* 모바일 오른쪽 떠 있는 버튼이 본문 글자를 가리는 문제(11-29): 상담 버튼 하나만, 아이콘만, 맨 위로 버튼 바로 위에 */
-c+="@media (max-width:767px){.cal-floater__item:not(:first-child),.val-floater__item:not(:first-child),.cal-floater__text,.val-floater__text{display:none!important}.cal-floater,.val-floater{top:auto!important;bottom:12px!important;right:64px!important;left:auto!important;width:auto!important;height:auto!important}.cal-floater__link,.val-floater__link{width:44px!important;height:44px!important;min-width:0!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;border-radius:0!important}}";
-function vsol(){var d=document.querySelector(".val-solution__card--dark .val-solution__card-desc");if(d&&/^위험도에 기반하여 시스템의 주요 기능/.test(d.textContent.trim()))d.innerHTML="설비가 요구사항대로 설계·설치되었는지, 운전 범위 안에서<br>의도한 성능을 꾸준히 내는지 DQ부터 PQ까지 단계별로 검증합니다."}
-if(/^\/val$/.test(p)){vsol();document.addEventListener("DOMContentLoaded",vsol);window.addEventListener("load",function(){vsol();setTimeout(vsol,1500)})}
 function add(){if(!document.getElementById("tt-mfix-css")){var s=document.createElement("style");s.id="tt-mfix-css";s.textContent=c;(document.head||document.documentElement).appendChild(s)}
 /* 모바일에서 줄바꿈(br)을 숨길 때 앞뒤 낱말이 붙는 문제: br 앞에 공백을 넣음 / '무료' 문구 제거(작성 지침) */
 [].forEach.call(document.querySelectorAll("main br"),function(br){var a=br.previousSibling,b=br.nextSibling;if(a&&b&&a.nodeType===3&&/\S$/.test(a.textContent)&&(b.nodeType!==3||/^\S/.test(b.textContent)))a.textContent+=" "});
