@@ -661,7 +661,7 @@
         a.innerHTML = '<span class="tt-rc__th"></span><span class="tt-rc__bd"><span class="tt-rc__tt"></span><span class="tt-rc__ds"></span></span>';
         a.querySelector('.tt-rc__tt').textContent = tt; x.innerHTML = ''; x.appendChild(a);
         var key = 'ttrc1:' + a.href.split('#')[0], c = null; try { c = JSON.parse(sessionStorage.getItem(key)); } catch (e) {}
-        function fill(c) { if (c.i) { var im = new Image(); im.alt = ''; im.decoding = 'async'; im.src = c.i; a.querySelector('.tt-rc__th').appendChild(im); } a.querySelector('.tt-rc__ds').textContent = c.d || ''; }
+        function fill(c) { if (c.i) { var im = new Image(); im.alt = tt; im.decoding = 'async'; im.src = c.i; a.querySelector('.tt-rc__th').appendChild(im); } a.querySelector('.tt-rc__ds').textContent = c.d || ''; }
         if (c) return fill(c);
         fetch(a.href.split('#')[0], { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
           var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; };
@@ -944,7 +944,7 @@ if(p==="/about/location"){var b=document.querySelector(".about-location-block");
 else if(p==="/cal/about/location"){var f=document.querySelector(".cal-loc__map");if(f)host=f.parentNode}
 if(!host)return;var st=document.getElementById("tt-photo-css");if(!st){st=document.createElement("style");st.id="tt-photo-css";st.textContent=css;document.head.appendChild(st)}
 var d=document.createElement("div");d.className="t-locph";
-d.innerHTML='<figure><img src="'+B+'loc_building_1200x800.webp" alt="(주)테솔 본사 건물 외관 - 경기도 용인시 기흥구 흥덕1로 13 흥덕IT밸리" loading="lazy" width="1200" height="800"><figcaption>(주)테솔 건물 외관</figcaption></figure><figure><img src="'+B+'loc_entrance_1200x800.webp" alt="(주)테솔 교정사업부 입구" loading="lazy" width="1200" height="800"><figcaption>교정사업부 입구. 장비를 직접 가져오실 때 이 문으로 들어오시면 됩니다.</figcaption></figure>';
+d.innerHTML='<figure><img src="'+B+'loc_building_1200x800.webp" alt="(주)테솔 본사 건물 외관 - 경기도 용인시 기흥구 흥덕1로 13 흥덕IT밸리" loading="lazy" width="1200" height="800"><figcaption>(주)테솔 건물 외관</figcaption></figure><figure><img src="'+B+'loc_entrance_1200x800.webp" alt="(주)테솔 교정사업부 입구 - 장비를 직접 가져오실 때 들어오는 문" loading="lazy" width="1200" height="800"><figcaption>교정사업부 입구. 장비를 직접 가져오실 때 이 문으로 들어오시면 됩니다.</figcaption></figure>';
 host.appendChild(d)}
 function r3(){var a=document.getElementById("tt-read-css");if(!a)return;var b=document.getElementById("tt-read3-css");if(!b){b=document.createElement("style");b.id="tt-read3-css";b.textContent=R3}if(a.nextSibling!==b)a.parentNode.insertBefore(b,a.nextSibling)}
 function run(){try{sw()}catch(e){}try{eqb()}catch(e){}try{eqs()}catch(e){}try{r3()}catch(e){}try{loc()}catch(e){}}
@@ -976,6 +976,22 @@ add();if(document.readyState==="loading")document.addEventListener("DOMContentLo
 var p=location.pathname.replace(/\/+$/,"");
 var LM={"/cal/cal_news":"/cal/service/news","/val/val_stories":"/val/cases/stories"};
 if(LM[p]&&!/[?&](category_id|sfield|skeyword|page)=/.test(location.search)){location.replace(LM[p]);return}
+/* 사이트 전체(11-29 사용자 지시): 사진 캡션은 화면에서 빼고 alt만 유지 / 빈 alt 채우기 / '벨리데이션' 오탈자 */
+function glob(){if(!document.getElementById("tt-cap-css")){var cs=document.createElement("style");cs.id="tt-cap-css";cs.textContent=".image-tool__caption,.cdx-input.image-tool__caption,main figcaption,.cal-equip__cap,.val-hw__cap,.t-locph figcaption{display:none!important}";(document.head||document.documentElement).appendChild(cs)}
+[].forEach.call(document.querySelectorAll(".val-floater__text"),function(e){if(e.textContent.indexOf("벨리")>-1)e.textContent=e.textContent.replace(/벨리/g,"밸리")});
+var h1=document.querySelector("h1.pview-info__title,.pview-info__title,h1");var pn=h1?h1.textContent.replace(/\s+/g," ").trim():"",n=0;
+var SA={};[].forEach.call(document.querySelectorAll("img[alt]"),function(i){var a=i.getAttribute("alt");if(a&&a.trim())SA[i.getAttribute("src")]=a});
+[].forEach.call(document.querySelectorAll("img"),function(i){var a=i.getAttribute("alt");if(a&&a.trim())return;var w=i.getAttribute("width")||i.naturalWidth||0;if(w&&w<48)return;if(i.closest("header,footer,nav,.gnb,.mega"))return;
+var t="",rc=i.closest("a.tt-rc,a.t-card");if(rc){var tt=rc.querySelector(".tt-rc__tt,.t-tt");t=tt?tt.textContent.trim():""}
+if(!t){var it=i.closest(".image-tool");var cp=it&&it.querySelector(".image-tool__caption");if(cp)t=cp.textContent.trim()}
+if(!t&&pn&&i.closest(".page-product-view,.pview,[class*=pview]")&&/\/uploads\/shop\//.test(i.src))t=pn+" 제품 사진"+(++n>1?" "+n:"");
+if(!t){var sb=i.parentNode&&i.parentNode.querySelector("img[alt]:not([alt=''])");if(sb)t=sb.getAttribute("alt")}
+if(!t&&SA[i.getAttribute("src")])t=SA[i.getAttribute("src")];
+if(!t){var cd=i.closest("a,li,article");var hh=cd&&cd.querySelector("h2,h3,h4,[class*=__name],[class*=__title]");if(hh&&!hh.contains(i))t=hh.textContent.replace(/\s+/g," ").trim().slice(0,90)}
+if(!t){var fg=i.closest("a[title]");if(fg)t=fg.getAttribute("title")}
+if(!t&&pn&&/^\/products\//.test(location.pathname)&&i.closest("[class*=tessol-hero]"))t=pn+" 제품 사진";
+if(t)i.setAttribute("alt",t)})}
+var gT;function gg(){try{glob()}catch(e){}}gg();if(window.MutationObserver)new MutationObserver(function(ms){for(var k=0;k<ms.length;k++)for(var j=0;j<ms[k].addedNodes.length;j++){var x=ms[k].addedNodes[j];if(x.nodeName==="IMG"||(x.querySelector&&x.querySelector("img"))){clearTimeout(gT);gT=setTimeout(gg,200);return}}}).observe(document.documentElement,{childList:true,subtree:true});if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",gg);window.addEventListener("load",function(){gg();setTimeout(gg,1500);setTimeout(gg,4000)});
 if(!/^\/(cal|val)(\/|$)/.test(p))return;
 var c=""
 +"@media (min-width:768px){.cal-solution__inner{box-sizing:border-box!important;max-width:1440px!important;padding-left:clamp(24px,4.17vw,60px)!important;padding-right:clamp(24px,4.17vw,60px)!important}}"
