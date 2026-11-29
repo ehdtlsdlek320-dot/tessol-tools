@@ -1,3 +1,4 @@
+/* 제스뮤 요청(v8) 반영 전 원복 스위치: 1이면 제스뮤 몫 임시 보정(B20·B21·B25·B26·B28·B29·B30·B33·B35)을 끔. 0으로 바꾸면 다시 켜짐 */window.__TESSOL_ZR=1;
 /* (주)테솔 실무 계산 도구 v1.3 — 2026-11-22
    페이지 본문의 문단 [[TESSOL-TOOL:이름]] 자리에 계산기를 그립니다.
    이름: dewpoint, mapping, mkt, tur, mapcheck, regcheck */
@@ -453,7 +454,7 @@
    클릭 즉시 파일 주소로 이동해 내려받음(비동기 내려받기는 크롬이 자동 다운로드로 막을 수 있음) */
 (function () {
   'use strict';
-  if (window.__TESSOL_CALFORMS || !/^\/cal\/request\/forms\/?$/.test(location.pathname)) return;
+  if (window.__TESSOL_ZR || window.__TESSOL_CALFORMS || !/^\/cal\/request\/forms\/?$/.test(location.pathname)) return;
   window.__TESSOL_CALFORMS = 2;
   var B = 'https://raw.githubusercontent.com/ehdtlsdlek320-dot/tessol-tools/8382097094624a2f5d022878aa75dd57446007dc/forms/';
   var F = {
@@ -767,7 +768,7 @@
 })();
 /* 제품 찾기: 본문에 [[TESSOL-TOOL:finder]]가 있으면 tessol-finder.min.js를 같은 경로에서 불러옵니다(2026-11-25). */
 (function () { var c = document.currentScript, src = c && c.src, n = 0, done = false; if (!src) return; function go() { if (done) return; if (document.body && document.body.textContent.indexOf('[[TESSOL-TOOL:finder') >= 0) { done = true; var u = src.replace(/tessol-tools(\.min)?\.js/, 'tessol-finder.min.js'), H = ['', 'fastly.', 'gcore.'], t = 0; (function ld() { var s = document.createElement('script'); s.src = t ? u.replace('//cdn.jsdelivr.net/', '//' + H[t] + 'jsdelivr.net/') : u; s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); }; document.body.appendChild(s); })(); } else if (++n < 20) setTimeout(go, 500); } go(); document.addEventListener('DOMContentLoaded', go); window.addEventListener('load', go); window.addEventListener('pageshow', go); document.addEventListener('hah:content-swapped', function () { if (!done) { n = 0; go(); } }); })();
-;(function(){if(window.__TESSOL_PFNAV)return;window.__TESSOL_PFNAV='2';
+;(function(){if(window.__TESSOL_ZR||window.__TESSOL_PFNAV)return;window.__TESSOL_PFNAV='2';
 var U='/guide/product-finder',L='솔루션',LT='산업별 솔루션';
 var IND=[['pharma','제약·바이오'],['hospital','병원·혈액원·검사실'],['food','식품·콜드체인 물류'],['electronics','반도체·전자·제조'],['lab','교정·시험소'],['power','전력·설비 유지보수'],['process','공정·플랜트 계장'],['building','건물·시설 관리'],['iot','스마트팩토리·원격 모니터링'],['marine','해양·수중'],['research','대학·연구소']];
 function css(){if(document.getElementById('tt-pfnav-css'))return;var s=document.createElement('style');s.id='tt-pfnav-css';
@@ -835,7 +836,7 @@ var css=".page-cal-inner .page-builder-view__body .container{max-width:1320px;ma
 +".t-mtoc a{display:block;word-break:keep-all;text-wrap:pretty;padding:.5rem 0 .5rem .875rem;border-left:3px solid #dfe4e8;color:#4a5560;font-weight:500;text-decoration:none}"
 +".t-mtoc a:hover{color:#0E1A24}.t-mtoc a[aria-current]{border-left-color:#0E1A24;color:#0E1A24;font-weight:700}}"
 +"@media (max-width:767px){"+S+">p,"+S+">:is(ul,ol) li{font-size:1.0625rem;line-height:1.75}"+S+">h2{font-size:1.625rem;margin-top:4rem!important;margin-bottom:1.125rem!important}"+R+" .editorjs-content--sections>.tessol-section+.tessol-section>.container{padding-top:3rem}}"+"html.t-mr :is(.cal-breadcrumb__list,.val-crumbbar__list) li::before{content:none!important;display:none!important}html.t-mr .cal-breadcrumb__list li{display:inline-flex;align-items:center}html.t-mr .cal-breadcrumb__sep{margin:0 .5rem}html.t-mr :is(.val-page-hero__title,.cal-page-hero__title){font-size:clamp(1.625rem,1.2rem + 1vw,2rem)!important;font-weight:700!important}html.t-mr .page-builder-view:is(.page-cal-inner,.page-val-inner) .page-builder-view__body .editorjs-content--sections>.tessol-section>.container>p,html.t-mr .page-builder-view:is(.page-cal-inner,.page-val-inner) .page-builder-view__body .editorjs-content--sections>.tessol-section>.container>:is(ul,ol) li{color:#1f2933!important;letter-spacing:0!important;font-size:1.125rem!important;line-height:1.85!important}html.t-mr .page-builder-view:is(.page-cal-inner,.page-val-inner) .page-builder-view__body .editorjs-content--sections>.tessol-section>.container>:is(p,ul,ol,table)+:is(p,ul,ol,table){margin-top:1.5rem!important}html.t-mr .page-builder-view:is(.page-cal-inner,.page-val-inner) .page-builder-view__body .editorjs-content--sections>.tessol-section>.container>h2{font-size:1.875rem!important;font-weight:700!important;color:#0E1A24!important;margin-top:5rem!important}html.t-mr .page-builder-view:is(.page-cal-inner,.page-val-inner) .page-builder-view__body .editorjs-content--sections>.tessol-section>.container>h2:first-child{margin-top:0!important}.t-mtoc a{color:#3a4550!important}@media (max-width:767px){html.t-mr .page-builder-view:is(.page-cal-inner,.page-val-inner) .page-builder-view__body .editorjs-content--sections>.tessol-section>.container>p,html.t-mr .page-builder-view:is(.page-cal-inner,.page-val-inner) .page-builder-view__body .editorjs-content--sections>.tessol-section>.container>:is(ul,ol) li{font-size:1.0625rem!important;line-height:1.8!important}html.t-mr .page-builder-view:is(.page-cal-inner,.page-val-inner) .page-builder-view__body .editorjs-content--sections>.tessol-section>.container>h2{font-size:1.5rem!important;margin-top:3.5rem!important}}";
-function crumbs(){var m=location.pathname.match(/^\/(cal|val)\/insight(\/[^\/?#]+)?\/?$/);if(!m)return;var site=m[1],art=!!m[2],hub="인사이트",href="/"+site+"/insight";
+function crumbs(){if(window.__TESSOL_ZR)return;var m=location.pathname.match(/^\/(cal|val)\/insight(\/[^\/?#]+)?\/?$/);if(!m)return;var site=m[1],art=!!m[2],hub="인사이트",href="/"+site+"/insight";
 var h1=document.getElementById("builder-page-title"),ttl=h1?h1.textContent.trim():"";
 if(site==="val"){var ol=document.querySelector(".val-crumbbar__list");if(!ol||ol.getAttribute("data-t"))return;ol.setAttribute("data-t","1");
  [].slice.call(ol.querySelectorAll(":scope>li.val-crumb,:scope>li.val-crumbbar__sep")).forEach(function(li,i){li.parentNode.removeChild(li)});
@@ -947,9 +948,9 @@ var d=document.createElement("div");d.className="t-locph";
 d.innerHTML='<figure><img src="'+B+'loc_building_1200x800.webp" alt="(주)테솔 본사 건물 외관 - 경기도 용인시 기흥구 흥덕1로 13 흥덕IT밸리" loading="lazy" width="1200" height="800"><figcaption>(주)테솔 건물 외관</figcaption></figure><figure><img src="'+B+'loc_entrance_1200x800.webp" alt="(주)테솔 교정사업부 입구 - 장비를 직접 가져오실 때 들어오는 문" loading="lazy" width="1200" height="800"><figcaption>교정사업부 입구. 장비를 직접 가져오실 때 이 문으로 들어오시면 됩니다.</figcaption></figure>';
 host.appendChild(d)}
 function r3(){var a=document.getElementById("tt-read-css");if(!a)return;var b=document.getElementById("tt-read3-css");if(!b){b=document.createElement("style");b.id="tt-read3-css";b.textContent=R3}if(a.nextSibling!==b)a.parentNode.insertBefore(b,a.nextSibling)}
-function run(){try{sw()}catch(e){}try{eqb()}catch(e){}try{eqs()}catch(e){}try{r3()}catch(e){}try{loc()}catch(e){}}
+function run(){if(!window.__TESSOL_ZR){try{sw()}catch(e){}try{eqb()}catch(e){}try{eqs()}catch(e){}try{loc()}catch(e){}}try{r3()}catch(e){}}
 run();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);window.addEventListener("load",run);document.addEventListener("hah:content-swapped",run)})();
-;(function(){if(window.__TESSOL_BRDNAME)return;window.__TESSOL_BRDNAME="1";
+;(function(){if(window.__TESSOL_ZR||window.__TESSOL_BRDNAME)return;window.__TESSOL_BRDNAME="1";
 function run(){var p=location.pathname;var cal=/^\/cal\/(service\/news|cal_news\/)/.test(p),val=/^\/val\/(cases\/stories|val_stories\/)/.test(p);if(!cal&&!val)return;var N="인사이트";
 document.title=document.title.replace("공지·현장 갤러리",N).replace(" | 수행 사례 | "," | "+N+" | ").replace(/^수행 사례 \|/,N+" |");
 var h=document.querySelector(".cal-page-hero__title,.val-page-hero__title");if(h&&h.textContent.trim()!==N)h.textContent=N;
@@ -961,13 +962,13 @@ function go(){try{run()}catch(e){}}go();if(document.readyState==="loading")docum
 var c=".cal-news,.val-stories{min-width:0;max-width:100%;overflow-x:clip}.cal-news__tabs,.val-stories__tabs{gap:0 28px!important;border-bottom:1px solid #dfe4e9;flex-wrap:wrap}.cal-news__tab,.val-stories__tab{border-radius:0!important;background:transparent!important;padding:12px 0!important;margin-bottom:-1px;border-bottom:2px solid transparent!important;color:#5e6a75!important;font-size:17px!important}.cal-news__tab:hover,.val-stories__tab:hover{color:#0E1A24!important}.cal-news__tab.is-active,.val-stories__tab.is-active{color:#0E1A24!important;font-weight:700;border-bottom-color:#0E1A24!important}.cal-news__card,.val-stories__card{box-shadow:none!important;border-bottom:1px solid #dfe4e9}.editorjs-content .image-tool__image{border-radius:0!important;box-shadow:none!important;border:0!important}.editorjs-content .image-tool__caption{margin-top:10px;font-size:15px;line-height:1.6;color:#4a5560}@media(max-width:1023px){.cal-news__grid,.val-stories__grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:40px 24px!important}}@media(max-width:767px){.cal-news__grid,.val-stories__grid{grid-template-columns:minmax(0,1fr)!important;gap:32px!important}.cal-news__tabs,.val-stories__tabs{flex-wrap:nowrap;overflow-x:auto;max-width:100%;width:100%;box-sizing:border-box;-webkit-overflow-scrolling:touch;gap:0 22px!important}.cal-news__tab,.val-stories__tab{white-space:nowrap;font-size:16px!important;flex:0 0 auto}}";
 function add(){if(document.getElementById("tt-brd-css"))return;var s=document.createElement("style");s.id="tt-brd-css";s.textContent=c;(document.head||document.documentElement).appendChild(s)}
 try{add()}catch(e){}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add)})();
-;(function(){if(window.__TESSOL_HARDNAV)return;window.__TESSOL_HARDNAV="1";
+;(function(){if(window.__TESSOL_ZR||window.__TESSOL_HARDNAV)return;window.__TESSOL_HARDNAV="1";
 var RE=/^\/cal\/cal_news\//;
 function mark(a){try{var u=new URL(a.getAttribute("href"),location.href);if(u.origin===location.origin&&RE.test(u.pathname)&&!RE.test(location.pathname))a.setAttribute("data-layout","none")}catch(e){}}
 document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a)mark(a)},true);
 document.addEventListener("mouseover",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a)mark(a)},true);
 })();
-;(function(){if(window.__TESSOL_PHFIX)return;window.__TESSOL_PHFIX="1";
+;(function(){if(window.__TESSOL_ZR||window.__TESSOL_PHFIX)return;window.__TESSOL_PHFIX="1";
 var c=".cal-solution__card--wide:not(.cal-solution__card--dark) .cal-solution__card-media[data-t-photo]{filter:brightness(.48)}.cal-solution__card--wide:not(.cal-solution__card--dark) :is(.cal-solution__card-body,.cal-solution__card-title,.cal-solution__card-text){color:#fff!important;-webkit-text-fill-color:#fff!important}.cal-quick__card{padding-left:18px!important;padding-right:18px!important;box-sizing:border-box}.cal-quick__card-text{white-space:normal!important;word-break:keep-all}";
 function add(){if(document.getElementById("tt-phfix-css"))return;var s=document.createElement("style");s.id="tt-phfix-css";s.textContent=c;(document.head||document.documentElement).appendChild(s)}
 add();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add)})();
@@ -981,7 +982,7 @@ function glob(){if(!document.getElementById("tt-cap-css")){var cs=document.creat
 [].forEach.call(document.querySelectorAll(".val-floater__text"),function(e){if(e.textContent.indexOf("벨리")>-1)e.textContent=e.textContent.replace(/벨리/g,"밸리")});
 var h1=document.querySelector("h1.pview-info__title,.pview-info__title,h1");var pn=h1?h1.textContent.replace(/\s+/g," ").trim():"",n=0;
 var SA={};[].forEach.call(document.querySelectorAll("img[alt]"),function(i){var a=i.getAttribute("alt");if(a&&a.trim())SA[i.getAttribute("src")]=a});
-[].forEach.call(document.querySelectorAll("img"),function(i){var a=i.getAttribute("alt");if(a&&a.trim())return;var w=i.getAttribute("width")||i.naturalWidth||0;if(w&&w<48)return;if(i.closest("header,footer,nav,.gnb,.mega"))return;
+[].forEach.call(document.querySelectorAll("img"),function(i){var a=i.getAttribute("alt");if(a&&a.trim())return;var w=i.getAttribute("width")||i.naturalWidth||0;if(w&&w<48)return;if(i.closest("header,footer,nav,.gnb,.mega"))return;if(window.__TESSOL_ZR&&(/\/assets\/images\//.test(i.getAttribute("src")||"")||(/^\/products\//.test(location.pathname)&&i.closest("[class*=tessol-hero]"))))return;
 var t="",rc=i.closest("a.tt-rc,a.t-card");if(rc){var tt=rc.querySelector(".tt-rc__tt,.t-tt");t=tt?tt.textContent.trim():""}
 if(!t){var it=i.closest(".image-tool");var cp=it&&it.querySelector(".image-tool__caption");if(cp)t=cp.textContent.trim()}
 if(!t&&pn&&i.closest(".page-product-view,.pview,[class*=pview]")&&/\/uploads\/shop\//.test(i.src))t=pn+" 제품 사진"+(++n>1?" "+n:"");
@@ -989,7 +990,6 @@ if(!t){var sb=i.parentNode&&i.parentNode.querySelector("img[alt]:not([alt=''])")
 if(!t&&SA[i.getAttribute("src")])t=SA[i.getAttribute("src")];
 if(!t){var cd=i.closest("a,li,article");var hh=cd&&cd.querySelector("h2,h3,h4,[class*=__name],[class*=__title]");if(hh&&!hh.contains(i))t=hh.textContent.replace(/\s+/g," ").trim().slice(0,90)}
 if(!t){var fg=i.closest("a[title]");if(fg)t=fg.getAttribute("title")}
-if(!t&&pn&&/^\/products\//.test(location.pathname)&&i.closest("[class*=tessol-hero]"))t=pn+" 제품 사진";
 if(t)i.setAttribute("alt",t)})}
 var gT;function gg(){try{glob()}catch(e){}}gg();if(window.MutationObserver)new MutationObserver(function(ms){for(var k=0;k<ms.length;k++)for(var j=0;j<ms[k].addedNodes.length;j++){var x=ms[k].addedNodes[j];if(x.nodeName==="IMG"||(x.querySelector&&x.querySelector("img"))){clearTimeout(gT);gT=setTimeout(gg,200);return}}}).observe(document.documentElement,{childList:true,subtree:true});if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",gg);window.addEventListener("load",function(){gg();setTimeout(gg,1500);setTimeout(gg,4000)});
 if(!/^\/(cal|val)(\/|$)/.test(p))return;
@@ -1001,6 +1001,12 @@ c+=".val-csv__table thead th:first-child{width:112px!important}.val-csv__table t
 /* 하위 페이지 본문 문단의 강제 줄바꿈 때문에 한두 낱말만 다음 줄로 떨어지는 문제: 문단 안 br은 자연 줄바꿈으로 */
 if(/^\/(cal|val)\/./.test(p))c+="main :is(p,li,td,dd):not([class*=hero]):not([class*=title]) br{display:none!important}";
 c+=".cal-manage__logo{display:none!important}";
+/* 밸 메인 솔루션 카드가 아래 카드에 덮여 첫 카드 설명·버튼이 가려지는 문제(11-29) */
+c+=".val-solution__card+.val-solution__card{margin-top:0!important}.val-solution__card{transform:none!important}";
+/* 모바일 오른쪽 떠 있는 버튼이 본문 글자를 가리는 문제(11-29): 상담 버튼 하나만, 아이콘만, 맨 위로 버튼 바로 위에 */
+c+="@media (max-width:767px){.cal-floater__item:not(:first-child),.val-floater__item:not(:first-child),.cal-floater__text,.val-floater__text{display:none!important}.cal-floater,.val-floater{top:auto!important;bottom:12px!important;right:64px!important;left:auto!important;width:auto!important;height:auto!important}.cal-floater__link,.val-floater__link{width:44px!important;height:44px!important;min-width:0!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;border-radius:0!important}}";
+function vsol(){var d=document.querySelector(".val-solution__card--dark .val-solution__card-desc");if(d&&/^위험도에 기반하여 시스템의 주요 기능/.test(d.textContent.trim()))d.innerHTML="설비가 요구사항대로 설계·설치되었는지, 운전 범위 안에서<br>의도한 성능을 꾸준히 내는지 DQ부터 PQ까지 단계별로 검증합니다."}
+if(/^\/val$/.test(p)){vsol();document.addEventListener("DOMContentLoaded",vsol);window.addEventListener("load",function(){vsol();setTimeout(vsol,1500)})}
 function add(){if(!document.getElementById("tt-mfix-css")){var s=document.createElement("style");s.id="tt-mfix-css";s.textContent=c;(document.head||document.documentElement).appendChild(s)}
 /* 모바일에서 줄바꿈(br)을 숨길 때 앞뒤 낱말이 붙는 문제: br 앞에 공백을 넣음 / '무료' 문구 제거(작성 지침) */
 [].forEach.call(document.querySelectorAll("main br"),function(br){var a=br.previousSibling,b=br.nextSibling;if(a&&b&&a.nodeType===3&&/\S$/.test(a.textContent)&&(b.nodeType!==3||/^\S/.test(b.textContent)))a.textContent+=" "});
