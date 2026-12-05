@@ -772,50 +772,35 @@
 var U='/guide/product-finder',L='솔루션',LT='산업별 솔루션';
 var IND=[['pharma','제약·바이오','GMP 제조소, GDP 물류, 바이오 연구'],['hospital','병원·혈액원·검사실','백신·약품·검체·혈액 보관'],['food','식품·콜드체인 물류','HACCP 제조, 냉장·냉동 창고, 냉장 차량'],['electronics','반도체·전자·제조','생산, 품질, 연구개발'],['lab','교정·시험소','KOLAS 교정기관, 사내 표준실'],['power','전력·설비 유지보수','전기 안전, 공장 설비, 빌딩 전기'],['process','공정·플랜트 계장','석유화학, 발전, 수처리'],['building','건물·시설 관리','HVAC, 실내 환경, 에너지'],['iot','스마트팩토리·원격 모니터링','무선 센서, 원격 제어, 산업 통신'],['marine','해양·수중','수중 점검, 해양 장비 개발, 수자원'],['research','대학·연구소','실험실, 시험 연구, 현장 조사']];
 var NM={pharma:'제약·바이오 현장',hospital:'병원·검사실',food:'식품 콜드체인 창고',electronics:'반도체·전자 제조 라인',lab:'교정·시험소',power:'전력 설비 점검',process:'공정 플랜트',building:'건물 설비',iot:'스마트팩토리',marine:'해양·수중 현장',research:'대학·연구소 실험실'};
-function base(){var s=document.querySelector('script[src*="/tessol-tools@"]');return s?s.src.replace(/[^\/]*$/,'')+'finder/':'https://gcore.jsdelivr.net/gh/ehdtlsdlek320-dot/tessol-tools@main/finder/'}
-var USE={"pharma":[["storage","보관 창고·냉장실 온습도를 상시 기록하고 싶습니다"],["mapping","창고·챔버 온도 매핑(적격성 평가)을 하려고 합니다"],["sterile","멸균·건열·동결건조 공정을 밸리데이션하려고 합니다"],["cold","초저온·액체질소로 시료를 보관하려고 합니다"],["ship","의약품 운송 중 온도를 기록하려고 합니다(GDP)"],["clean","클린룸 환경(파티클·차압)을 관리하려고 합니다"],["selfcal","사내 측정기를 직접 점검·교정하려고 합니다"]],"hospital":[["vaccine","백신·약품 냉장고 온도를 감시하려고 합니다"],["equip","약품·혈액·검체 보관 장비가 필요합니다"],["lab","검사실 장비(생물안전작업대·원심분리기)가 필요합니다"],["ship","검체·백신 운송 온도를 기록하려고 합니다"]],"food":[["warehouse","냉장·냉동 창고 온도를 상시 감시하려고 합니다"],["truck","냉장 차량·운송 중 온도를 기록하려고 합니다"],["process","살균·가열 공정 온도를 검증하려고 합니다"],["spot","현장에서 식품 온도를 바로 확인하려고 합니다"]],"electronics":[["transport","장비·부품 운송 중 충격·진동을 기록하려고 합니다"],["reflow","리플로우·경화 오븐 온도 프로파일을 측정하려고 합니다"],["bench","전자 회로를 시험·개발하려고 합니다"],["safety","완제품 전기 안전시험(내전압·누설)을 하려고 합니다"],["emc","EMC·전자파 문제를 사전에 찾으려고 합니다"],["freq","주파수·시간 간격을 정밀하게 측정하려고 합니다"],["particle","클린룸 파티클을 측정하려고 합니다"],["leak","제품 기밀(누설) 검사를 하려고 합니다"]],"lab":[["temp","온도계·온도 센서를 교정하려고 합니다"],["pressure","압력계·압력 센서를 교정하려고 합니다"],["humidity","습도계·노점계를 교정하려고 합니다"],["elec","전기 측정기를 교정하려고 합니다"],["time","시간·주파수를 교정·비교하려고 합니다"]],"power":[["transport","변압기·중량 설비 운송 충격을 기록하려고 합니다"],["basic","전압·전류·저항을 측정하려고 합니다"],["insul","절연·접지·누설 전류를 점검하려고 합니다"],["pq","전력 품질·사용량을 분석하려고 합니다"],["thermal","열화상으로 과열 부위를 찾으려고 합니다"],["rotating","모터·펌프 진동과 정렬을 점검하려고 합니다"],["acoustic","압축 공기 누설·부분 방전을 찾으려고 합니다"],["solar","태양광 설비를 점검하려고 합니다"]],"process":[["loop","4~20 mA 루프와 전송기를 점검하려고 합니다"],["multi","압력·온도·전기 신호를 한 장비로 교정하려고 합니다"],["pressure","현장 압력 계기를 교정하려고 합니다"],["ex","방폭 지역에서 측정하려고 합니다"],["flow","배관 유량·열량을 측정하려고 합니다"],["irfixed","공정 온도를 비접촉으로 상시 측정하려고 합니다"]],"building":[["iaq","실내 공기질을 측정하려고 합니다"],["hvac","공조 풍량·풍속·차압을 측정하려고 합니다"],["energy","층별·설비별 전력 사용량을 계량하려고 합니다"],["clock","건물 전체 시계를 표준시에 맞추려고 합니다"],["flow","냉난방 배관 유량·열량을 측정하려고 합니다"]],"iot":[["sensor","설비 상태를 무선 센서로 수집하려고 합니다"],["gateway","센서 데이터를 서버·클라우드로 보내려고 합니다"],["relay","설비를 원격으로 켜고 끄려고 합니다"],["network","현장에 LTE·무선 통신망을 연결하려고 합니다"],["protocol","시리얼·Modbus 장비를 네트워크에 연결하려고 합니다"],["soil","농지·녹지 토양 수분을 측정하려고 합니다"]],"marine":[["rov","수중 구조물을 원격으로 점검하려고 합니다"],["parts","수중 로봇에 들어갈 매니퓰레이터·액추에이터가 필요합니다"],["water","수위·수질을 기록하려고 합니다"]],"research":[["daq","여러 채널의 실험 데이터를 수집하려고 합니다"],["sample","시료를 냉동·초저온으로 보관하려고 합니다"],["bio","세포·미생물 실험 장비가 필요합니다"],["env","야외 기상·환경을 장기 기록하려고 합니다"],["motion","충격·진동·가속도를 기록하려고 합니다"]]};
+function base(){if(window.__TT_PFBASE)return window.__TT_PFBASE;var s=document.querySelector('script[src*="/tessol-tools@"]');return s?s.src.replace(/[^\/]*$/,'')+'finder/':'https://gcore.jsdelivr.net/gh/ehdtlsdlek320-dot/tessol-tools@main/finder/'}
 function css(){if(document.getElementById('tt-pfnav-css'))return;var s=document.createElement('style');s.id='tt-pfnav-css';
 var M='.mega--ind ',I='.mega.mega--ind .mega__inner.tt-pfin';
 s.textContent='.tt-pf1>.menu__link{text-decoration:none}'
-+I+'{display:grid!important;grid-template-columns:340px minmax(0,1fr);padding:0!important;height:560px!important;min-height:0!important;max-height:none!important;overflow:hidden;word-break:keep-all;text-align:left}'
-+M+'.tt-pfnl{background:#f2f4f5;border-right:1px solid #e1e5e8;padding:30px 0 20px;display:flex;flex-direction:column;min-height:0}'
-+M+'.tt-pfk{margin:0 24px 14px;font-size:18px;font-weight:700;color:#131313;letter-spacing:-.01em}'
-+M+'.tt-pfnl ul{list-style:none;margin:0;padding:0;flex:1;display:flex;flex-direction:column}'
-+M+'.tt-pfnl li{margin:0;padding:0;list-style:none}'+M+'.tt-pfnl li::before{content:none}'
-+M+'a.tt-pfi{display:flex;align-items:center;justify-content:space-between;gap:12px;height:40px;padding:0 24px;font-size:15px;font-weight:500;color:#333;text-decoration:none;border-left:3px solid transparent}'
-+M+'a.tt-pfi::after{content:"";width:6px;height:6px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg);opacity:0;flex:none}'
-+M+'a.tt-pfi.tt-on{background:#fff;color:#154670;font-weight:700;border-left-color:#154670}'+M+'a.tt-pfi.tt-on::after{opacity:1}'
-+M+'a.tt-pfi:focus-visible{outline:2px solid #154670;outline-offset:-2px}'
-+M+'.tt-pfnr{background:#fff;padding:32px 40px 30px;display:grid;grid-template-columns:380px minmax(0,1fr);grid-template-rows:auto 1fr auto;column-gap:32px;min-height:0}'
-+M+'.tt-pfph{grid-row:1/3;grid-column:1;margin:0;align-self:start}'+M+'.tt-pfph img{display:block;width:380px;height:253px;object-fit:cover;background:#e9edf0}'
-+M+'.tt-pfph p{margin:14px 0 0;font-size:14px;line-height:1.65;color:#5e6a75}'
-+M+'.tt-pft{grid-column:2;margin:0 0 6px;font-size:24px;line-height:1.3;font-weight:700;color:#131313;letter-spacing:-.02em}'
-+M+'.tt-pfu{grid-column:2;list-style:none;margin:0;padding:0;border-top:1px solid #131313;align-self:start}'
-+M+'.tt-pfu li{margin:0;padding:0;list-style:none;border-bottom:1px solid #e3e7ea}'+M+'.tt-pfu li::before{content:none}'
-+M+'.tt-pfu a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:11px 2px;font-size:15px;line-height:1.45;color:#2c3844;text-decoration:none}'
-+M+'.tt-pfu a::after{content:"\\2192";color:#9aa5ae;flex:none;font-size:15px}'
-+M+'.tt-pfu a:hover{color:#154670}'+M+'.tt-pfu a:hover::after{color:#154670}'
-+M+'.tt-pff{grid-column:1/3;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:20px;border-top:1px solid #e3e7ea;margin-top:20px}'
-+M+'.tt-pff p{margin:0;font-size:14px;color:#5e6a75}'
-+M+'a.tt-pfb{display:inline-flex;align-items:center;height:44px;padding:0 22px;border-radius:4px;background:#154670;color:#fff!important;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}'+M+'a.tt-pfb:hover{background:#0f5694}'
-+M+'a.tt-pfm[hidden]{display:none!important}'+M+'a.tt-pfm{font-size:14px;font-weight:600;color:#154670;text-decoration:underline;text-underline-offset:4px;margin-top:12px;display:inline-block;grid-column:2;justify-self:start}';
++I+'{display:block!important;background:#fff!important;padding:34px 40px 38px!important;height:auto!important;min-height:0!important;max-height:none!important;word-break:keep-all;text-align:left}'
++M+'.tt-pfh{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 22px}'
++M+'.tt-pfh p{margin:0;font-size:19px;font-weight:700;color:#131313;letter-spacing:-.01em}'
++M+'a.tt-pfall{font-size:14px;font-weight:600;color:#154670;text-decoration:none}'+M+'a.tt-pfall:hover{text-decoration:underline;text-underline-offset:4px}'
++M+'.tt-pfg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));column-gap:16px;row-gap:16px}'
++M+'.tt-pfg li{margin:0;padding:0;list-style:none;min-width:0}'+M+'.tt-pfg li::before{content:none}'
++M+'a.tt-pfi{display:block;text-decoration:none;color:#131313}'
++M+'a.tt-pfi{position:relative;overflow:hidden;background:#1c2630}'
++M+'.tt-pfi span.tt-pfp{display:block;aspect-ratio:5/6;background:#1c2630}'
++M+'.tt-pfi img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s ease,opacity .25s}'
++M+'a.tt-pfi:hover img,'+M+'a.tt-pfi:focus-visible img{transform:scale(1.05)}'
++M+'.tt-pfi b{position:absolute;left:0;right:0;bottom:0;margin:0;padding:12px 14px 13px;background:rgba(14,26,36,.72);color:#fff;font-size:15px;font-weight:700;line-height:1.35;letter-spacing:-.02em;white-space:normal;word-break:keep-all}'
++M+'.tt-pfi small{display:none}'
++M+'a.tt-pfi:hover b,'+M+'a.tt-pfi:focus-visible b,'+M+'a.tt-pfi.tt-cur b{background:#154670}'
++M+'a.tt-pfi:focus-visible{outline:2px solid #154670;outline-offset:4px}'
++M+'a.tt-pfx{display:flex;flex-direction:column;justify-content:flex-end;height:100%;box-sizing:border-box;padding:18px 16px;background:#154670;color:#fff;text-decoration:none;font-size:15px;line-height:1.5}'+M+'a.tt-pfx b{display:block;font-size:17px;font-weight:700;margin-top:6px;color:#fff!important}'+M+'a.tt-pfx:hover{background:#0f5694}'+M+'a.tt-pfx span{display:block;color:#dbe5ee!important;font-size:14px;word-break:keep-all}'+'@media (max-width:1279px){'+M+'.tt-pfg{grid-template-columns:repeat(4,minmax(0,1fr))}}';
 document.head.appendChild(s)}
 function q(id){return U+'#'+id}
-function panel(){var it=IND.map(function(x){return '<li><a class="tt-pfi" href="'+q(x[0])+'" data-id="'+x[0]+'">'+x[1]+'</a></li>'}).join('');
+function panel(){var it=IND.map(function(x){return '<li><a class="tt-pfi" href="'+q(x[0])+'" data-id="'+x[0]+'"><span class="tt-pfp"><img data-src="menu/'+x[0]+'.webp" alt="'+NM[x[0]]+'" width="300" height="375" decoding="async"></span><b>'+x[1]+'</b><small>'+x[2]+'</small></a></li>'}).join('')+'<li><a class="tt-pfx" href="'+U+'"><span>여러 분야에 걸쳐 있다면</span><b>전체 분야 보기 →</b></a></li>';
 return '<div class="mega mega--products mega--ind" hidden aria-hidden="true" inert><div class="container mega__inner tt-pfin">'
-+'<div class="tt-pfnl"><p class="tt-pfk">'+LT+'</p><ul role="list">'+it+'</ul></div>'
-+'<div class="tt-pfnr"><figure class="tt-pfph"><img alt="" width="380" height="253" decoding="async"><p></p></figure><p class="tt-pft"></p><div class="tt-pfux"><ul class="tt-pfu" role="list"></ul><a class="tt-pfm" href="'+U+'"></a></div>'
-+'<div class="tt-pff"><p>분야와 용도를 고르시면 사양과 관련 규정에 맞는 제품을 안내해 드립니다.</p><a class="tt-pfb" href="'+U+'">전체 분야에서 찾기</a></div></div>'
-+'</div></div>'}
-function show(m,id){var x=IND.filter(function(y){return y[0]===id})[0]||IND[0],r=m.querySelector('.tt-pfnr');if(!r||r.getAttribute('data-id')===x[0])return;r.setAttribute('data-id',x[0]);
-var im=r.querySelector('.tt-pfph img');im.src=base()+'menu/'+x[0]+'.webp';im.alt=NM[x[0]];r.querySelector('.tt-pfph p').textContent=x[2];r.querySelector('.tt-pft').textContent=x[1];
-var us=USE[x[0]]||[],sh=us.slice(0,6);r.querySelector('.tt-pfu').innerHTML=sh.map(function(u){return '<li><a href="'+q(x[0]+'.'+u[0])+'">'+u[1]+'</a></li>'}).join('');
-var mo=r.querySelector('.tt-pfm');if(us.length>sh.length){mo.hidden=false;mo.href=q(x[0]);mo.textContent='다른 용도 '+(us.length-sh.length)+'가지 더 보기'}else mo.hidden=true;
-m.querySelectorAll('.tt-pfi').forEach(function(a){a.classList.toggle('tt-on',a.getAttribute('data-id')===x[0])})}
-function load(m){if(m.__ttl)return;m.__ttl=1;var b=base();setTimeout(function(){IND.forEach(function(x){var i=new Image();i.src=b+'menu/'+x[0]+'.webp'})},400);
-m.querySelectorAll('.tt-pfi').forEach(function(a){a.addEventListener('mouseenter',function(){show(m,a.getAttribute('data-id'))});a.addEventListener('focus',function(){show(m,a.getAttribute('data-id'))})})}
++'<div class="tt-pfh"><p>'+LT+'</p></div><ul class="tt-pfg" role="list">'+it+'</ul></div></div>'}
+function show(){}
+function load(m){if(m.__ttl)return;m.__ttl=1;var b=base();m.querySelectorAll('img[data-src]').forEach(function(i){i.src=b+i.getAttribute('data-src')})}
 function curId(){if(location.pathname!==U)return '';var g=(location.hash.match(/^#([a-z0-9.-]+)/i)||location.search.match(/[?&]q=([^&]*)/)||[])[1];return g?decodeURIComponent(g).split('.')[0]:''}
-function cur(m){var ind=curId();m.querySelectorAll('.tt-pfi').forEach(function(a){var on=!!ind&&a.getAttribute('data-id')===ind;a.classList.toggle('tt-cur',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});show(m,ind||'pharma')}
+function cur(m){var ind=curId();m.querySelectorAll('.tt-pfi').forEach(function(a){var on=!!ind&&a.getAttribute('data-id')===ind;a.classList.toggle('tt-cur',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});}
 function hide(o){o.classList.remove('is-open');var om=o.querySelector(':scope>.mega');if(om){om.hidden=true;om.setAttribute('aria-hidden','true');om.setAttribute('inert','')}var b=o.querySelector(':scope>.menu__link');if(b)b.setAttribute('aria-expanded','false')}
 function bind(it){var m=it.querySelector('.mega--ind'),tm;
 function open(){clearTimeout(tm);load(m);cur(m);it.parentNode.querySelectorAll(':scope>.menu__item.is-open').forEach(function(o){if(o!==it)hide(o)});
