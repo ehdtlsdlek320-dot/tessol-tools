@@ -1,16 +1,117 @@
 {
-  "home": "/wiki/home",
-  "groups": [
-    {"id": "home", "name": "기술 위키", "hub": "/wiki/home"}
-  ],
-  "ppl": {
-    "jung": {"@type": "Person", "name": "정광호", "jobTitle": "계측기사업부 총괄 차장", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
-    "seol": {"@type": "Person", "name": "설대환", "jobTitle": "교정사업부 교정1팀 팀장", "url": "https://www.tessol.com/about/experts#seol", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
-    "han": {"@type": "Person", "name": "한동엽", "jobTitle": "교정사업부 교정2팀 팀장", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
-    "seo": {"@type": "Person", "name": "서상덕", "jobTitle": "교정사업부 교정3팀 팀장", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
-    "yang": {"@type": "Person", "name": "양도현", "jobTitle": "밸리데이션사업부 총괄", "url": "https://www.tessol.com/about/experts#yang", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
-    "jeon": {"@type": "Person", "name": "전일남", "jobTitle": "밸리데이션사업부 부팀장", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
-    "park": {"@type": "Person", "name": "박소현", "jobTitle": "마케팅팀 에디터", "worksFor": {"@id": "https://www.tessol.com/#organization"}}
+ "home": "/wiki/home",
+ "groups": [
+  {
+   "id": "glossary",
+   "name": "용어 사전",
+   "hub": "/wiki/glossary"
+  }
+ ],
+ "ppl": {
+  "jung": {
+   "@type": "Person",
+   "name": "정광호",
+   "jobTitle": "계측기사업부 총괄 차장",
+   "worksFor": {
+    "@id": "https://www.tessol.com/#organization"
+   }
   },
-  "docs": []
+  "seol": {
+   "@type": "Person",
+   "name": "설대환",
+   "jobTitle": "교정사업부 교정1팀 팀장",
+   "worksFor": {
+    "@id": "https://www.tessol.com/#organization"
+   }
+  },
+  "han": {
+   "@type": "Person",
+   "name": "한동엽",
+   "jobTitle": "교정사업부 교정2팀 팀장",
+   "worksFor": {
+    "@id": "https://www.tessol.com/#organization"
+   }
+  },
+  "seo": {
+   "@type": "Person",
+   "name": "서상덕",
+   "jobTitle": "교정사업부 교정3팀 팀장",
+   "worksFor": {
+    "@id": "https://www.tessol.com/#organization"
+   }
+  },
+  "yang": {
+   "@type": "Person",
+   "name": "양도현",
+   "jobTitle": "밸리데이션사업부 총괄",
+   "worksFor": {
+    "@id": "https://www.tessol.com/#organization"
+   }
+  },
+  "jeon": {
+   "@type": "Person",
+   "name": "전일남",
+   "jobTitle": "밸리데이션사업부 부팀장",
+   "worksFor": {
+    "@id": "https://www.tessol.com/#organization"
+   }
+  },
+  "park": {
+   "@type": "Person",
+   "name": "박소현",
+   "jobTitle": "마케팅팀 에디터",
+   "worksFor": {
+    "@id": "https://www.tessol.com/#organization"
+   }
+  },
+  "kim": {
+   "@type": "Person",
+   "name": "김동신",
+   "jobTitle": "마케팅팀 팀장",
+   "worksFor": {
+    "@id": "https://www.tessol.com/#organization"
+   }
+  }
+ },
+ "docs": [
+  {
+   "u": "/wiki/glossary/mean-kinetic-temperature",
+   "t": "평균 동적 온도(MKT)",
+   "nav": "평균 동적 온도(MKT)",
+   "g": "glossary",
+   "s": "온도 변동이 의약품 분해에 준 영향을 하나의 온도로 나타낸 값",
+   "k": "MKT mean kinetic temperature 평균 운동 온도 USP 1079.2 활성화 에너지 83.144",
+   "d": "2026-12-05",
+   "p": "2026-12-05",
+   "a": "yang",
+   "type": "term",
+   "term": "평균 동적 온도"
+  },
+  {
+   "u": "/wiki/glossary/test-uncertainty-ratio",
+   "t": "교정 정확도 비율(TUR)",
+   "nav": "교정 정확도 비율(TUR)",
+   "g": "glossary",
+   "s": "측정기 허용오차를 교정 불확도와 비교한 비율, 보통 4:1 이상",
+   "k": "TUR test uncertainty ratio TAR 4:1 Z540.3 교정 불확도 허용오차",
+   "d": "2026-12-05",
+   "p": "2026-12-05",
+   "a": "seol",
+   "type": "term",
+   "term": "교정 정확도 비율"
+  },
+  {
+   "u": "/wiki/glossary/dew-point",
+   "t": "노점(이슬점)",
+   "nav": "노점(이슬점)",
+   "g": "glossary",
+   "s": "공기를 식혔을 때 수증기가 물방울로 맺히기 시작하는 온도",
+   "k": "노점 이슬점 dew point 서리점 결로 상대습도 Magnus",
+   "d": "2026-12-05",
+   "p": "2026-12-05",
+   "a": "seol",
+   "type": "term",
+   "term": "노점"
+  }
+ ]
 }
