@@ -16,29 +16,29 @@ window.__TESSOL_WIKI_DATA={"home":"/wiki/home","groups":[{"id":"home","name":"ê¸
     'html.t-wiki .page-builder-view__body{padding:0!important}',
     '.tw-lay{display:grid;grid-template-columns:232px minmax(0,780px) 200px;gap:48px;max-width:1360px;margin:0 auto;padding:32px 24px 0;box-sizing:border-box;align-items:start}',
     '.tw-lay.tw-hub{grid-template-columns:232px minmax(0,900px)}',
-    '.tw-main .editorjs-content a:not(.tessol-mixed__cta){color:#0b4ea2!important;text-decoration:none!important}.tw-main .editorjs-content a:not(.tessol-mixed__cta):hover{text-decoration:underline!important}',
+    '#content .tw-main .editorjs-content a:not(.tessol-mixed__cta){color:#0b4ea2!important;text-decoration:none!important}.tw-main .editorjs-content a:not(.tessol-mixed__cta):hover{text-decoration:underline!important}',
     '.tw-main{min-width:0}',
-    '.tw-main .editorjs-content>.tessol-section>.container{max-width:none!important;width:auto!important;padding:0!important;margin:0!important}',
-    '.tw-main .tessol-faq{margin:0 0 1.5rem!important}.tw-main table{table-layout:auto!important}.tw-main table td{text-align:left!important;font-weight:400!important;width:auto!important;min-width:0!important}.tw-main table :is(th,td)::before,.tw-main table :is(th,td)::after{content:none!important}',
-    '.tw-main .editorjs-content>.tessol-section{padding-top:0!important;padding-bottom:0!important;margin:0!important;background:none!important}',
-    '.tw-main .editorjs-content>.tessol-section>.container>p,.tw-main .editorjs-content>.tessol-section>.container>:is(ul,ol)>li{font-size:1.125rem;line-height:1.85;color:#1f2933;word-break:keep-all;overflow-wrap:break-word}',
-    '.tw-main .editorjs-content>.tessol-section>.container>:is(p,ul,ol,table){margin:0 0 1.25rem!important}',
-    '.tw-main .editorjs-content :is(ol,ul):not(.faq){padding-left:1.625rem!important}.tw-main .editorjs-content ol:not(.faq)>li{list-style:decimal!important}.tw-main .editorjs-content ul:not(.faq)>li{list-style:disc!important}.tw-main .editorjs-content :is(ol,ul):not(.faq)>li{display:list-item!important;margin:.375rem 0!important;padding-left:.25rem!important}.tw-main .editorjs-content :is(ol,ul):not(.faq)>li::before{content:none!important}',
-    '.tw-main h1.tw-h1{font-size:2.125rem!important;line-height:1.35!important;font-weight:700!important;letter-spacing:-.02em!important;color:#0E1A24!important;margin:.75rem 0 .875rem!important;word-break:keep-all;text-wrap:balance}',
-    '.tw-main .editorjs-content h2.ej-heading{font-size:1.5rem!important;line-height:1.4!important;font-weight:700!important;color:#0E1A24!important;margin:2.75rem 0 .875rem!important;scroll-margin-top:110px;word-break:keep-all}',
-    '.tw-main .editorjs-content h3{font-size:1.25rem!important;margin:2rem 0 .625rem!important;scroll-margin-top:110px}',
-    '.tw-main p.tw-meta{font-size:.8125rem!important;line-height:1.6!important;color:#5b6670!important;padding-bottom:1.125rem;border-bottom:1px solid #e3e7ea;margin-bottom:1.5rem!important}',
-    '.tw-main p.tw-ans{padding-left:1rem;border-left:3px solid #0E1A24}',
-    '.tw-main table{width:100%!important;border-collapse:collapse!important;border:0!important;border-top:1px solid #9aa7b5!important;box-shadow:none!important;border-radius:0!important;font-size:.9375rem!important}',
-    '.tw-main table :is(th,td){border:0!important;border-bottom:1px solid #e3e7ea!important;padding:.75rem .875rem!important;text-align:left;vertical-align:top;line-height:1.6!important;color:#1f2933!important;background:#fff!important;border-radius:0!important}',
-    '.tw-main table tr:first-child th,.tw-main table thead th{background:#e8eef4!important;font-weight:700!important;color:#0E1A24!important;border-bottom:1px solid #c9d2dc!important}',
-    '.tw-main .tessol-mixed{display:grid!important;grid-template-columns:120px minmax(0,1fr)!important;gap:1.25rem!important;align-items:center!important;padding:1.25rem 0!important;margin:1.5rem 0!important;border-top:1px solid #e3e7ea!important;border-bottom:1px solid #e3e7ea!important;background:none!important;box-shadow:none!important;border-radius:0!important}',
-    '.tw-main .tessol-mixed .tessol-mixed__media{grid-column:1!important;grid-row:1!important;max-width:120px!important;margin:0!important;border-radius:0!important;background:#fff!important}',
-    '.tw-main .tessol-mixed .tessol-mixed__media img{width:100%!important;height:auto!important;object-fit:contain!important;border-radius:0!important}',
-    '.tw-main .tessol-mixed .tessol-mixed__copy{grid-column:2!important;grid-row:1!important;padding:0!important;margin:0!important}',
-    '.tw-main .tessol-mixed .tessol-mixed__title{font-weight:700!important;font-size:1.0625rem!important;margin:0 0 .25rem!important;color:#0E1A24!important}',
-    '.tw-main .tessol-mixed .tessol-mixed__text{font-size:.9375rem!important;line-height:1.6!important;color:#4a5560!important;margin:0 0 .5rem!important}',
-    '.tw-main .tessol-mixed .tessol-mixed__cta{background:none!important;color:#0b4ea2!important;padding:0!important;border:0!important;box-shadow:none!important;font-weight:500!important}',
+    '#content .tw-main .editorjs-content>.tessol-section>.container{max-width:none!important;width:auto!important;padding:0!important;margin:0!important}',
+    '#content .tw-main .tessol-faq{margin:0 0 1.5rem!important}.tw-main table{table-layout:auto!important}.tw-main table td{text-align:left!important;font-weight:400!important;width:auto!important;min-width:0!important}.tw-main table :is(th,td)::before,#content .tw-main table :is(th,td)::after{content:none!important}',
+    '#content .tw-main .editorjs-content>.tessol-section{padding-top:0!important;padding-bottom:0!important;margin:0!important;background:none!important}',
+    '#content .tw-main .editorjs-content>.tessol-section>.container>p,#content .tw-main .editorjs-content>.tessol-section>.container>:is(ul,ol)>li{font-size:1.125rem;line-height:1.85;color:#1f2933;word-break:keep-all;overflow-wrap:break-word}',
+    '#content .tw-main .editorjs-content>.tessol-section>.container>:is(p,ul,ol,table){margin:0 0 1.25rem!important}',
+    '#content .tw-main .editorjs-content :is(ol,ul):not(.faq){padding-left:1.625rem!important}.tw-main .editorjs-content ol:not(.faq)>li{list-style:decimal!important}.tw-main .editorjs-content ul:not(.faq)>li{list-style:disc!important}.tw-main .editorjs-content :is(ol,ul):not(.faq)>li{display:list-item!important;margin:.375rem 0!important;padding-left:.25rem!important}.tw-main .editorjs-content :is(ol,ul):not(.faq)>li::before{content:none!important}',
+    '#content .tw-main h1.tw-h1{font-size:2.125rem!important;line-height:1.35!important;font-weight:700!important;letter-spacing:-.02em!important;color:#0E1A24!important;margin:.75rem 0 .875rem!important;word-break:keep-all;text-wrap:balance}',
+    '#content .tw-main .editorjs-content h2.ej-heading{font-size:1.5rem!important;line-height:1.4!important;font-weight:700!important;color:#0E1A24!important;margin:2.75rem 0 .875rem!important;scroll-margin-top:110px;word-break:keep-all}',
+    '#content .tw-main .editorjs-content h3{font-size:1.25rem!important;margin:2rem 0 .625rem!important;scroll-margin-top:110px}',
+    '#content .tw-main p.tw-meta{font-size:.8125rem!important;line-height:1.6!important;color:#5b6670!important;padding-bottom:1.125rem;border-bottom:1px solid #e3e7ea;margin-bottom:1.5rem!important}',
+    '#content .tw-main p.tw-ans{padding-left:1rem;border-left:3px solid #0E1A24}',
+    '#content .tw-main table{width:100%!important;border-collapse:collapse!important;border:0!important;border-top:1px solid #9aa7b5!important;box-shadow:none!important;border-radius:0!important;font-size:.9375rem!important}',
+    '#content .tw-main table :is(th,td){border:0!important;border-bottom:1px solid #e3e7ea!important;padding:.75rem .875rem!important;text-align:left;vertical-align:top;line-height:1.6!important;color:#1f2933!important;background:#fff!important;border-radius:0!important}',
+    '#content .tw-main table tr:first-child th,#content .tw-main table thead th{background:#e8eef4!important;font-weight:700!important;color:#0E1A24!important;border-bottom:1px solid #c9d2dc!important}',
+    '#content .tw-main .tessol-mixed{display:grid!important;grid-template-columns:120px minmax(0,1fr)!important;gap:1.25rem!important;align-items:center!important;padding:1.25rem 0!important;margin:1.5rem 0!important;border-top:1px solid #e3e7ea!important;border-bottom:1px solid #e3e7ea!important;background:none!important;box-shadow:none!important;border-radius:0!important}',
+    '#content .tw-main .tessol-mixed .tessol-mixed__media{grid-column:1!important;grid-row:1!important;max-width:120px!important;margin:0!important;border-radius:0!important;background:#fff!important}',
+    '#content .tw-main .tessol-mixed .tessol-mixed__media img{width:100%!important;height:auto!important;object-fit:contain!important;border-radius:0!important}',
+    '#content .tw-main .tessol-mixed .tessol-mixed__copy{grid-column:2!important;grid-row:1!important;padding:0!important;margin:0!important}',
+    '#content .tw-main .tessol-mixed .tessol-mixed__title{font-weight:700!important;font-size:1.0625rem!important;margin:0 0 .25rem!important;color:#0E1A24!important}',
+    '#content .tw-main .tessol-mixed .tessol-mixed__text{font-size:.9375rem!important;line-height:1.6!important;color:#4a5560!important;margin:0 0 .5rem!important}',
+    '#content .tw-main .tessol-mixed .tessol-mixed__cta{background:none!important;color:#0b4ea2!important;padding:0!important;border:0!important;box-shadow:none!important;font-weight:500!important}',
     '.tw-crumb{font-size:.8125rem;color:#5b6670;line-height:1.5}.tw-crumb a{color:#5b6670;text-decoration:none}.tw-crumb a:hover{color:#0E1A24;text-decoration:underline}.tw-crumb i{font-style:normal;color:#b4bcc6;margin:0 .4375rem}',
     '.tw-side{position:sticky;top:96px;max-height:calc(100vh - 112px);overflow:auto;font-size:.875rem;border-right:1px solid #e3e7ea;padding:0 16px 24px 0}',
     '.tw-side h4{font-size:.75rem;font-weight:700;color:#5b6670;letter-spacing:.02em;margin:1.25rem 0 .375rem;text-transform:uppercase}',
@@ -64,8 +64,8 @@ window.__TESSOL_WIKI_DATA={"home":"/wiki/home","groups":[{"id":"home","name":"ê¸
     '.tw-mbar button{flex:1;border:0;background:none;padding:.75rem 1rem;font:inherit;font-size:.875rem;font-weight:500;text-align:left;color:#0E1A24}.tw-mbar button+button{border-left:1px solid #e3e7ea}',
     '.tw-lay.m-side .tw-side,.tw-lay.m-toc .tw-toc{display:block;padding:1rem 0;border-bottom:1px solid #e3e7ea}',
     '.tw-crumb{margin-top:1rem}.tw-crumb span[aria-current],.tw-crumb i:last-of-type{display:none}.tw-main h1.tw-h1{font-size:1.5625rem!important}.tw-main .editorjs-content h2.ej-heading{font-size:1.3125rem!important;margin-top:2.25rem!important}',
-    '.tw-main .editorjs-content>.tessol-section>.container>p,.tw-main .editorjs-content>.tessol-section>.container>:is(ul,ol)>li{font-size:1.0625rem}',
-    '.tw-main table{display:block;overflow-x:auto}.tw-main .tessol-mixed{grid-template-columns:72px minmax(0,1fr)!important}.tw-main .tessol-mixed .tessol-mixed__media{max-width:72px!important}}'
+    '#content .tw-main .editorjs-content>.tessol-section>.container>p,#content .tw-main .editorjs-content>.tessol-section>.container>:is(ul,ol)>li{font-size:1.0625rem}',
+    '#content .tw-main table{display:block;overflow-x:auto}.tw-main .tessol-mixed{grid-template-columns:72px minmax(0,1fr)!important}.tw-main .tessol-mixed .tessol-mixed__media{max-width:72px!important}}'
   ].join('');
 
   function search(q) {
@@ -126,6 +126,7 @@ window.__TESSOL_WIKI_DATA={"home":"/wiki/home","groups":[{"id":"home","name":"ê¸
     var t = root.querySelector('h1, h2.ej-heading, h2');
     if (t && t.tagName !== 'H1' && !document.querySelector('h1')) { var h1 = document.createElement('h1'); h1.innerHTML = t.innerHTML; t.parentNode.replaceChild(h1, t); t = h1; }
     if (t) t.classList.add('tw-h1');
+    Array.prototype.forEach.call(root.querySelectorAll(':scope>.tessol-section>.container'), function (c) { c.style.setProperty('padding-top', '0', 'important'); c.style.setProperty('padding-bottom', '0', 'important'); });
     var cr = crumbs(doc, g), nav = document.createElement('nav'); nav.className = 'tw-crumb'; nav.setAttribute('aria-label', 'í˜„ìž¬ ìœ„ì¹˜');
     nav.innerHTML = cr.map(function (x, i) { return i < cr.length - 1 ? '<a href="' + x[1] + '">' + esc(x[0]) + '</a><i>/</i>' : '<span aria-current="page">' + esc(x[0]) + '</span>'; }).join('');
     if (t) t.parentNode.insertBefore(nav, t);
