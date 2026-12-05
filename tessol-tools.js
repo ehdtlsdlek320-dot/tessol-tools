@@ -1041,7 +1041,7 @@ if(ro)ro.observe(f)}
 function hello(f){var n=0,t=setInterval(function(){try{f.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}cmd(f,"addEventListener",["onStateChange"]);cmd(f,"unloadModule",["captions"]);cmd(f,"unloadModule",["cc"]);if(f.__ps)cmd(f,"pauseVideo");if(++n>12)clearInterval(t)},400)}
 window.addEventListener("message",function(e){if(!/youtube/.test(e.origin))return;var d;try{d=JSON.parse(e.data)}catch(x){return}var st=d.event==="onStateChange"?d.info:(d.info&&typeof d.info.playerState==="number"?d.info.playerState:null);if(st===null)return;
 [].forEach.call(document.querySelectorAll("iframe.tt-ytbg"),function(f){if(f.contentWindow!==e.source||!f.__cov)return;clearTimeout(f.__ct);
-if(st===1){if(f.__ps){cmd(f,"pauseVideo");return}f.__ct=setTimeout(function(){f.__cov.classList.add("off")},350);if(!f.__cc){f.__cc=1;cmd(f,"unloadModule",["captions"]);cmd(f,"unloadModule",["cc"])}}else if(st===0||st===-1)f.__cov.classList.remove("off")})});
+if(st===1){if(f.__ps){cmd(f,"pauseVideo");return}f.__ct=setTimeout(function(){f.__cov.classList.add("off")},1300);if(!f.__cc){f.__cc=1;cmd(f,"unloadModule",["captions"]);cmd(f,"unloadModule",["cc"])}}else if(st===0||st===-1)f.__cov.classList.remove("off")})});
 function run(){if(!document.getElementById("tt-yt-css")){var s=document.createElement("style");s.id="tt-yt-css";s.textContent=css;document.head.appendChild(s)}[].forEach.call(document.querySelectorAll("iframe"),prep)}
 run();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);
 new MutationObserver(function(ms){ms.forEach(function(m){var f=m.target;if(m.type==="attributes"&&f.tagName==="IFRAME"){var v=f.getAttribute(m.attributeName)||"";if(!YT.test(v))return;
