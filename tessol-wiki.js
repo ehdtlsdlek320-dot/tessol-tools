@@ -39,6 +39,7 @@ window.__TESSOL_WIKI_DATA={"home":"/wiki/home","groups":[{"id":"home","name":"ê¸
     '#content .tw-main .tessol-mixed .tessol-mixed__title{font-weight:700!important;font-size:1.0625rem!important;margin:0 0 .25rem!important;color:#0E1A24!important}',
     '#content .tw-main .tessol-mixed .tessol-mixed__text{font-size:.9375rem!important;line-height:1.6!important;color:#4a5560!important;margin:0 0 .5rem!important}',
     '#content .tw-main .tessol-mixed .tessol-mixed__cta{background:none!important;color:#0b4ea2!important;padding:0!important;border:0!important;box-shadow:none!important;font-weight:500!important}',
+    '#content .tw-main table.editorjs-table :is(th,td){width:auto!important;text-align:left!important;border-left:0!important;border-right:0!important;box-shadow:none!important;background-image:none!important}#content .tw-main table.editorjs-table td{background:#fff!important;font-weight:400!important}',
     '.tw-crumb{font-size:.8125rem;color:#5b6670;line-height:1.5}.tw-crumb a{color:#5b6670;text-decoration:none}.tw-crumb a:hover{color:#0E1A24;text-decoration:underline}.tw-crumb i{font-style:normal;color:#b4bcc6;margin:0 .4375rem}',
     '.tw-side{position:sticky;top:96px;max-height:calc(100vh - 112px);overflow:auto;font-size:.875rem;border-right:1px solid #e3e7ea;padding:0 16px 24px 0}',
     '.tw-side h4{font-size:.75rem;font-weight:700;color:#5b6670;letter-spacing:.02em;margin:1.25rem 0 .375rem;text-transform:uppercase}',
