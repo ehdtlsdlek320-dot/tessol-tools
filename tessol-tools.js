@@ -768,7 +768,7 @@
 })();
 /* 제품 찾기: 본문에 [[TESSOL-TOOL:finder]]가 있으면 tessol-finder.min.js를 같은 경로에서 불러옵니다(2026-11-25). */
 (function () { var c = document.currentScript, src = c && c.src, n = 0, done = false; if (!src) return; function go() { if (done) return; if (document.body && document.body.textContent.indexOf('[[TESSOL-TOOL:finder') >= 0) { done = true; var u = src.replace(/tessol-tools(\.min)?\.js/, 'tessol-finder.min.js'), H = ['', 'fastly.', 'gcore.'], t = 0; (function ld() { var s = document.createElement('script'); s.src = t ? u.replace('//cdn.jsdelivr.net/', '//' + H[t] + 'jsdelivr.net/') : u; s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); }; document.body.appendChild(s); })(); } else if (++n < 20) setTimeout(go, 500); } go(); document.addEventListener('DOMContentLoaded', go); window.addEventListener('load', go); window.addEventListener('pageshow', go); document.addEventListener('hah:content-swapped', function () { if (!done) { n = 0; go(); } }); })();
-;(function(){if(window.__TESSOL_ZR||window.__TESSOL_PFNAV)return;window.__TESSOL_PFNAV='2';
+;(function(){/* 12-06: 솔루션 메뉴는 제스뮤 B21이 관리자 메뉴 직접 추가로 회신돼 원복 스위치(__TESSOL_ZR)와 무관하게 켬 */if(window.__TESSOL_PFNAV)return;window.__TESSOL_PFNAV='2';
 var U='/guide/product-finder',L='솔루션',LT='산업별 솔루션';
 var IND=[['pharma','제약·바이오'],['hospital','병원·혈액원·검사실'],['food','식품·콜드체인 물류'],['electronics','반도체·전자·제조'],['lab','교정·시험소'],['power','전력·설비 유지보수'],['process','공정·플랜트 계장'],['building','건물·시설 관리'],['iot','스마트팩토리·원격 모니터링'],['marine','해양·수중'],['research','대학·연구소']];
 function css(){if(document.getElementById('tt-pfnav-css'))return;var s=document.createElement('style');s.id='tt-pfnav-css';
