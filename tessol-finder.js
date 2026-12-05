@@ -61,6 +61,7 @@
     var self = this;
     this.fromUrl();
     window.addEventListener('popstate', function () { self.fromUrl(); self.render(false); });
+    window.addEventListener('hashchange', function () { if (!/^#[a-z0-9.-]+$/i.test(location.hash)) return; self.fromUrl(); self.go(self.path, true); });
     host.addEventListener('click', function (e) {
       var b = e.target.closest('[data-pf]'); if (!b) return;
       var a = b.getAttribute('data-pf');
@@ -83,13 +84,13 @@
     return n;
   };
   Finder.prototype.fromUrl = function () {
-    var m = location.search.match(/[?&]q=([a-z0-9.-]+)/i), p = m ? m[1].split('.') : [];
+    var m = location.hash.match(/^#([a-z0-9.-]+)$/i) || location.search.match(/[?&]q=([a-z0-9.-]+)/i), p = m ? m[1].split('.') : [];
     while (p.length && !this.node(p)) p.pop();
     this.path = p;
   };
   Finder.prototype.go = function (p, soft) {
     this.path = p;
-    var url = location.pathname + (p.length ? '?q=' + p.join('.') : '') + location.hash;
+    var url = location.pathname + (p.length ? '?q=' + p.join('.') : '');
     try { history.pushState({ pf: p.join('.') }, '', url); } catch (e) {}
     this.render(soft ? 'soft' : true);
   };
