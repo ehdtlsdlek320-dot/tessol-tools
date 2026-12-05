@@ -1,0 +1,16 @@
+{
+  "home": "/wiki",
+  "groups": [
+    {"id": "home", "name": "기술 위키", "hub": "/wiki"},
+    {"id": "madgetech", "name": "MadgeTech", "hub": "/wiki/madgetech"},
+    {"id": "digi-ncd", "name": "Digi · NCD 무선 센서", "hub": "/wiki/digi-ncd"},
+    {"id": "glossary", "name": "용어 사전", "hub": "/wiki/glossary"}
+  ],
+  "ppl": {"jung": {"@type": "Person", "name": "정광호", "jobTitle": "계측기사업부 총괄 차장"}},
+  "docs": [
+    {"u": "/wiki/madgetech/first-install", "t": "MadgeTech 4 처음 설치하기", "nav": "처음 설치하기", "g": "madgetech", "sub": "데이터로거", "s": "설치 순서", "k": "MadgeTech 4 설치 software", "d": "2026-12-04", "a": "jung", "type": "howto"},
+    {"u": "/wiki/madgetech/logger-not-detected", "t": "MadgeTech 데이터로거가 PC에서 인식되지 않을 때", "nav": "PC에서 인식되지 않을 때", "g": "madgetech", "sub": "데이터로거", "s": "IFC400 드라이버, 접촉", "k": "IFC400 USB 인식 안 됨 드라이버", "d": "2026-12-04", "a": "jung", "type": "trouble", "about": [["MadgeTech IFC400", "/products/logger/datalogger-accessory/madgetech-ifc400"]]},
+    {"u": "/wiki/madgetech/rfc1000-disconnect", "t": "RFC1000 무선 연결이 끊길 때", "nav": "연결이 끊길 때", "g": "madgetech", "sub": "무선", "s": "", "k": "RFC1000 무선 끊김", "d": "2026-12-04", "a": "jung", "type": "trouble"},
+    {"u": "/wiki/glossary/mean-kinetic-temperature", "t": "평균 운동 온도(MKT)", "g": "glossary", "s": "정의", "k": "MKT mean kinetic temperature", "d": "2026-12-03", "a": "jung", "type": "term", "term": "평균 운동 온도"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "home": "/wiki",
+  "groups": [
+    {"id": "home", "name": "기술 위키", "hub": "/wiki"}
+  ],
+  "ppl": {
+    "jung": {"@type": "Person", "name": "정광호", "jobTitle": "계측기사업부 총괄 차장", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
+    "seol": {"@type": "Person", "name": "설대환", "jobTitle": "교정사업부 교정1팀 팀장", "url": "https://www.tessol.com/about/experts#seol", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
+    "han": {"@type": "Person", "name": "한동엽", "jobTitle": "교정사업부 교정2팀 팀장", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
+    "seo": {"@type": "Person", "name": "서상덕", "jobTitle": "교정사업부 교정3팀 팀장", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
+    "yang": {"@type": "Person", "name": "양도현", "jobTitle": "밸리데이션사업부 총괄", "url": "https://www.tessol.com/about/experts#yang", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
+    "jeon": {"@type": "Person", "name": "전일남", "jobTitle": "밸리데이션사업부 부팀장", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
+    "park": {"@type": "Person", "name": "박소현", "jobTitle": "마케팅팀 에디터", "worksFor": {"@id": "https://www.tessol.com/#organization"}}
+  },
+  "docs": []
+}

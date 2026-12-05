@@ -15,3 +15,8 @@
 
 상품 상세 본문 문단에 `[[TESSOL-TOOL:config]]`(또는 `[[TESSOL-TOOL:config:슬러그]]`)를 넣으면 주문 모델명 조합기와 실사 외형 조합 이미지가 그려집니다.
 제품별 주문 코드표는 `tessol-config.js`의 `CFG`에, 외형 이미지 조각은 `cfg/<제품>/`에 있습니다.
+
+## 기술 위키 (`tessol-wiki.js`)
+
+`/wiki` 주소에서만 `tessol-tools.js`가 `tessol-wiki.min.js`를 불러옵니다. 본문·링크는 CMS 페이지 빌더가 서버 HTML로 내보내고, 이 스크립트는 좌측 문서 메뉴·목차·위키 검색·위치 표시·H1·구조화 데이터(TechArticle·BreadcrumbList·DefinedTerm)만 더합니다.
+문서 목록은 `wiki/data.json`(CMS에 실제 저장된 문서만), 화면 코드는 `wiki/wiki_core.js`, 빌드는 `python3 wiki/build.py`.
