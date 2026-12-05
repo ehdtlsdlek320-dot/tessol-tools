@@ -1,7 +1,7 @@
 {
-  "home": "/wiki",
+  "home": "/wiki/home",
   "groups": [
-    {"id": "home", "name": "기술 위키", "hub": "/wiki"}
+    {"id": "home", "name": "기술 위키", "hub": "/wiki/home"}
   ],
   "ppl": {
     "jung": {"@type": "Person", "name": "정광호", "jobTitle": "계측기사업부 총괄 차장", "worksFor": {"@id": "https://www.tessol.com/#organization"}},
