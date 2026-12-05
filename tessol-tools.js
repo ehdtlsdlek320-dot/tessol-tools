@@ -1024,7 +1024,7 @@ function fix(u){if(!u||!YT.test(u))return u;var a=document.createElement("a");a.
 var set={rel:0,iv_load_policy:3,cc_load_policy:0,modestbranding:1,playsinline:1,enablejsapi:1,origin:location.origin,hl:"ko"};if(bg){set.controls=0;set.disablekb=1;set.fs=0}
 for(var k in set)q.set(k,set[k]);a.search="?"+q.toString();return a.href}
 function cmd(f,fn,args){try{f.contentWindow.postMessage(JSON.stringify({event:"command",func:fn,args:args||[],id:1,channel:"widget"}),"*")}catch(e){}}
-var css="iframe.tt-ytbg{pointer-events:none!important;scale:1.12}.tt-ytcover{position:absolute;inset:0;background:#0b1a2b center/cover no-repeat;transition:opacity .5s;pointer-events:none;z-index:2}.tt-ytcover.off{opacity:0}";
+var css="iframe.tt-ytbg{pointer-events:none!important;scale:1.25}.tt-ytcover{position:absolute;inset:0;background:#0b1a2b center/cover no-repeat;transition:opacity .5s;pointer-events:none;z-index:2}.tt-ytcover.off{opacity:0}";
 var ro=window.ResizeObserver?new ResizeObserver(function(){setTimeout(tick,50)}):null;setInterval(tick,600);
 function vis(f){if(!(f.offsetWidth>0&&f.offsetHeight>0))return false;for(var e=f;e&&e!==document.body;e=e.parentElement){var c=getComputedStyle(e);if(c.visibility==="hidden"||+c.opacity<.05)return false}return true}
 function tick(){if(document.hidden)return;[].forEach.call(document.querySelectorAll("iframe.tt-ytbg"),function(f){vis(f)?show(f):hide(f)})}
