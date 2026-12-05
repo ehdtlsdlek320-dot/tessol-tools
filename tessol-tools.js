@@ -1024,28 +1024,26 @@ function fix(u){if(!u||!YT.test(u))return u;var a=document.createElement("a");a.
 var set={rel:0,iv_load_policy:3,cc_load_policy:0,modestbranding:1,playsinline:1,enablejsapi:1,origin:location.origin,hl:"ko"};if(bg){set.controls=0;set.disablekb=1;set.fs=0}
 for(var k in set)q.set(k,set[k]);a.search="?"+q.toString();return a.href}
 function cmd(f,fn,args){try{f.contentWindow.postMessage(JSON.stringify({event:"command",func:fn,args:args||[],id:1,channel:"widget"}),"*")}catch(e){}}
-var css="iframe.tt-ytbg{pointer-events:none!important;scale:1.25}.tt-ytcover{position:absolute;inset:0;background:#0b1a2b center/cover no-repeat;transition:opacity .5s;pointer-events:none;z-index:2}.tt-ytcover.off{opacity:0}";
+var css="iframe.tt-ytbg{pointer-events:none!important;scale:1.25}.tt-ytcover{position:absolute;inset:0;background:#0b1a2b center/cover no-repeat;transition:opacity .5s;pointer-events:none;z-index:2}.tt-ytcover.off{opacity:0}iframe.tt-ytbg.tt-ytfree{pointer-events:auto!important}";
 var ro=window.ResizeObserver?new ResizeObserver(function(){setTimeout(tick,50)}):null;setInterval(tick,600);
 function vis(f){if(!(f.offsetWidth>0&&f.offsetHeight>0))return false;for(var e=f;e&&e!==document.body;e=e.parentElement){var c=getComputedStyle(e);if(c.visibility==="hidden"||+c.opacity<.05)return false}return true}
 function tick(){if(document.hidden)return;[].forEach.call(document.querySelectorAll("iframe.tt-ytbg"),function(f){vis(f)?show(f):hide(f)})}
-function show(f){if(!f.__u||f.__on)return;f.__on=1;f.__cc=0;f.__cov.classList.remove("off");f.setAttribute("src",f.__u)}
+function show(f){if(!f.__u||f.__on)return;f.__on=1;f.__cc=0;f.__play=0;f.classList.remove("tt-ytfree");var c=f.__cov;if(!c.style.backgroundImage){var v=idOf(f.__u);c.style.backgroundImage="url(https://i.ytimg.com/vi/"+v+"/hq720.jpg),url(https://i.ytimg.com/vi/"+v+"/hqdefault.jpg)"}c.classList.remove("off");f.setAttribute("src",f.__u)}
 function hide(f){if(!f.__on)return;f.__on=0;clearTimeout(f.__ct);f.__cov.classList.remove("off");f.setAttribute("src","about:blank")}
 function prep(f){var u=f.getAttribute("data-ttu")||f.getAttribute("src")||f.getAttribute("data-src")||"";if(!YT.test(u))return;
 if(!BG(u)){["src","data-src"].forEach(function(at){var v=f.getAttribute(at);if(v&&YT.test(v)){var n=fix(v);if(n!==v)f.setAttribute(at,n)}});return}
 if(f.__ttc)return;f.__ttc=1;f.__u=fix(u);f.classList.add("tt-ytbg");if(f.getAttribute("data-src"))f.setAttribute("data-src",f.__u);
 var p=f.parentNode;if(getComputedStyle(p).position==="static")p.style.position="relative";p.style.overflow="hidden";
-var c=document.createElement("div");c.className="tt-ytcover";c.style.backgroundImage="url(https://i.ytimg.com/vi/"+idOf(u)+"/hqdefault.jpg)";p.insertBefore(c,f.nextSibling);f.__cov=c;
-f.addEventListener("load",function(){if(f.__on)hello(f)});
+var c=document.createElement("div");c.className="tt-ytcover";p.insertBefore(c,f.nextSibling);f.__cov=c;
+f.addEventListener("load",function(){if(!f.__on)return;hello(f);var s=f.getAttribute("src");setTimeout(function(){if(f.__on&&!f.__play&&f.getAttribute("src")===s)cmd(f,"playVideo")},8000);setTimeout(function(){if(f.__on&&!f.__play&&f.getAttribute("src")===s){f.__cov.classList.add("off");f.classList.add("tt-ytfree")}},12000)});
 if(vis(f)){var s=f.getAttribute("src");if(s===f.__u)f.__on=1;else show(f)}else if(f.getAttribute("src")!=="about:blank")f.setAttribute("src","about:blank");
 if(ro)ro.observe(f)}
-function hello(f){var n=0,t=setInterval(function(){try{f.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}cmd(f,"addEventListener",["onStateChange"]);cmd(f,"unloadModule",["captions"]);cmd(f,"unloadModule",["cc"]);if(++n>12)clearInterval(t)},400)}
+function hello(f){var n=0,h=0,t=setInterval(function(){if(!f.__on||f.__play&&++h>4||++n>75)return clearInterval(t);try{f.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}cmd(f,"addEventListener",["onStateChange"]);cmd(f,"unloadModule",["captions"]);cmd(f,"unloadModule",["cc"])},400)}
 window.addEventListener("message",function(e){if(!/youtube/.test(e.origin))return;var d;try{d=JSON.parse(e.data)}catch(x){return}var st=d.event==="onStateChange"?d.info:(d.info&&typeof d.info.playerState==="number"?d.info.playerState:null);if(st===null)return;
 [].forEach.call(document.querySelectorAll("iframe.tt-ytbg"),function(f){if(f.contentWindow!==e.source||!f.__cov)return;clearTimeout(f.__ct);
-if(st===1){f.__ct=setTimeout(function(){f.__cov.classList.add("off")},3000);if(!f.__cc){f.__cc=1;cmd(f,"unloadModule",["captions"]);cmd(f,"unloadModule",["cc"])}}else if(st===0||st===-1)f.__cov.classList.remove("off")})});
+if(st===1){f.__play=1;f.__ct=setTimeout(function(){f.__cov.classList.add("off")},f.classList.contains("tt-ytfree")?0:3000);if(!f.__cc){f.__cc=1;cmd(f,"unloadModule",["captions"]);cmd(f,"unloadModule",["cc"])}}else if((st===0||st===-1)&&!f.classList.contains("tt-ytfree"))f.__cov.classList.remove("off")})});
 function run(){if(!document.getElementById("tt-yt-css")){var s=document.createElement("style");s.id="tt-yt-css";s.textContent=css;document.head.appendChild(s)}[].forEach.call(document.querySelectorAll("iframe"),prep)}
 run();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);
 new MutationObserver(function(ms){ms.forEach(function(m){var f=m.target;if(m.type==="attributes"&&f.tagName==="IFRAME"){var v=f.getAttribute(m.attributeName)||"";if(!YT.test(v))return;
 if(f.__ttc){if(m.attributeName==="src"){if(N(v)!==N(f.__u))f.__u=fix(v);if(vis(f)){if(!f.__on){f.__on=1;f.__cc=0;f.__cov.classList.remove("off")}if(v!==f.__u)f.setAttribute("src",f.__u)}else{f.__on=0;f.setAttribute("src","about:blank")}}}else if(fix(v)!==v)f.setAttribute(m.attributeName,fix(v))}
 else if(m.addedNodes)[].forEach.call(m.addedNodes,function(n){if(n.nodeType===1){if(n.tagName==="IFRAME")prep(n);else if(n.querySelectorAll)[].forEach.call(n.querySelectorAll("iframe"),prep)}})})}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:["src","data-src"]})})();
-/* 기술 위키: /wiki 주소에서 tessol-wiki.min.js를 같은 경로에서 불러옵니다(2026-12-05). */
-(function () { var c = document.currentScript, src = c && c.src; if (!src || window.__TESSOL_WIKI_LD) return; window.__TESSOL_WIKI_LD = 1; var done = false; function go() { if (done || !/^\/wiki(\/|$)/.test(location.pathname)) return; done = true; var u = src.replace(/tessol-tools(\.min)?\.js/, 'tessol-wiki.min.js'), H = ['', 'fastly.', 'gcore.'], t = 0; (function ld() { var s = document.createElement('script'); s.src = t ? u.replace('//cdn.jsdelivr.net/', '//' + H[t] + 'jsdelivr.net/') : u; s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); }; (document.body || document.head).appendChild(s); })(); } go(); document.addEventListener('DOMContentLoaded', go); document.addEventListener('hah:content-swapped', go); })();
