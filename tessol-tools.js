@@ -1013,3 +1013,36 @@ function add(){if(!document.getElementById("tt-mfix-css")){var s=document.create
 var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while((n=tw.nextNode()))if(n.textContent.indexOf("무료")>-1&&!/SCRIPT|STYLE/.test(n.parentNode.nodeName))n.textContent=n.textContent.replace(/\s*무료\s*(견적|상담)/g," $1").replace(/^ /,"");
 [].forEach.call(document.querySelectorAll('a[href]'),function(a){var h=a.getAttribute("href").replace(/^https?:\/\/(www\.)?tessol\.com/,"").replace(/\/+$/,"");if(LM[h])a.setAttribute("href",LM[h])})}
 add();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add);window.addEventListener("load",add)})();
+
+/* 유튜브 영상 깔끔하게(12-05): 자동재생·음소거 배경 영상(메가메뉴·히어로)은 보일 때만 불러오고, 숨으면 멈춤. 버튼·자막·제목은 덮개+클릭 막기로 가림. 나머지 영상도 자막·추천·주석 끔 */
+(function(){if(window.__TT_YT)return;window.__TT_YT=1;
+var N=function(u){return(u||"").replace(/&amp;/g,"&").replace(/amp;/g,"")};
+var YT=/youtube(-nocookie)?\.com\/embed\//;
+var BG=function(u){u=N(u);return /[?&]autoplay=1/.test(u)&&/[?&]mute=1/.test(u)};
+var idOf=function(u){var m=u.match(/\/embed\/([\w-]{6,})/);return m?m[1]:""};
+function fix(u){if(!u||!YT.test(u))return u;var a=document.createElement("a");a.href=N(u);a.hostname="www.youtube-nocookie.com";var q=new URLSearchParams(a.search),bg=BG(u);
+var set={rel:0,iv_load_policy:3,cc_load_policy:0,modestbranding:1,playsinline:1,enablejsapi:1,origin:location.origin,hl:"ko"};if(bg){set.controls=0;set.disablekb=1;set.fs=0}
+for(var k in set)q.set(k,set[k]);a.search="?"+q.toString();return a.href}
+function cmd(f,fn,args){try{f.contentWindow.postMessage(JSON.stringify({event:"command",func:fn,args:args||[],id:1,channel:"widget"}),"*")}catch(e){}}
+var css="iframe.tt-ytbg{pointer-events:none!important;transform:scale(1.12);transform-origin:center}.tt-ytcover{position:absolute;inset:0;background:#0b1a2b center/cover no-repeat;transition:opacity .5s;pointer-events:none;z-index:2}.tt-ytcover.off{opacity:0}";
+var ro=window.ResizeObserver?new ResizeObserver(function(es){es.forEach(function(e){var f=e.target;if(e.contentRect.width>0)show(f);else hide(f)})}):null;
+function vis(f){return f.offsetWidth>0&&f.offsetHeight>0}
+function show(f){if(!f.__u)return;if(!f.__on){f.__on=1;f.__cov.classList.remove("off");f.setAttribute("src",f.__u)}else if(f.__ps){f.__ps=0;cmd(f,"playVideo")}}
+function hide(f){if(f.__on&&!f.__ps){f.__ps=1;cmd(f,"pauseVideo");f.__cov.classList.remove("off")}}
+function prep(f){var u=f.getAttribute("data-ttu")||f.getAttribute("src")||f.getAttribute("data-src")||"";if(!YT.test(u))return;
+if(!BG(u)){["src","data-src"].forEach(function(at){var v=f.getAttribute(at);if(v&&YT.test(v)){var n=fix(v);if(n!==v)f.setAttribute(at,n)}});return}
+if(f.__ttc)return;f.__ttc=1;f.__u=fix(u);f.classList.add("tt-ytbg");if(f.getAttribute("data-src"))f.setAttribute("data-src",f.__u);
+var p=f.parentNode;if(getComputedStyle(p).position==="static")p.style.position="relative";p.style.overflow="hidden";
+var c=document.createElement("div");c.className="tt-ytcover";c.style.backgroundImage="url(https://i.ytimg.com/vi/"+idOf(u)+"/hqdefault.jpg)";p.insertBefore(c,f.nextSibling);f.__cov=c;
+f.addEventListener("load",function(){if(f.__on)hello(f)});
+if(vis(f)){var s=f.getAttribute("src");if(s===f.__u)f.__on=1;else show(f)}else if(f.getAttribute("src")!=="about:blank")f.setAttribute("src","about:blank");
+if(ro)ro.observe(f);else if(!vis(f))show(f)}
+function hello(f){var n=0,t=setInterval(function(){try{f.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}cmd(f,"addEventListener",["onStateChange"]);cmd(f,"unloadModule",["captions"]);cmd(f,"unloadModule",["cc"]);if(f.__ps)cmd(f,"pauseVideo");if(++n>12)clearInterval(t)},400)}
+window.addEventListener("message",function(e){if(!/youtube/.test(e.origin))return;var d;try{d=JSON.parse(e.data)}catch(x){return}var st=d.event==="onStateChange"?d.info:(d.info&&typeof d.info.playerState==="number"?d.info.playerState:null);if(st===null)return;
+[].forEach.call(document.querySelectorAll("iframe.tt-ytbg"),function(f){if(f.contentWindow!==e.source||!f.__cov)return;clearTimeout(f.__ct);
+if(st===1){if(f.__ps){cmd(f,"pauseVideo");return}f.__ct=setTimeout(function(){f.__cov.classList.add("off")},350);if(!f.__cc){f.__cc=1;cmd(f,"unloadModule",["captions"]);cmd(f,"unloadModule",["cc"])}}else if(st===0||st===-1)f.__cov.classList.remove("off")})});
+function run(){if(!document.getElementById("tt-yt-css")){var s=document.createElement("style");s.id="tt-yt-css";s.textContent=css;document.head.appendChild(s)}[].forEach.call(document.querySelectorAll("iframe"),prep)}
+run();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);
+new MutationObserver(function(ms){ms.forEach(function(m){var f=m.target;if(m.type==="attributes"&&f.tagName==="IFRAME"){var v=f.getAttribute(m.attributeName)||"";if(!YT.test(v))return;
+if(f.__ttc){if(m.attributeName==="src"&&N(v)!==N(f.__u)){f.__u=fix(v);f.__on=0;f.__ps=0;f.setAttribute("src","about:blank");if(vis(f))show(f)}}else if(fix(v)!==v)f.setAttribute(m.attributeName,fix(v))}
+else if(m.addedNodes)[].forEach.call(m.addedNodes,function(n){if(n.nodeType===1){if(n.tagName==="IFRAME")prep(n);else if(n.querySelectorAll)[].forEach.call(n.querySelectorAll("iframe"),prep)}})})}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:["src","data-src"]})})();
