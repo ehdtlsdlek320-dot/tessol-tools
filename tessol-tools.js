@@ -1041,6 +1041,11 @@ add();if(document.readyState==="loading")document.addEventListener("DOMContentLo
   function tx(e) { return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; }
   function nb(s) { return String(s || '').replace(/\s*\|\s*/g, ' / '); }
 
+  /* GA4: GTM이 넣은 Google 태그(G-52K0YW8T0M)가 dataLayer의 gtag 명령을 그대로 처리합니다(GTM 수정 없이). 맞춤 측정기준 finder_industry·finder_use·finder_product */
+  function ga(ev, p) { try { var dl = window.dataLayer = window.dataLayer || []; p = p || {}; p.send_to = 'G-52K0YW8T0M'; (function () { dl.push(arguments); })('event', ev, p); } catch (e) {} }
+  function gp(o, x) { x = x || {}; x.finder_industry = String(o.ind || '').slice(0, 100); x.finder_use = String((o.picks || []).join(' > ') || '(용도 선택 전)').slice(0, 100); return x; }
+  var sentSel = {};
+
   /* 1) 산업별 솔루션: 왼쪽 '고른 내용'을 읽어 저장 */
   function snap(clk) {
     var st = document.querySelector('.pf-stage'); if (!st) return;
@@ -1053,6 +1058,8 @@ add();if(document.readyState==="loading")document.addEventListener("DOMContentLo
     o.h = h; o.t = Date.now(); o.res = st.querySelectorAll('.pf-list > .pf-it').length || 0;
     if (clk) { o.pick = clk.n; o.rank = clk.r; o.act = clk.a; }
     wr(PFK, o);
+    if (o.res && !clk) { var sk = o.ind + '|' + (o.picks || []).join('|'); if (!sentSel[sk]) { sentSel[sk] = 1; ga('finder_select', gp(o, { finder_results: o.res })); } }
+    if (clk && clk.n) ga('finder_click', gp(o, { finder_product: String(clk.n).slice(0, 100), finder_rank: clk.r, finder_action: clk.a === '견적 문의' ? 'quote' : 'detail' }));
     /* 방문 기록에도 한 줄(같은 조건이면 고쳐 씀) */
     var j = rd('tessol_jr'); if (!j || j.v !== 2 || !j.p) return;
     var pg = ('/guide/product-finder#' + h).slice(0, 120), ttl = ('산업별 솔루션: ' + [ind].concat(picks).join(' > ')).slice(0, 80), sec = Math.floor(Date.now() / 1000), last = j.p[j.p.length - 1];
@@ -1130,9 +1137,16 @@ add();if(document.readyState==="loading")document.addEventListener("DOMContentLo
     var v = b.slice(0, 3).join(' | ');
     if (p) { pg.searchParams.set('p', v); o.page = pg.href; } else o.qp = v;
     o.tr = 1;
+    if (pf && pf.ind && Date.now() - (pf.t || 0) < DAY) o.pf = { ind: String(pf.ind).slice(0, 100), use: String((pf.picks || []).join(' > ')).slice(0, 160), pick: String(pf.pick || '').slice(0, 160), rank: pf.rank || 0, res: pf.res || 0, act: String(pf.act || '').slice(0, 20), h: String(pf.h || '').slice(0, 80), at: Math.floor((pf.t || 0) / 1000) };
     u.searchParams.set('o', JSON.stringify(o));
     f.src = u.href;
   }
+  /* 문의 접수 완료(폼이 보내는 tessol-inquiry-done) → 산업별 솔루션을 거친 문의면 GA4 finder_lead */
+  window.addEventListener('message', function (e) {
+    if (!e.data || e.data.type !== 'tessol-inquiry-done' || !/workers\.dev$|tessol\.com$/.test(String(e.origin).replace(/^https?:\/\//, ''))) return;
+    var pf = rd(PFK); if (!pf || !pf.ind || Date.now() - (pf.t || 0) > DAY) return;
+    ga('finder_lead', gp(pf, { finder_product: String(pf.pick || '').slice(0, 100) }));
+  });
   function scan() { [].forEach.call(document.querySelectorAll('iframe[src*="/inquiry/?"]'), patch); }
   var mo = null, mt = 0;
   function watch() {
