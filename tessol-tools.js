@@ -1060,11 +1060,12 @@ add();if(document.readyState==="loading")document.addEventListener("DOMContentLo
     else { j.p.push([pg, ttl, sec, j.n]); if (j.p.length > 30) j.p.splice(0, j.p.length - 30); }
     wr('tessol_jr', j);
   }
-  if (/^\/guide\/product-finder/.test(location.pathname)) {
+  function onPF() { return /^\/guide\/product-finder/.test(location.pathname); }
+  {
     var lastSig = '';
-    setInterval(function () { var s = location.hash + '|' + tx(document.querySelector('.pf-side')).slice(0, 200); if (s !== lastSig) { lastSig = s; snap(); } }, 800);
+    setInterval(function () { if (!onPF()) return; var s = location.hash + '|' + tx(document.querySelector('.pf-side')).slice(0, 200); if (s !== lastSig) { lastSig = s; snap(); } }, 800);
     document.addEventListener('click', function (e) {
-      var a = e.target && e.target.closest && e.target.closest('.pf-stage a'); if (!a) return;
+      if (!onPF()) return; var a = e.target && e.target.closest && e.target.closest('.pf-stage a'); if (!a) return;
       var it = a.closest('.pf-it'), r = 0;
       if (it) { var all = [].slice.call(document.querySelectorAll('.pf-list > .pf-it')); r = all.indexOf(it) + 1; }
       snap({ n: it ? tx(it.querySelector('.pf-nm')) : '', r: r, a: /support\/quote/.test(a.getAttribute('href') || '') ? '견적 문의' : it ? '상세 보기' : '' });
@@ -1134,11 +1135,14 @@ add();if(document.readyState==="loading")document.addEventListener("DOMContentLo
     f.src = u.href;
   }
   function scan() { [].forEach.call(document.querySelectorAll('iframe[src*="/inquiry/?"]'), patch); }
+  var mo = null, mt = 0;
   function watch() {
     if (!document.getElementById('tessol-inquiry') && !/^\/support\/quote/.test(location.pathname)) return;
     scan();
-    var mo = new MutationObserver(scan); mo.observe(document.documentElement, { childList: true, subtree: true });
-    setTimeout(function () { mo.disconnect(); }, 20000);
+    if (!mo) { mo = new MutationObserver(scan); mo.observe(document.documentElement, { childList: true, subtree: true }); }
+    clearTimeout(mt); mt = setTimeout(function () { if (mo) mo.disconnect(); mo = null; }, 20000);
   }
+  /* 사이트가 페이지를 통째로 다시 읽지 않고 본문만 바꾸는 이동(hah:content-swapped)에도 다시 확인 */
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watch); else watch();
+  document.addEventListener('hah:content-swapped', watch); window.addEventListener('popstate', function () { setTimeout(watch, 300); });
 })();
