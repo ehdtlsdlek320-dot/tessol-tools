@@ -1029,3 +1029,116 @@ add();if(document.readyState==="loading")document.addEventListener("DOMContentLo
 
 /* 기술 위키: /wiki 주소에서 tessol-wiki.min.js를 같은 경로에서 불러옵니다(2026-12-05). */
 (function () { var c = document.currentScript, src = c && c.src; if (!src || window.__TESSOL_WIKI_LD) return; window.__TESSOL_WIKI_LD = 1; var done = false; function go() { if (done || !/^\/wiki(\/|$)/.test(location.pathname)) return; done = true; /* 12-06: jsDelivr 50MB 초과로 새 커밋 파일이 403 나는 일이 있어 확인된 커밋에 고정 */var u = 'https://gcore.jsdelivr.net/gh/ehdtlsdlek320-dot/tessol-tools@dfd9e3954e1192f58c3a51d6b92a39d2397831c7/tessol-wiki.min.js', H = ['', 'fastly.', 'gcore.'], t = 0; (function ld() { var s = document.createElement('script'); s.src = t ? u.replace('//cdn.jsdelivr.net/', '//' + H[t] + 'jsdelivr.net/') : u; s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); }; (document.body || document.head).appendChild(s); })(); } go(); document.addEventListener('DOMContentLoaded', go); document.addEventListener('hah:content-swapped', go); })();
+
+/* 견적 문의 '찾아오신 경로'(2026-12-06): 산업별 솔루션에서 고른 산업군·용도와 이번 방문의 유입처·본 페이지를 견적 문의 내용 끝에 붙입니다.
+   - 산업별 솔루션 화면에서 고른 내용은 localStorage tessol_pf(24시간)에 적고, 방문 기록(t.js의 tessol_jr)에도 한 줄 남겨 Move 유입 분석에서도 보이게 합니다.
+   - 문의 폼(iframe, inquiry/embed.js)이 받는 o 값의 p(제품 | 모델 | 주소)의 주소 뒤에 줄을 덧붙이는 방식이라 폼 쪽은 고치지 않습니다. 상세 보기→상품 상세→견적 문의로 가도 localStorage에서 읽으므로 빠지지 않습니다. */
+(function () {
+  if (window.__TESSOL_ROUTE) return; window.__TESSOL_ROUTE = 1;
+  var LS = window.localStorage, PFK = 'tessol_pf', DAY = 864e5;
+  function rd(k) { try { return JSON.parse(LS.getItem(k) || 'null'); } catch (e) { return null; } }
+  function wr(k, v) { try { LS.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function tx(e) { return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; }
+  function nb(s) { return String(s || '').replace(/\s*\|\s*/g, ' / '); }
+
+  /* 1) 산업별 솔루션: 왼쪽 '고른 내용'을 읽어 저장 */
+  function snap(clk) {
+    var st = document.querySelector('.pf-stage'); if (!st) return;
+    var ind = tx(st.querySelector('.pf-side__t')); if (!ind) return;
+    var picks = [].map.call(st.querySelectorAll('.pf-side__r b'), tx).filter(Boolean);
+    var o = rd(PFK) || {}, h = new URLSearchParams(location.search).get('q') || location.hash.replace(/^#/, '');
+    try { h = decodeURIComponent(h); } catch (e) {}
+    var same = o.ind === ind && (o.picks || []).join('|') === picks.join('|');
+    o = same ? o : { ind: ind, picks: picks };
+    o.h = h; o.t = Date.now(); o.res = st.querySelectorAll('.pf-list > .pf-it').length || 0;
+    if (clk) { o.pick = clk.n; o.rank = clk.r; o.act = clk.a; }
+    wr(PFK, o);
+    /* 방문 기록에도 한 줄(같은 조건이면 고쳐 씀) */
+    var j = rd('tessol_jr'); if (!j || j.v !== 2 || !j.p) return;
+    var pg = ('/guide/product-finder#' + h).slice(0, 120), ttl = ('산업별 솔루션: ' + [ind].concat(picks).join(' > ')).slice(0, 80), sec = Math.floor(Date.now() / 1000), last = j.p[j.p.length - 1];
+    if (last && /^\/guide\/product-finder/.test(last[0]) && sec - last[2] < 1800) { last[0] = pg; last[1] = ttl; }
+    else { j.p.push([pg, ttl, sec, j.n]); if (j.p.length > 30) j.p.splice(0, j.p.length - 30); }
+    wr('tessol_jr', j);
+  }
+  if (/^\/guide\/product-finder/.test(location.pathname)) {
+    var lastSig = '';
+    setInterval(function () { var s = location.hash + '|' + tx(document.querySelector('.pf-side')).slice(0, 200); if (s !== lastSig) { lastSig = s; snap(); } }, 800);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest && e.target.closest('.pf-stage a'); if (!a) return;
+      var it = a.closest('.pf-it'), r = 0;
+      if (it) { var all = [].slice.call(document.querySelectorAll('.pf-list > .pf-it')); r = all.indexOf(it) + 1; }
+      snap({ n: it ? tx(it.querySelector('.pf-nm')) : '', r: r, a: /support\/quote/.test(a.getAttribute('href') || '') ? '견적 문의' : it ? '상세 보기' : '' });
+    }, true);
+  }
+
+  /* 2) 견적 문의 폼에 넣을 글 */
+  function src(t) {
+    if (!t) return '';
+    var r = String(t.r || '').toLowerCase(), h = r.split('/')[0], k = t.k || t.ut || '', s = '', us = String(t.us || '').toLowerCase(), um = String(t.um || '').toLowerCase();
+    var N = { google: '구글', naver: '네이버', daum: '다음', kakao: '카카오', bing: 'Bing', facebook: '페이스북', instagram: '인스타그램', youtube: '유튜브', linkedin: '링크드인' };
+    if (us && /cpc|ppc|paid|ad/.test(um)) s = (N[us] || t.us) + ' 광고';
+    else if (us) s = '캠페인 ' + t.us + (t.uc ? '(' + t.uc + ')' : '');
+    else if (!h) s = '직접 방문(주소 입력·즐겨찾기 등)';
+    else if (/(^|\.)google\./.test(h)) s = '구글 검색';
+    else if (/blog\.naver|cafe\.naver/.test(h)) s = '네이버 ' + (/blog/.test(h) ? '블로그' : '카페');
+    else if (/naver\.com$/.test(h)) s = '네이버 검색';
+    else if (/daum\.net$/.test(h)) s = '다음 검색';
+    else if (/bing\.com$/.test(h)) s = 'Bing 검색';
+    else if (/chatgpt\.com|openai\.com/.test(h)) s = 'ChatGPT';
+    else if (/perplexity/.test(h)) s = 'Perplexity';
+    else if (/gemini\.google|bard\.google/.test(h)) s = 'Gemini';
+    else if (/youtube\.com|youtu\.be/.test(h)) s = '유튜브';
+    else if (/tessol\.com$/.test(h)) s = '테솔 ' + (/^(old|cal|val)\./.test(h) ? h.split('.')[0] + ' 사이트' : '사이트');
+    else s = '다른 사이트(' + h + ')';
+    if (k) s += ' "' + String(k).slice(0, 40) + '"';
+    return s;
+  }
+  function route(nm) {
+    var L = [], j = rd('tessol_jr'), pf = rd(PFK), now = Date.now();
+    if (j && j.v === 2) {
+      var t = (j.t || [])[(j.t || []).length - 1], s = src(t);
+      if (s) L.push('들어온 곳: ' + s);
+      if (j.n > 1 && j.f) { var d = new Date(j.f * 1000); L.push('방문 횟수: ' + j.n + '번째 방문(첫 방문 ' + d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2) + ')'); }
+    }
+    if (pf && pf.ind && now - (pf.t || 0) < DAY) {
+      L.push('산업별 솔루션: ' + [pf.ind].concat(pf.picks || []).join(' > '));
+      if (pf.pick) L.push(pf.pick === nm && pf.res ? '추천 결과 ' + pf.res + '개 중 ' + pf.rank + '번째 제품에서 ' + (pf.act || '상세 보기') + '를 눌러 들어옴' : '추천 결과에서 고른 제품: ' + pf.pick + (pf.res ? '(추천 ' + pf.res + '개 중 ' + pf.rank + '번째)' : ''));
+    }
+    if (j && j.v === 2 && j.p) {
+      var seen = [], rows = j.p.filter(function (x) { return x[3] === j.n && !/^\/support\/quote/.test(x[0]); });
+      rows.forEach(function (x) { var n = /^\/guide\/product-finder/.test(x[0]) ? '산업별 솔루션' : x[0] === '/' ? '메인' : String(x[1] || x[0]).split(/\s+[|·]\s+/)[0].trim(); if (n && seen[seen.length - 1] !== n) seen.push(n); });
+      if (seen.length) L.push('둘러본 페이지: ' + (seen.length > 6 ? '… → ' : '') + seen.slice(-6).join(' → '));
+    }
+    return L.length ? '[찾아오신 경로 · 자동 기록]\n' + nb(L.join('\n')) : '';
+  }
+
+  /* 3) 문의 폼 iframe의 o 값에 덧붙임(폼이 열리기 전 한 번만) */
+  var T0 = Date.now();
+  function patch(f) {
+    if (f.__tr) return; f.__tr = 1;
+    var u, o; try { u = new URL(f.src); o = JSON.parse(u.searchParams.get('o') || 'null'); } catch (e) { return; }
+    if (!o || o.tr || u.searchParams.get('div')) return;
+    var pg; try { pg = new URL(o.page || location.href); } catch (e) { return; }
+    var p = pg.searchParams.get('p'), pf = rd(PFK), base;
+    if (p) base = p; else if (typeof o.qp === 'string' && o.qp) base = o.qp;
+    else if (pg.searchParams.get('cfg')) return;
+    else if (pf && pf.ind && Date.now() - (pf.t || 0) < DAY) base = '산업별 솔루션 추천 제품 |  | /guide/product-finder' + (pf.h ? '#' + pf.h : '');
+    else return;
+    var b = base.split(' | '), add = route(b[0]); if (!add) return;
+    if (!(b[2] && b[2].charAt(0) === '/')) { b[1] = b[1] || ''; b[2] = '/support/quote'; }
+    b[2] = b[2] + '\n\n' + add;
+    var v = b.slice(0, 3).join(' | ');
+    if (p) { pg.searchParams.set('p', v); o.page = pg.href; } else o.qp = v;
+    o.tr = 1;
+    u.searchParams.set('o', JSON.stringify(o));
+    f.src = u.href;
+  }
+  function scan() { [].forEach.call(document.querySelectorAll('iframe[src*="/inquiry/?"]'), patch); }
+  function watch() {
+    if (!document.getElementById('tessol-inquiry') && !/^\/support\/quote/.test(location.pathname)) return;
+    scan();
+    var mo = new MutationObserver(scan); mo.observe(document.documentElement, { childList: true, subtree: true });
+    setTimeout(function () { mo.disconnect(); }, 20000);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watch); else watch();
+})();
