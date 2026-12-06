@@ -6,7 +6,7 @@
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function key(){var m=location.pathname.match(/^\/products\/[^\/]+\/[^\/]+\/([^\/?#]+)\/?$/);return m&&m[1]}
   function css(){if(document.getElementById('tcmp-css'))return;var s=document.createElement('style');s.id='tcmp-css';s.textContent=
-  '.tcmp{margin:48px 0 8px}.tcmp__lead{margin:0 0 18px}.tcmp__wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}'+
+  '.tcmp img,.tcmp-host img{filter:none!important;opacity:1!important;visibility:visible!important;transition:none!important}.tcmp{margin:48px 0 8px}.tcmp__lead{margin:0 0 18px}.tcmp__wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}'+
   '.tcmp table{border-collapse:collapse;width:100%;min-width:640px;table-layout:fixed;font-size:15px;line-height:1.55;color:#2B3640;font-variant-numeric:tabular-nums;margin:0!important}'+
   '.tcmp th,.tcmp td{padding:10px 16px;vertical-align:top;text-align:left;word-break:keep-all;overflow-wrap:anywhere}'+
   '.tcmp col.tcmp__lab{width:132px}'+
