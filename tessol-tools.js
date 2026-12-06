@@ -1159,3 +1159,51 @@ add();if(document.readyState==="loading")document.addEventListener("DOMContentLo
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watch); else watch();
   document.addEventListener('hah:content-swapped', watch); window.addEventListener('popstate', function () { setTimeout(watch, 300); });
 })();
+
+/* 12-06 상세 표 세로 길이 줄이기(tq3): 지금 디자인(색·테두리·글자)은 그대로 두고 여백·빈 열·PC 2열·휴대폰 한 줄 배치만 바꿈. 제품 상세(.pview-info) 본문 표만 */
+(function(){
+if(window.__TQ3)return;window.__TQ3=1;
+var S='html body :is(#sit_inf,.editorjs-content).editorjs-content--sections table.editorjs-table.tq.tq.tq';
+var css=[
+S+' :is(th,td){padding-top:.62rem!important;padding-bottom:.62rem!important;line-height:1.5!important}',
+S+'.tq-mc :is(th,td){padding-left:.9rem!important;padding-right:.9rem!important}',
+S+' .tq-d{opacity:.45;margin:0 .3em}',
+/* PC: 짧은 항목은 2열로 나란히 */
+'@media (min-width:1024px){'+S+'.tq-2{display:block;width:100%!important}'+S+'.tq-2>tbody{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:row dense}'+S+'.tq-2 tr{display:grid;grid-template-columns:34% 1fr}'+S+'.tq-2 tr.tq-w{grid-template-columns:17% 1fr}'+S+'.tq-2 tr>*{display:block;width:auto!important}'+S+'.tq-2 tr.tq-r>:first-child{box-shadow:inset 1px 0 0 var(--ln,#E3E8EC),inset -1px 0 0 color-mix(in srgb,var(--tn,#888) 14%,var(--ln,#E3E8EC))!important}'+S+'.tq-2 tr.tq-l>:last-child{box-shadow:none}}',
+'@media (max-width:1023px){'+S+' tr{grid-row:auto!important;grid-column:auto!important}}',
+/* 휴대폰: 행마다 카드 대신 '항목 | 값' 한 줄 */
+'@media (max-width:767px){'+S+' tr{padding:0!important;margin:0!important}'+S+':not(.tq-mc):not(.tq-txt) tr{display:grid!important;grid-template-columns:34% 1fr;align-items:stretch}'+S+':not(.tq-mc):not(.tq-txt) tr>*{display:block!important;width:auto!important;margin:0!important;padding:.6rem .7rem!important;font-size:.9375rem!important}'+S+':not(.tq-mc):not(.tq-txt) td::before{content:none!important}'+S+'.tq-long:not(.tq-mc):not(.tq-txt) tr{grid-template-columns:1fr}'+S+'.tq-long:not(.tq-mc):not(.tq-txt) tr>:first-child{padding-bottom:.2rem!important}'+S+'.tq-long:not(.tq-mc):not(.tq-txt) tr>:not(:first-child){padding-top:.15rem!important}'+S+'.tq-long tr.tq-h{display:none!important}'+
+ S+'.tq-txt tr>*{padding:.45rem .8rem!important;margin:0!important}'+S+'.tq-txt tr>:first-child{padding-top:.7rem!important}'+S+'.tq-txt tr>:last-child{padding-bottom:.7rem!important}'+S+'.tq-txt td::before{margin-bottom:0!important}'+
+ S+'.tq-mc{display:table!important;width:max-content!important;min-width:100%!important}'+S+'.tq-mc>tbody{display:table-row-group!important}'+S+'.tq-mc tr{display:table-row!important}'+S+'.tq-mc tr>*{display:table-cell!important;margin:0!important;min-width:6.5em;font-size:.9375rem!important}'+S+'.tq-mc tr.tq-h>*{white-space:nowrap}'+S+'.tq-mc td::before{content:none!important}'+S+'.tq-mc tr>:first-child{position:sticky;left:0;z-index:1}'+S+'.tq-mc td:first-child{background:var(--tint,#f5f7f9)!important}'+'html body .tq-sc{overflow-x:auto;-webkit-overflow-scrolling:touch}}',
+S+'.tq.tq .tq-x{display:none!important}'
+].join('\n');
+if(!document.getElementById('tq3-css')){var st=document.createElement('style');st.id='tq3-css';st.textContent=css;document.head.appendChild(st)}
+function tx(c){return (c.textContent||'').replace(/[⁠⁣\s]+/g,' ').trim()}
+function run(t){
+ if(t.classList.contains('tq')||t.closest('.t2')||!t.closest('.pview-info')||!t.rows.length)return;
+ var rows=[].slice.call(t.rows),nc=0;rows.forEach(function(r){nc=Math.max(nc,r.cells.length)});
+ var used=[];for(var c=0;c<nc;c++){used[c]=rows.some(function(r,i){return i>0&&r.cells[c]&&tx(r.cells[c])})}
+ rows.forEach(function(r){[].forEach.call(r.cells,function(x,i){if(!used[i])x.classList.add('tq-x')})});
+ var real=used.filter(Boolean).length;
+ var hr=rows[0].querySelector('th')&&!rows[0].querySelector('td')?rows[0]:null;if(hr)hr.classList.add('tq-h');
+ t.classList.add('tq');
+ rows.forEach(function(r){if(r!==hr&&!tx(r))r.classList.add('tq-x')});
+ var body=rows.filter(function(r){return r!==hr&&!r.classList.contains('tq-x')});
+ if(real>2){var L=0,N=0;body.forEach(function(r){[].forEach.call(r.cells,function(x,i){if(i&&used[i]){L+=tx(x).length;N++}})});
+  if(N&&L/N>24){t.classList.add('tq-txt');return}
+  t.classList.add('tq-mc');var p=t.parentNode;if(!p.classList.contains('tq-sc')&&!p.classList.contains('t-tscroll')){var w=document.createElement('div');w.className='tq-sc';p.insertBefore(w,t);w.appendChild(t)}else p.classList.add('tq-sc');return}
+ var lab=function(r){return tx(r.cells[0]||r)},val=function(r){return r.cells[1]?tx(r.cells[1]):''};
+ var isS=function(r){return val(r).length<=40&&lab(r).length<=20};
+ if(body.filter(function(r){return val(r).length>60}).length>body.length*.5||(hr&&/^(기능|특징|핵심|함께|구성품)/.test(tx(hr.cells[0]))))t.classList.add('tq-long');
+ var sh=body.filter(isS).length;
+ if(t.classList.contains('tq-long')||body.length<6||sh<6||sh<body.length*.6)return;
+ /* PC 2열: 원래 순서대로 짧은 항목 두 개씩 한 줄, 긴 항목은 한 줄 전체 */
+ t.classList.add('tq-2');var tb=t.tBodies[0],line=1,col=0;
+ if(hr){hr.style.gridColumn='1/-1';hr.classList.add('tq-w')}
+ body.forEach(function(r){tb.appendChild(r);if(isS(r))r.classList.add('tq-s1');else{r.style.gridColumn='1/-1';r.classList.add('tq-w')}});
+ /* 왼쪽·오른쪽 표시: 화면 배치 뒤 위치로 판단 */
+ requestAnimationFrame(function(){var x0=tb.getBoundingClientRect().left;body.forEach(function(r){if(r.classList.contains('tq-s1'))r.classList.add(r.getBoundingClientRect().left-x0>20?'tq-r':'tq-l')})});
+}
+function all(){document.querySelectorAll('.editorjs-content--sections table.editorjs-table').forEach(function(t){try{run(t)}catch(e){}})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();setTimeout(all,1500);window.addEventListener('load',all);document.addEventListener('hah:content-swapped',function(){setTimeout(all,80);setTimeout(all,1500)});
+})();
