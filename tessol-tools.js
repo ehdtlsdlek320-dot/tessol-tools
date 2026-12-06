@@ -1207,3 +1207,6 @@ function run(t){
 function all(){document.querySelectorAll('.editorjs-content--sections table.editorjs-table').forEach(function(t){try{run(t)}catch(e){}})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();setTimeout(all,1500);window.addEventListener('load',all);document.addEventListener('hah:content-swapped',function(){setTimeout(all,80);setTimeout(all,1500)});
 })();
+
+/* 제품 비교표: 상품 상세(/products/대/중/키)에서 tessol-compare.min.js를 같은 경로에서 불러오고, 표 데이터는 cmp/<키>.json(2026-12-06). */
+(function () { var c = document.currentScript, src = c && c.src; if (!src || window.__TESSOL_CMP_LD) return; window.__TESSOL_CMP_LD = 1; var done = false; function go() { if (done || !/^\/products\/[^\/]+\/[^\/]+\/[^\/]+\/?$/.test(location.pathname)) return; done = true; var base = src.replace(/tessol-tools(\.min)?\.js.*$/, ""); window.__TESSOL_CMP_BASE = base; var s = document.createElement("script"); s.src = base + "tessol-compare.min.js"; s.async = true; (document.body || document.head).appendChild(s); } go(); document.addEventListener("DOMContentLoaded", go); document.addEventListener("hah:content-swapped", go); })();

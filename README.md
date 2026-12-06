@@ -20,3 +20,8 @@
 
 `/wiki` 주소에서만 `tessol-tools.js`가 `tessol-wiki.min.js`를 불러옵니다. 본문·링크는 CMS 페이지 빌더가 서버 HTML로 내보내고, 이 스크립트는 좌측 문서 메뉴·목차·위키 검색·위치 표시·H1·구조화 데이터(TechArticle·BreadcrumbList·DefinedTerm)만 더합니다.
 문서 목록은 `wiki/data.json`(CMS에 실제 저장된 문서만), 화면 코드는 `wiki/wiki_core.js`, 빌드는 `python3 wiki/build.py`.
+
+## 제품 비교표 (`tessol-compare.js`)
+
+상품 상세(`/products/대분류/중분류/키`)에서 `tessol-tools.js`가 `tessol-compare.min.js`를 불러옵니다. 각 상품 사양표 바로 뒤에 같은 시리즈·같은 분류 다른 브랜드 제품 비교표를 붙입니다(PC 표, 휴대폰은 두 칸 비교+제품 선택).
+데이터는 `cmp/<it_key>.json`(공개 상세 사양표에서 자동 생성, 생성 스크립트는 프로젝트 폴더 compare_table/build_all.py). 데이터 파일이 없는 상품은 아무것도 그리지 않습니다.
