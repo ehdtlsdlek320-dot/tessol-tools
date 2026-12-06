@@ -1099,7 +1099,6 @@ add();if(document.readyState==="loading")document.addEventListener("DOMContentLo
     if (j && j.v === 2) {
       var t = (j.t || [])[(j.t || []).length - 1], s = src(t);
       if (s) L.push('들어온 곳: ' + s);
-      if (j.n > 1 && j.f) { var d = new Date(j.f * 1000); L.push('방문 횟수: ' + j.n + '번째 방문(첫 방문 ' + d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2) + ')'); }
     }
     if (pf && pf.ind && now - (pf.t || 0) < DAY) {
       L.push('산업별 솔루션: ' + [pf.ind].concat(pf.picks || []).join(' > '));
@@ -1107,7 +1106,7 @@ add();if(document.readyState==="loading")document.addEventListener("DOMContentLo
     }
     if (j && j.v === 2 && j.p) {
       var seen = [], rows = j.p.filter(function (x) { return x[3] === j.n && !/^\/support\/quote/.test(x[0]); });
-      rows.forEach(function (x) { var n = /^\/guide\/product-finder/.test(x[0]) ? '산업별 솔루션' : x[0] === '/' ? '메인' : String(x[1] || x[0]).split(/\s+[|·]\s+/)[0].trim(); if (n && seen[seen.length - 1] !== n) seen.push(n); });
+      rows.forEach(function (x) { var n = /^\/guide\/product-finder/.test(x[0]) ? '산업별 솔루션' : x[0] === '/' ? '메인' : String(x[1] || x[0]).split(/\s+[|·]\s+/)[0].trim(); if (n.length >= 30) n += '…'; if (n && seen[seen.length - 1] !== n) seen.push(n); });
       if (seen.length) L.push('둘러본 페이지: ' + (seen.length > 6 ? '… → ' : '') + seen.slice(-6).join(' → '));
     }
     return L.length ? '[찾아오신 경로 · 자동 기록]\n' + nb(L.join('\n')) : '';
