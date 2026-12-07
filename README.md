@@ -29,3 +29,7 @@
 ## MadgeTech 소프트웨어·드라이버 안내 (`tessol-mtsw.js`)
 
 `tessol-tools.js` 끝에 그대로 붙어 있습니다(원본은 `tessol-mtsw.js`). `/brands/madgetech` 히어로 아래 3칸, 안내 페이지 본문 `[[TESSOL-TOOL:mtsw]]` 자리의 다운로드 첫 화면·3단계, MadgeTech 상품 상세의 '소프트웨어' 한 줄을 그립니다. 제조사 새 버전이 나오면 `V`의 버전·주소만 고칩니다.
+
+## 제품 자료 PDF 바로 열기 (`pdfdocs/`)
+
+상품 상세의 제품 자료(`a.pview-docs__item`)를 누르면 새 탭에서 PDF를 엽니다. `/shopact/download`(서버 500)는 `pdfdocs/pdf_map.json`의 `s`(구 사이트 정적 주소 또는 같은 관리번호 자료실 글 번호)로, 자료실 글 링크와 `/postact/download`(`p`)는 글을 한 번 불러 세션을 만든 뒤 첨부 PDF를 받아 엽니다. 찾지 못하면 원래 링크를 엽니다. CMS 자료는 바꾸지 않습니다.
