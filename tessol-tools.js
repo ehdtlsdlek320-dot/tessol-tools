@@ -1331,7 +1331,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 
 /* 제품 자료 PDF 새 탭 바로 열기(2026-12-07): 상품 상세 a.pview-docs__item 클릭 시 /shopact(500)·자료실 글·/postact 링크를 PDF로 연다. 번호표 pdfdocs/pdf_map.json(클릭 때만 로드). 못 찾으면 원래 링크. */
-;(function(){if(window.__PDFD)return;window.__PDFD=1;var c=document.currentScript,src=c&&c.src||"",ONLY=["/products/measurement/multimeter/fluke-101","/products/calibration/bench-pressure-pump/additel-adt960","/products/biomedical/ln2-storage/haier-cryobio-13-95"],mapP=null;
+;(function(){if(window.__PDFD)return;window.__PDFD=1;var c=document.currentScript,src=c&&c.src||"",ONLY=null,mapP=null;
 function mapUrls(){var b=src.replace(/tessol-tools(\.min)?\.js.*$/,"")+"pdfdocs/pdf_map.json";return [b,b.replace(/\/\/[a-z]*\.?jsdelivr\.net\//,"//cdn.jsdelivr.net/"),b.replace(/\/\/[a-z]*\.?jsdelivr\.net\//,"//fastly.jsdelivr.net/")];}
 function getMap(){if(!mapP){var U=mapUrls(),i=0;mapP=new Promise(function(res){(function t(){if(i>=U.length||!src)return res({});fetch(U[i++]).then(function(r){if(!r.ok)throw 0;return r.json()}).then(res).catch(t)})()})}return mapP}
 function code(){var q=document.querySelector('a[href*="/support/quote/"]');return q&&(q.getAttribute("href").match(/quote\/([^?#\/]+)/)||[])[1]}
