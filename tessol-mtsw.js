@@ -26,7 +26,7 @@
     dock: '/uploads/editor/2026/10/1792814482_aaeb26bcde2fd45e9f97.jpg'
   };
   var N = '#002b5c';
-  var CSS = '.tmsw,.tmsw *{box-sizing:border-box}.tmsw img{filter:none!important}'
+  var CSS = '.tmsw,.tmsw *{box-sizing:border-box}.tmsw img{filter:none!important;opacity:1!important}'
     + '.tmsw a.tmsw-b{display:inline-block;background:' + N + ';color:#fff!important;font-weight:700;font-size:16px;line-height:1.4;padding:12px 22px;text-decoration:none!important;border:2px solid ' + N + '}'
     + '.tmsw a.tmsw-b.o{background:#fff;color:' + N + '!important}.tmsw a.tmsw-b small{font-weight:400;font-size:14px;margin-left:8px;opacity:.85}'
     + '.tmsw a.tmsw-b:hover{opacity:.88}.tmsw .m{color:#5e5e5e;font-size:14px}'
