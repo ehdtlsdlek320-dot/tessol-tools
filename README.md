@@ -25,3 +25,7 @@
 
 상품 상세(`/products/대분류/중분류/키`)에서 `tessol-tools.js`가 `tessol-compare.min.js`를 불러옵니다. 각 상품 사양표 바로 뒤에 같은 시리즈·같은 분류 다른 브랜드 제품 비교표를 붙입니다(PC 표, 휴대폰은 두 칸 비교+제품 선택).
 데이터는 `cmp/<it_key>.json`(공개 상세 사양표에서 자동 생성, 생성 스크립트는 프로젝트 폴더 compare_table/build_all.py). 데이터 파일이 없는 상품은 아무것도 그리지 않습니다.
+
+## MadgeTech 소프트웨어·드라이버 안내 (`tessol-mtsw.js`)
+
+`tessol-tools.js` 끝에 그대로 붙어 있습니다(원본은 `tessol-mtsw.js`). `/brands/madgetech` 히어로 아래 3칸, 안내 페이지 본문 `[[TESSOL-TOOL:mtsw]]` 자리의 다운로드 첫 화면·3단계, MadgeTech 상품 상세의 '소프트웨어' 한 줄을 그립니다. 제조사 새 버전이 나오면 `V`의 버전·주소만 고칩니다.
