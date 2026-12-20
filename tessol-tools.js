@@ -595,8 +595,8 @@
     var s = document.createElement('style'); s.id = 'tt-by-css';
     s.textContent = '.tt-by{margin:72px 0 0;max-width:840px}.tt-by p{margin:0}.tt-by a{color:inherit}.tt-by-meta{font-size:inherit;color:inherit}'
       + '.tt-au{border-top:2px solid #0e1a24;border-bottom:1px solid #d6dce1;word-break:keep-all}'
-      + '.tt-au__main{display:flex;gap:28px;align-items:center;padding:28px 0}'
-      + '.tt-au__ph{flex:0 0 104px;width:104px;height:130px;display:block;overflow:hidden;background:#f4f6f8;line-height:0}'
+      + '.tt-au__main{display:flex;gap:24px;align-items:center;padding:28px 0}'
+      + '.tt-au__ph{flex:0 0 76px;width:76px;height:95px;display:block;overflow:hidden;background:#f4f6f8;line-height:0}'
       + '.tt-by .tt-au__ph img{display:block!important;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;object-fit:cover!important;object-position:50% 0!important;mix-blend-mode:multiply}'
       + '.tt-au__bd{min-width:0}.tt-au__k{display:block;font-size:13px;font-weight:600;line-height:1.4;letter-spacing:.04em;color:#154670}'
       + '.tt-by .tt-au__nm{margin:4px 0 0;font-size:20px;font-weight:700;line-height:1.45;letter-spacing:-.01em;color:#0e1a24}.tt-au__nm a{text-decoration:none}.tt-au__nm a:hover{text-decoration:underline;text-underline-offset:4px}'
@@ -605,7 +605,7 @@
       + '.tt-by a.tt-au__more{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;line-height:1.4;color:#0e1a24;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}'
       + '.tt-au__sub{display:flex;flex-wrap:wrap;gap:6px 40px;padding:16px 0;font-size:14px;line-height:1.7;color:#4a5560}.tt-au__main+.tt-au__sub{border-top:1px solid #d6dce1}'
       + '.tt-au__sub b{margin-right:10px;font-weight:600;color:#0e1a24}.tt-au__sub a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}'
-      + '@media (max-width:599px){.tt-by{margin-top:56px}.tt-au__main{gap:18px;align-items:flex-start;padding:24px 0}.tt-au__ph{flex-basis:76px;width:76px;height:95px}.tt-by .tt-au__nm{font-size:18px}.tt-au__nm span{display:block;margin:2px 0 0;font-size:14px}.tt-by .tt-au__ds{font-size:14px}.tt-au__sub{display:block;padding:14px 0}}';
+      + '@media (max-width:599px){.tt-by{margin-top:56px}.tt-au__main{gap:16px;align-items:flex-start;padding:24px 0}.tt-au__ph{flex-basis:56px;width:56px;height:70px}.tt-by .tt-au__nm{font-size:18px}.tt-au__nm span{display:block;margin:2px 0 0;font-size:14px}.tt-by .tt-au__ds{font-size:14px}.tt-au__sub{display:block;padding:14px 0}}';
     document.head.appendChild(s);
   }
   function nm(k) { return NOL[k] ? P[k][0] : '<a href="' + PG + '#' + aid(k) + '">' + P[k][0] + '</a>'; }
@@ -614,7 +614,7 @@
   function card(rows) {
     var h = '', rest = rows, w = rows[0] && rows[0][0] === '작성' ? rows[0][1] : '';
     if (w) { var a = aid(w), ph = PH[a], t = TT2[a] || P[w][1]; rest = rows.slice(1);
-      h = '<div class="tt-au__main">' + (ph ? '<a class="tt-au__ph" href="' + PG + '#' + a + '"><img src="' + ph + '" alt="' + P[w][0] + ' ' + P[w][1] + '" width="104" height="130" loading="lazy" decoding="async"></a>' : '')
+      h = '<div class="tt-au__main">' + (ph ? '<a class="tt-au__ph" href="' + PG + '#' + a + '"><img src="' + ph + '" alt="' + P[w][0] + ' ' + P[w][1] + '" width="76" height="95" loading="lazy" decoding="async"></a>' : '')
         + '<div class="tt-au__bd"><span class="tt-au__k">작성</span><p class="tt-au__nm">' + nm(w) + '<span>' + t + '</span></p>' + (FLD[a] ? '<p class="tt-au__ds">' + FLD[a] + '</p>' : '') + (NOL[w] ? '' : '<a class="tt-au__more" href="' + PG + '#' + a + '">작성·감수진 소개</a>') + '</div></div>'; }
     if (rest.length) h += '<div class="tt-au__sub">' + rest.map(function (r) { return line(r[0], r[1]); }).join('') + '</div>';
     return '<div class="tt-au">' + h + '</div>';
