@@ -6,6 +6,9 @@
 
   var IMG = (function () { var c = document.currentScript && document.currentScript.src; return window.__TESSOL_CFG_IMG || (c ? c.replace(/\/[^\/]*$/, '') + '/cfg' : 'cfg'); })();
   /* jsDelivr는 패키지가 50MB를 넘어 캐시에 없는 새 파일을 429로 거절할 수 있음 → 같은 파일을 다른 주소로 다시 시도(gcore→fastly→cdn→GitHub raw) */
+  /* 사진은 tessol.com /uploads/editor/ 에 올려 둠. cfg/imgmap.json = {'img/파일':'서버 주소'} (없는 파일은 CDN 주소로 시도) */
+  var UPM = {}, UPP = null;
+  function loadMap() { return UPP || (UPP = getJ(IMG + '/imgmap.json').then(function (m) { UPM = m || {}; }).catch(function () { UPM = {}; })); }
   var AT = {};
   function nxt(u) {
     var m = String(u).match(/^https:\/\/([a-z]+\.jsdelivr\.net)\/gh\/([^@]+)@([0-9a-f]{7,40})\/(.+)$/); if (!m) return '';
@@ -236,7 +239,7 @@
     var base = String(d.b || '').replace('__IMG__', IMG), G = {}, S = {}, open = '', vis = {};
     d.g.forEach(function (g) { G[g.k] = g; S[g.k] = g.y === 'many' ? [] : g.y === 'qty' ? {} : g.y === 'dig' ? [] : ''; g.fix = g.y === 'one' && g.r && g.o.length === 1; if (g.fix) S[g.k] = g.o[0][0]; });
     var ico = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8.5 10 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
-    var src = function (f) { return f ? (/^(https?:)?\/\//.test(f) ? f : base + f) : ''; };
+    var src = function (f) { return f ? (/^(https?:)?\/\//.test(f) ? f : UPM[f] || base + f) : ''; };
     var w = document.createElement('section'); w.className = 'tq tq2'; w.setAttribute('aria-label', d.t);
     var strip = (d.mp ? '<button type="button" class="tq-seg" data-s="model"><b>' + esc(d.mp) + '</b><span>모델</span></button>' : '')
       + d.g.map(function (g) { return '<button type="button" class="tq-seg" data-s="' + g.k + '"><b></b><span>' + esc(g.st || g.t) + '</span></button>'; }).join('');
@@ -420,7 +423,7 @@
       if (!m || p.getAttribute('data-tq')) return; p.setAttribute('data-tq', '1'); var k = (m[1] || key).toLowerCase(), d = CFG[k];
       if (d) { render(p, d); return; }
       p.style.display = 'none';
-      getJ(IMG + '/d/' + k + '.json').then(function (j) {
+      getJ(IMG + '/d/' + k + '.json').then(function (j) { return loadMap().then(function () { return j; }); }).then(function (j) {
         if (!document.getElementById('tq-css')) { var st = document.createElement('style'); st.id = 'tq-css'; st.textContent = CSS + CSS2; document.head.appendChild(st); }
         j.k = k; p.style.display = ''; render2(p, j);
       }).catch(function () { p.removeAttribute('data-tq'); });
