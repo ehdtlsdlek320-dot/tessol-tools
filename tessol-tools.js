@@ -550,7 +550,7 @@
   /* 작성·감수진 페이지에 아직 소개가 없는 사람은 링크 없이 이름만 표시(2026-11-29) */
   var NOL = { hanD: 1, seoS: 1, jeon: 1 };
   /* 작성자 카드(2026-12-20): 사진과 담당 분야. 사진은 본인 것만 올립니다. 담당 분야는 아래 CAT 배정 기준 그대로입니다. */
-  var PH = { kim: '/uploads/editor/author-kim-dongshin.jpg' };
+  var PH = { kim: '/uploads/editor/2026/12/1797773470_568f5480dc895f456483.jpg' };
   var FLD = { kim: '온도·습도 데이터로거와 환경 모니터링, 무선·IoT 계측 분야를 맡고 있습니다.' };
   var TT2 = { kim: '영업본부 계측기사업부 · 마케팅팀 팀장' };
   var CAT = {
