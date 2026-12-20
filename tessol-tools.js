@@ -549,6 +549,10 @@
   };
   /* 작성·감수진 페이지에 아직 소개가 없는 사람은 링크 없이 이름만 표시(2026-11-29) */
   var NOL = { hanD: 1, seoS: 1, jeon: 1 };
+  /* 작성자 카드(2026-12-20): 사진과 담당 분야. 사진은 본인 것만 올립니다. 담당 분야는 아래 CAT 배정 기준 그대로입니다. */
+  var PH = { kim: '/uploads/editor/author-kim-dongshin.jpg' };
+  var FLD = { kim: '온도·습도 데이터로거와 환경 모니터링, 무선·IoT 계측 분야를 맡고 있습니다.' };
+  var TT2 = { kim: '영업본부 계측기사업부 · 마케팅팀 팀장' };
   var CAT = {
     cases: { '제약·바이오': 'yang', '병원·의료': 'lee', '연구소·대학': 'kimI', '식품·농업': 'kimI', '물류·콜드체인': 'yang', '제조·전자·반도체': 'jung', '에너지·시설·건설': 'jung', '품질·교정': 'seol' },
     guide: { '온도·습도': 'kimI', '밸리데이션·데이터 무결성': 'yang', '교정·불확도': 'seol', '전기·전력': 'jung', '유량·압력·진동': 'jung', '무선·IoT·시간 동기': 'kimI' },
@@ -584,15 +588,37 @@
   }
   var TOOL = { 'dew-point-calculator': 'seol', 'tur-calculator': 'seol', 'temperature-mapping-sensor-calculator': 'yang', 'temperature-mapping-checklist': 'yang', 'temperature-regulation-checklist': 'yang', 'mkt-calculator': 'kimI' };
   function aid(k) { return P[k][2] || k; }
-  function person(k) { var id = O + PG + '#' + aid(k); return { '@type': 'Person', '@id': id, name: P[k][0], jobTitle: P[k][1], url: id, worksFor: { '@id': O + '/#organization' } }; }
+  function person(k) { var id = O + PG + '#' + aid(k), o = { '@type': 'Person', '@id': id, name: P[k][0], jobTitle: P[k][1], url: id, worksFor: { '@id': O + '/#organization' } }; if (PH[aid(k)]) o.image = O + PH[aid(k)]; return o; }
   function txt(e) { return e ? e.textContent.replace(/[⁠​]/g, '').replace(/\s+/g, ' ').trim() : ''; }
   function css() {
     if (document.getElementById('tt-by-css')) return;
     var s = document.createElement('style'); s.id = 'tt-by-css';
-    s.textContent = '.tt-by{margin-top:56px;margin-bottom:0}.tt-by__in{padding:16px 0 0;border-top:1px solid #dcdcdc;font-size:14px;line-height:1.8;color:#555}.tt-by p{margin:0}.tt-by b{display:inline-block;min-width:44px;margin-right:10px;font-weight:600;color:#222}.tt-by a{color:inherit;text-decoration:underline;text-underline-offset:3px}.tt-by-meta{font-size:inherit;color:inherit}';
+    s.textContent = '.tt-by{margin:72px 0 0;max-width:840px}.tt-by p{margin:0}.tt-by a{color:inherit}.tt-by-meta{font-size:inherit;color:inherit}'
+      + '.tt-au{border-top:2px solid #0e1a24;border-bottom:1px solid #d6dce1;word-break:keep-all}'
+      + '.tt-au__main{display:flex;gap:28px;align-items:center;padding:28px 0}'
+      + '.tt-au__ph{flex:0 0 104px;width:104px;height:104px;display:block;overflow:hidden;background:#f4f6f8;line-height:0}'
+      + '.tt-by .tt-au__ph img{display:block!important;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;object-fit:cover!important;mix-blend-mode:multiply}'
+      + '.tt-au__bd{min-width:0}.tt-au__k{display:block;font-size:13px;font-weight:600;line-height:1.4;letter-spacing:.04em;color:#154670}'
+      + '.tt-by .tt-au__nm{margin:4px 0 0;font-size:20px;font-weight:700;line-height:1.45;letter-spacing:-.01em;color:#0e1a24}.tt-au__nm a{text-decoration:none}.tt-au__nm a:hover{text-decoration:underline;text-underline-offset:4px}'
+      + '.tt-au__nm span{display:inline-block;margin-left:12px;font-size:15px;font-weight:400;letter-spacing:0;color:#4a5560}'
+      + '.tt-by .tt-au__ds{margin:8px 0 0;font-size:15px;line-height:1.65;color:#4a5560}'
+      + '.tt-by a.tt-au__more{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;line-height:1.4;color:#0e1a24;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}'
+      + '.tt-au__sub{display:flex;flex-wrap:wrap;gap:6px 40px;padding:16px 0;font-size:14px;line-height:1.7;color:#4a5560}.tt-au__main+.tt-au__sub{border-top:1px solid #d6dce1}'
+      + '.tt-au__sub b{margin-right:10px;font-weight:600;color:#0e1a24}.tt-au__sub a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}'
+      + '@media (max-width:599px){.tt-by{margin-top:56px}.tt-au__main{gap:18px;align-items:flex-start;padding:24px 0}.tt-au__ph{flex-basis:76px;width:76px;height:76px}.tt-by .tt-au__nm{font-size:18px}.tt-au__nm span{display:block;margin:2px 0 0;font-size:14px}.tt-by .tt-au__ds{font-size:14px}.tt-au__sub{display:block;padding:14px 0}}';
     document.head.appendChild(s);
   }
-  function line(role, k) { if (role === '게시') return '<p><b>게시</b>' + k + '</p>'; return '<p><b>' + role + '</b>' + (NOL[k] ? P[k][0] : '<a href="' + PG + '#' + aid(k) + '">' + P[k][0] + '</a>') + ' ' + P[k][1] + '</p>'; }
+  function nm(k) { return NOL[k] ? P[k][0] : '<a href="' + PG + '#' + aid(k) + '">' + P[k][0] + '</a>'; }
+  function line(role, k) { if (role === '게시') return '<p><b>게시</b>' + k + '</p>'; return '<p><b>' + role + '</b>' + nm(k) + ' ' + P[k][1] + '</p>'; }
+  /* 작성자 카드: 작성 줄이 있으면 사진(있는 사람만)·이름·직책·담당 분야·소개 링크, 나머지(편집·감수·게시)는 아래 한 줄 */
+  function card(rows) {
+    var h = '', rest = rows, w = rows[0] && rows[0][0] === '작성' ? rows[0][1] : '';
+    if (w) { var a = aid(w), ph = PH[a], t = TT2[a] || P[w][1]; rest = rows.slice(1);
+      h = '<div class="tt-au__main">' + (ph ? '<a class="tt-au__ph" href="' + PG + '#' + a + '"><img src="' + ph + '" alt="' + P[w][0] + ' ' + P[w][1] + '" width="104" height="104" loading="lazy" decoding="async"></a>' : '')
+        + '<div class="tt-au__bd"><span class="tt-au__k">작성</span><p class="tt-au__nm">' + nm(w) + '<span>' + t + '</span></p>' + (FLD[a] ? '<p class="tt-au__ds">' + FLD[a] + '</p>' : '') + (NOL[w] ? '' : '<a class="tt-au__more" href="' + PG + '#' + a + '">작성·감수진 소개</a>') + '</div></div>'; }
+    if (rest.length) h += '<div class="tt-au__sub">' + rest.map(function (r) { return line(r[0], r[1]); }).join('') + '</div>';
+    return '<div class="tt-au">' + h + '</div>';
+  }
   /* 교정·밸리데이션 게시판 FAQ: 밸 사이트 기본 스타일(둥근 흰 카드·들여쓰기·밑줄 링크)을 교정 사이트와 같은 가로줄형으로 맞춤(2026-11-29) */
   function fqcss() {
     if (document.getElementById('tt-fq-css')) return;
@@ -689,7 +715,7 @@
     }
     var rows = []; if (k) rows.push(['작성', k]); rows.push(['편집', ed]); if (rk !== k) rows.push(['감수', rk]); if (dt) rows.push(['게시', dt]);
     put(null); css();
-    var d = document.createElement('div'); d.className = 'tt-by'; d.innerHTML = '<div class="tt-by__in">' + rows.map(function (r) { return line(r[0], r[1]); }).join('') + '</div>';
+    var d = document.createElement('div'); d.className = 'tt-by'; d.innerHTML = card(rows);
     if (ap) { ap.parentNode.insertBefore(d, ap); ap.style.display = 'none'; }
     else { var cs = root.querySelectorAll(':scope > .tessol-section > .container'); (cs.length ? cs[cs.length - 1] : root).appendChild(d); }
     if (k) { meta(k); ldPatch(function (o) { if (!/Article/.test(o['@type'])) return 0; o.author = person(k); o.editor = person(ed); return 1; }); }
@@ -698,7 +724,7 @@
   function put(after, rows, inside) {
     var old = document.querySelectorAll('.tt-by'); for (var i = 0; i < old.length; i++) old[i].parentNode.removeChild(old[i]);
     if (!after) return; css();
-    var d = document.createElement('div'); d.className = 'tt-by'; if (inside) { var cs = after.querySelectorAll(':scope > .tessol-section > .container'); if (cs.length) after = cs[cs.length - 1]; } d.innerHTML = '<div class="tt-by__in">' + rows.map(function (r) { return line(r[0], r[1]); }).join('') + '</div>';
+    var d = document.createElement('div'); d.className = 'tt-by'; if (inside) { var cs = after.querySelectorAll(':scope > .tessol-section > .container'); if (cs.length) after = cs[cs.length - 1]; } d.innerHTML = card(rows);
     if (inside) after.appendChild(d); else after.parentNode.insertBefore(d, after.nextSibling);
   }
   function ldPatch(fn) {
@@ -1404,3 +1430,79 @@ function run(){if(!IDS.test(location.pathname))return;var b=document.querySelect
 var l=document.createElement('a');l.href=h;l.setAttribute('data-tt-pos','photo');l.style.display='block';im.parentNode.insertBefore(l,im);l.appendChild(im);
 var c=document.createElement('a');c.href=h;c.className='tessol-mixed__cta';c.setAttribute('data-tt-pos','photo-cta');c.textContent=n+' 제품 상세 보기';var q=document.createElement('p');q.className='ttpc';q.appendChild(c);p.parentNode.insertBefore(q,p.nextSibling)})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();document.addEventListener('hah:content-swapped',run)})();
+/* 글 화면 디자인 정리 2차(2026-12-20): 인사이트·뉴스 글의 제품 카드, 견적 안내, 함께 볼 글, 관련 제품을 본문 폭(840px)과 같은 선·여백·글자 체계로 맞춤.
+   모서리·그림자·그라데이션 없음, 선은 굵은 선(2px #0e1a24)과 가는 선(1px #d6dce1) 두 가지만. 끄려면 하단스크립트에서 window.__TESSOL_D2OFF=1 */
+;(function () {
+  if (window.__TESSOL_D2 || window.__TESSOL_D2OFF) return; window.__TESSOL_D2 = 1;
+  var R = 'html.tt-d2 body .page-news-post #post-content#post-content ', K = '#0e1a24', L = '#d6dce1', N = '#154670', S = '#4a5560', T = '#f4f6f8';
+  var M = R + '.tessol-mixed', C = R + '.tessol-callout', Y = R + 'ul.t-lc', G = 'html.tt-d2 body .page-news-post .news-post__related.news-post__related ', B = '#e3e7eb';
+  var css = ''
+    /* 제품 카드 */
+    + M + '{display:grid!important;grid-template-columns:232px minmax(0,1fr)!important;gap:40px!important;align-items:center!important;width:100%!important;max-width:840px!important;margin:56px auto!important;padding:32px 0!important;border:0!important;border-top:2px solid ' + K + '!important;border-bottom:1px solid ' + L + '!important;border-radius:0!important;background:none!important;box-shadow:none!important;box-sizing:border-box!important}'
+    + M + '__media{order:0!important;width:232px!important;height:232px!important;max-width:none!important;margin:0!important;padding:0!important;aspect-ratio:auto!important;border:1px solid ' + B + '!important;box-sizing:border-box!important;border-radius:0!important;background:#fff!important;overflow:hidden!important}'
+    + M + '__media img{display:block!important;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;padding:22px!important;box-sizing:border-box!important;object-fit:contain!important;aspect-ratio:auto!important;border:0!important;border-radius:0!important}'
+    + M + '__copy{order:1!important;min-width:0!important;padding:0!important;margin:0!important}'
+    + M + '__copy::before{content:"이 글에 나온 장비";display:block;margin:0 0 10px;font-size:13px;font-weight:600;line-height:1.4;letter-spacing:.04em;color:' + N + '}'
+    + M + '__title{margin:0 0 10px!important;padding:0!important;border:0!important;font-size:22px!important;font-weight:700!important;line-height:1.4!important;letter-spacing:-.02em!important;color:' + K + '!important;word-break:keep-all}'
+    + M + '__text{margin:0 0 22px!important;font-size:16px!important;line-height:1.75!important;color:' + S + '!important;word-break:keep-all}'
+    + R + 'a.tessol-mixed__cta{display:inline-flex!important;align-items:center!important;gap:10px!important;width:auto!important;max-width:100%!important;height:auto!important;min-height:48px!important;margin:0!important;padding:12px 22px!important;box-sizing:border-box!important;border:0!important;border-radius:2px!important;background:' + N + '!important;color:#fff!important;font-size:15px!important;font-weight:600!important;line-height:1.45!important;letter-spacing:-.01em!important;text-decoration:none!important;box-shadow:none!important;word-break:keep-all;text-align:left!important}'
+    + R + 'a.tessol-mixed__cta::after,' + R + 'a.tessol-callout__cta::after{content:""!important;display:block!important;position:static!important;background:none!important;flex:0 0 auto;width:7px;height:7px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg)}'
+    + R + 'a.tessol-mixed__cta:hover,' + R + 'a.tessol-callout__cta:hover{background:' + K + '!important}'
+    /* 사진 없는 안내 블록(옛 형식 글 끝의 견적 안내)은 한 단으로 */
+    + M + ':not(:has(.tessol-mixed__media)){grid-template-columns:minmax(0,1fr)!important}' + M + ':not(:has(.tessol-mixed__media)) .tessol-mixed__copy::before{content:none!important}'
+    /* 옛 형식 글의 제품 사진(링크 카드) */
+    + R + '.image-tool:has(a[data-tt-pos=photo]){max-width:840px!important;margin-left:auto!important;margin-right:auto!important;border:1px solid ' + B + '!important;box-sizing:border-box!important;background:#fff!important}'
+    + R + '.image-tool:has(a[data-tt-pos=photo]) .image-tool__image{border:0!important;background:none!important;padding:0!important}'
+    + R + 'a[data-tt-pos=photo] img{display:block!important;width:auto!important;max-width:100%!important;height:300px!important;margin:0 auto!important;padding:28px!important;box-sizing:border-box!important;object-fit:contain!important;border:0!important}'
+    + R + 'p.ttpc{margin-top:20px!important}'
+    /* 견적 안내 */
+    + C + '{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:16px 40px!important;align-items:center!important;width:100%!important;max-width:840px!important;margin:64px auto!important;padding:32px 36px!important;box-sizing:border-box!important;border:0!important;border-left:3px solid ' + K + '!important;border-radius:0!important;background:' + T + '!important;box-shadow:none!important;color:' + K + '!important}'
+    + C + '::before,' + C + '::after{content:none!important;display:none!important}'
+    + C + '__text{margin:0!important;max-width:none!important;font-size:18px!important;font-weight:500!important;line-height:1.7!important;letter-spacing:-.01em!important;color:' + K + '!important;word-break:keep-all}'
+    + R + 'a.tessol-callout__cta{display:inline-flex!important;align-items:center!important;gap:10px!important;min-height:48px!important;margin:0!important;padding:12px 24px!important;box-sizing:border-box!important;border:0!important;border-radius:2px!important;background:' + N + '!important;color:#fff!important;font-size:15px!important;font-weight:600!important;line-height:1.45!important;white-space:nowrap;text-decoration:none!important;box-shadow:none!important}'
+    /* 함께 볼 글 */
+    + Y + '{display:block!important;counter-reset:ttrl!important;list-style:none!important;width:100%!important;max-width:840px!important;grid-template-columns:none!important;margin:24px auto 0!important;padding:0!important;border-top:2px solid ' + K + '}'
+    + Y + '>li{display:block!important;width:auto!important;max-width:none!important;counter-increment:ttrl!important;list-style:none!important;margin:0!important;padding:0!important;border:0!important;border-bottom:1px solid ' + L + '!important;border-radius:0!important;background:none!important}' + Y + '>li::before,' + Y + '>li::marker{content:none!important;display:none!important}'
+    + Y + ' a.t-card{display:flex!important;flex-direction:row!important;align-items:center!important;width:auto!important;height:auto!important;min-height:0!important;text-align:left!important;gap:20px!important;margin:0!important;padding:20px 4px 20px 0!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;color:' + K + '!important;text-decoration:none!important;transform:none!important}'
+    + Y + ' a.t-card::before{content:counter(ttrl,decimal-leading-zero);flex:0 0 auto;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.02em;color:#6b7783}'
+    + Y + ' a.t-card::after{content:"";flex:0 0 auto;width:8px;height:8px;border-top:1.5px solid ' + K + ';border-right:1.5px solid ' + K + ';transform:rotate(45deg)}'
+    + Y + ' .t-th,' + Y + ' .t-k,' + Y + ' .t-ds:empty{display:none!important}'
+    + Y + ' .t-bd{display:block!important;flex:1 1 auto!important;min-width:0;padding:0!important;text-align:left!important}'
+    + Y + ' .t-tt{display:block!important;margin:0!important;font-size:18px!important;font-weight:600!important;line-height:1.5!important;letter-spacing:-.02em!important;color:' + K + '!important;word-break:keep-all}'
+    + Y + ' .t-ds{display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:4px 0 0!important;font-size:15px!important;line-height:1.6!important;color:' + S + '!important;word-break:keep-all}'
+    + Y + ' a.t-card:hover .t-tt{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}'
+    /* 관련 제품 */
+    + G.replace(/ $/, '') + '{border-top:2px solid ' + K + '!important;padding-top:40px!important}'
+    + G + '.news-post__related-title{margin:0 0 28px!important;font-size:24px!important;font-weight:700!important;letter-spacing:-.02em!important;color:' + K + '!important}'
+    + G + '.news-post__related-grid{gap:40px 24px!important}'
+    + G + '.prd-card,' + G + '.prd-card__link{border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;padding:0!important;transform:none!important}'
+    + G + '.prd-card__link{display:block!important;text-decoration:none!important}'
+    + G + '.prd-card__thumb-wrap{display:flex!important;align-items:center!important;justify-content:center!important;aspect-ratio:1/1!important;width:100%!important;height:auto!important;margin:0!important;padding:0!important;border:1px solid ' + B + '!important;box-sizing:border-box!important;border-radius:0!important;background:#fff!important;overflow:hidden!important}'
+    + G + '.prd-card__thumb{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;padding:12%!important;box-sizing:border-box!important;object-fit:contain!important;border-radius:0!important;transition:transform .25s ease}'
+    + G + '.prd-card__link:hover .prd-card__thumb{transform:scale(1.04)}'
+    + G + '.prd-card__body{padding:16px 0 0!important}'
+    + G + '.prd-card__brand{order:-1;margin:0 0 6px!important;font-size:12px!important;font-weight:600!important;line-height:1.4!important;letter-spacing:.06em!important;text-transform:uppercase;color:#6b7783!important}'
+    + G + '.prd-card__body,' + G + '.prd-card__meta{display:flex!important;flex-direction:column!important}'
+    + G + '.prd-card__meta{order:-1;margin:0!important;gap:0!important}'
+    + G + '.prd-card__model{display:none!important}'
+    + G + '.prd-card__name{margin:0!important;font-size:16px!important;font-weight:600!important;line-height:1.5!important;letter-spacing:-.02em!important;color:' + K + '!important;word-break:keep-all;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}'
+    + G + '.prd-card__link:hover .prd-card__name{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}'
+    + '@media (max-width:767px){'
+    + M + '{grid-template-columns:minmax(0,1fr)!important;gap:22px!important;margin:44px auto!important;padding:24px 0 28px!important}'
+    + M + '__media{width:100%!important;height:200px!important}' + M + '__media img{padding:18px!important}'
+    + M + '__title{font-size:19px!important}' + M + '__text{font-size:15px!important;margin-bottom:18px!important}'
+    + R + 'a.tessol-mixed__cta,' + R + 'a.tessol-callout__cta{display:flex!important;justify-content:space-between!important;width:100%!important}'
+    + R + 'a[data-tt-pos=photo] img{height:220px!important;padding:20px!important}'
+    + C + '{grid-template-columns:minmax(0,1fr)!important;margin:48px auto!important;padding:24px 20px!important}' + C + '__text{font-size:16px!important}'
+    + Y + ' a.t-card{gap:14px!important;padding:17px 2px 17px 0!important;align-items:flex-start!important}' + Y + ' a.t-card::before{margin-top:3px}' + Y + ' a.t-card::after{margin-top:8px}' + Y + ' .t-ds{font-size:14px!important}' + Y + ' .t-tt{font-size:16px!important}'
+    + G.replace(/ $/, '') + '{padding-top:32px!important}' + G + '.news-post__related-title{font-size:20px!important;margin-bottom:20px!important}' + G + '.news-post__related-grid{gap:28px 14px!important}' + G + '.prd-card__name{font-size:14px!important}' + G + '.prd-card__body{padding-top:12px!important}' + G + '.prd-card__brand{font-size:11px!important}'
+    + '}';
+  function go() {
+    document.documentElement.classList.add('tt-d2');
+    if (!document.getElementById('tt-d2-css')) { var s = document.createElement('style'); s.id = 'tt-d2-css'; s.textContent = css; (document.head || document.documentElement).appendChild(s); }
+    /* 브랜드 줄의 '브랜드 : ' 머리말을 떼고 브랜드명만 남김 */
+    Array.prototype.forEach.call(document.querySelectorAll('.news-post__related .prd-card__brand'), function (e) { if (/^\s*브랜드\s*:/.test(e.textContent)) e.textContent = e.textContent.replace(/^\s*브랜드\s*:\s*/, ''); });
+  }
+  go(); if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
+  document.addEventListener('hah:content-swapped', function () { setTimeout(go, 60); });
+})();
