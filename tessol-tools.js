@@ -1396,3 +1396,17 @@ var h='<section class="ttmb" aria-labelledby="ttmb-h"><div class="container"><h2
 +'<h3>자주 묻는 질문</h3><dl>'+F.map(function(f){return'<dt>'+e(f[0])+'</dt><dd>'+e(f[1])+'</dd>'}).join('')+'</dl></div></section>';
 var d=document.createElement('div');d.innerHTML=h;c.appendChild(d.firstChild)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();document.addEventListener('hah:content-swapped',function(){var x=document.getElementById('tt-mtbr-ld');if(x&&!/^\/brands\/madgetech\/?$/.test(location.pathname))x.remove();run()})})();
+
+;(function(){if(window.__INSC)return;window.__INSC="1";
+if(!/^\/(?:(?:cal|val)\/)?insight(?:\/|$)/.test(location.pathname))return;
+var dl=window.dataLayer=window.dataLayer||[];
+function ga(){dl.push(arguments)}
+document.addEventListener("click",function(e){
+var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a)return;
+var u;try{u=new URL(a.getAttribute("href"),location.href)}catch(x){return}
+if(u.origin!==location.origin||!/^\/products\//.test(u.pathname))return;
+if(a.closest("header,footer,nav,.gnb,.header,.footer"))return;
+var p=location.pathname.match(/\/view\/(\d+)/),b=a.closest(".tessol-mixed")?"mixed":a.closest("#post-content,.editorjs-content,.editorjs-content--sections")?"content":"related";
+var d={link_url:u.pathname,link_text:(a.textContent||"").replace(/\s+/g," ").trim().slice(0,60),block:b,article_path:location.pathname,article_id:p?p[1]:"",transport_type:"beacon"};
+try{ga("event","insight_product_click",d);dl.push({event:"tt_insight_product_click",tt:d})}catch(x){}
+},true)})();
