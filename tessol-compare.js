@@ -93,7 +93,9 @@
     if(!root||root.querySelector('.tcmp'))return;
     var go=function(d){if(d&&d.c&&d.c.length>1&&!root.querySelector('.tcmp')){css();render(d,root)}};
     if(window.__TESSOL_CMP_DATA){go(window.__TESSOL_CMP_DATA[k]);return}
-    fetch(BASE+'cmp/'+k+'.json').then(function(r){return r.ok?r.json():null}).then(go).catch(function(){})}
+    var AT={},nx=function(u){var m=String(u).match(/^https:\/\/([a-z]+\.jsdelivr\.net)\/gh\/([^@]+)@([0-9a-f]{7,40})\/(.+)$/);if(!m)return'';var a=AT[m[4]]=AT[m[4]]||[m[1]],h=['gcore.jsdelivr.net','fastly.jsdelivr.net','cdn.jsdelivr.net','raw'].filter(function(x){return a.indexOf(x)<0})[0];if(!h)return'';a.push(h);return h==='raw'?'https://raw.githubusercontent.com/'+m[2]+'/'+m[3]+'/'+m[4]:'https://'+h+'/gh/'+m[2]+'@'+m[3]+'/'+m[4]},
+    gj=function(u){return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){var n=nx(u);if(!n)throw e;return gj(n)})};
+    gj(BASE+'cmp/'+k+'.json').then(go).catch(function(){})}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
   document.addEventListener('hah:content-swapped',function(){setTimeout(run,50)});
 })();
