@@ -593,7 +593,7 @@
   function css() {
     if (document.getElementById('tt-by-css')) return;
     var s = document.createElement('style'); s.id = 'tt-by-css';
-    s.textContent = '.tt-by{margin:72px 0 0;max-width:840px}.tt-by p{margin:0}.tt-by a{color:inherit}.tt-by-meta{font-size:inherit;color:inherit}'
+    s.textContent = '.tt-by{margin:72px 0 0;max-width:840px}.resources-main>.tt-by{max-width:none}.tt-by p{margin:0}.tt-by a{color:inherit}.tt-by-meta{font-size:inherit;color:inherit}'
       + '.tt-au{border-top:2px solid #0e1a24;border-bottom:1px solid #d6dce1;word-break:keep-all}'
       + '.tt-au__main{display:flex;gap:24px;align-items:center;padding:28px 0}'
       + '.tt-au__ph{flex:0 0 76px;width:76px;height:95px;display:block;overflow:hidden;background:#f4f6f8;line-height:0}'
@@ -765,6 +765,9 @@
       var who = /haier/i.test(br) || cats[2] === 'biomedical' ? 'lee' : /JRI|TMI/i.test(br) || /validator/.test(path) ? 'yang' : cats[2] === 'calibration' ? 'seol' : 'jung';
       put(pv.querySelector('.editorjs-content') || pv, [['기술 감수', who]], true); page([who]); return;
     }
+    /* 통합 자료실: 글마다 상세 화면이 없고 목록에서 바로 내려받는 구조라, 목록 아래에 등록 담당 한 줄(2026-12-20) */
+    var rm = path === '/support/resources' && document.querySelector('.resources-main');
+    if (rm) { put(rm.lastElementChild || rm, [['자료 등록', 'park']], false); return; }
     var tk = /^\/tools\//.test(path) && TOOL[path.split('/').pop()];
     if (tk) { put(document.querySelector('.editorjs-content'), [['감수', tk]], true); return; }
     if (/^\/(cal|val)\/[^\/]+\/view\/\d+/.test(path)) { fqcss(); if (board(path)) return; }
