@@ -948,7 +948,7 @@ var d=document.createElement("div");d.className="t-locph";
 d.innerHTML='<figure><img src="'+B+'loc_building_1200x800.webp" alt="(주)테솔 본사 건물 외관 - 경기도 용인시 기흥구 흥덕1로 13 흥덕IT밸리" loading="lazy" width="1200" height="800"><figcaption>(주)테솔 건물 외관</figcaption></figure><figure><img src="'+B+'loc_entrance_1200x800.webp" alt="(주)테솔 교정사업부 입구 - 장비를 직접 가져오실 때 들어오는 문" loading="lazy" width="1200" height="800"><figcaption>교정사업부 입구. 장비를 직접 가져오실 때 이 문으로 들어오시면 됩니다.</figcaption></figure>';
 host.appendChild(d)}
 function r3(){var a=document.getElementById("tt-read-css");if(!a)return;var b=document.getElementById("tt-read3-css");if(!b){b=document.createElement("style");b.id="tt-read3-css";b.textContent=R3}if(a.nextSibling!==b)a.parentNode.insertBefore(b,a.nextSibling)}
-function run(){if(!window.__TESSOL_ZR){try{sw()}catch(e){}try{eqb()}catch(e){}try{eqs()}catch(e){}try{loc()}catch(e){}}try{r3()}catch(e){}}
+function run(){/* 12-20: 제스뮤 요청 보류로 장비 그림 교체(HYUNDAI 가상 그림 → 실사·제조사 사진)는 ZR과 무관하게 켬 */try{eqb()}catch(e){}try{eqs()}catch(e){}if(!window.__TESSOL_ZR){try{sw()}catch(e){}try{loc()}catch(e){}}try{r3()}catch(e){}}
 run();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);window.addEventListener("load",run);document.addEventListener("hah:content-swapped",run)})();
 ;(function(){if(window.__TESSOL_ZR||window.__TESSOL_BRDNAME)return;window.__TESSOL_BRDNAME="1";
 function run(){var p=location.pathname;var cal=/^\/cal\/(service\/news|cal_news\/)/.test(p),val=/^\/val\/(cases\/stories|val_stories\/)/.test(p);if(!cal&&!val)return;var N="인사이트";
@@ -1013,3 +1013,19 @@ function add(){if(!document.getElementById("tt-mfix-css")){var s=document.create
 var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while((n=tw.nextNode()))if(n.textContent.indexOf("무료")>-1&&!/SCRIPT|STYLE/.test(n.parentNode.nodeName))n.textContent=n.textContent.replace(/\s*무료\s*(견적|상담)/g," $1").replace(/^ /,"");
 [].forEach.call(document.querySelectorAll('a[href]'),function(a){var h=a.getAttribute("href").replace(/^https?:\/\/(www\.)?tessol\.com/,"").replace(/\/+$/,"");if(LM[h])a.setAttribute("href",LM[h])})}
 add();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add);window.addEventListener("load",add)})();
+
+/* 12-20 교정 마이크로 보정(제스뮤 요청 보류, 서버 원본은 그대로): 성적서 진위 확인 페이지의 사실과 다른 홀로그램·조폐공사·G4B 문구 제거, 교정 메인 본문 글 추가 */
+;(function(){if(window.__TESSOL_CALFIX)return;window.__TESSOL_CALFIX="1";
+function vf(){if(!/^\/cal\/tcs\/verify\/?$/.test(location.pathname))return;
+var D="KOLAS 교정성적서 진위 확인. 성적서의 QR 코드를 스캔하면 (주)테솔 교정 데이터 서버의 원본과 바로 대조할 수 있습니다.";
+[].forEach.call(document.querySelectorAll('meta[name=description],meta[property="og:description"],meta[name="twitter:description"]'),function(m){m.setAttribute("content",D)});
+[].forEach.call(document.querySelectorAll(".cal-verify__card"),function(c){if(/홀로그램|조폐/.test(c.textContent))c.parentNode.removeChild(c)});
+var cs=document.querySelector(".cal-verify__cards");if(cs)cs.style.justifyContent="center";
+var t=document.querySelector(".cal-verify__title");if(t&&!t.getAttribute("data-t-fix")){t.setAttribute("data-t-fix","1");var l=t.querySelectorAll(".cal-verify__line");if(l.length>1){l[0].textContent="QR 코드로";l[1].textContent="성적서 원본을 확인합니다"}}}
+var CSS=".t-calbody{background:#fff;padding:96px 20px 88px}.t-calbody__in{max-width:840px;margin:0 auto;color:#1f2933}.t-calbody h2{font-size:30px;line-height:1.4;font-weight:700;margin:0 0 20px;color:#0e1a24;letter-spacing:-.01em}.t-calbody h2+p{margin-top:0}.t-calbody p{font-size:18px;line-height:1.85;margin:0 0 18px;word-break:keep-all}.t-calbody p+h2{margin-top:56px}.t-calbody a{color:#0e1a24;text-decoration:underline;text-underline-offset:3px}.t-calbody__lk{display:flex;flex-wrap:wrap;gap:10px 28px;margin:28px 0 0;padding:20px 0 0;border-top:1px solid #dde3ea;list-style:none}.t-calbody__lk li{margin:0;font-size:17px}@media(max-width:767px){.t-calbody{padding:64px 20px 56px}.t-calbody h2{font-size:24px}.t-calbody p{font-size:17px}}";
+var H='<div class="t-calbody__in"><h2>KOLAS 공인교정, 온도·습도·압력·전기까지</h2><p>(주)테솔 교정사업부는 KOLAS 공인교정기관(인정번호 KC21-383)입니다. 온도, 습도, 압력, 전기, 질량, 시간·주파수 분야의 계측기를 국제공인 교정성적서로 교정합니다.</p><p>접촉식 온도는 -196 ℃부터 1,200 ℃까지, 상대습도는 10 ~ 95 %R.H., 압력은 -100 kPa부터 7 MPa까지 교정합니다. 열전대, 측온저항체, 항온항습기, 압력 게이지, 멀티미터처럼 현장에서 자주 쓰는 장비가 대부분 포함됩니다.</p><h2>출장 교정과 입고 교정</h2><p>설비에 붙어 있는 챔버, 오븐, 압력계는 현장으로 가서 공인교정합니다. 휴대용 계측기는 교정실로 보내 주시면 보통 1주일 이내에 성적서까지 받으실 수 있습니다.</p><p>출장 교정에는 거리와 현장 준비에 따라 기본료의 20 ~ 80 %가 더해집니다. 매년 여러 대를 맡기시면 연간 계약으로 수수료를 15 ~ 20 % 우대합니다.</p><ul class="t-calbody__lk"><li><a href="/cal/thermometer-calibration">온도계 교정</a></li><li><a href="/cal/hygrometer-calibration">습도계 교정</a></li><li><a href="/cal/pressure-gauge-calibration">압력계 교정</a></li><li><a href="/cal/onsite-calibration">출장 교정</a></li></ul></div>';
+function mb(){if(!/^\/cal\/?$/.test(location.pathname)||document.querySelector(".t-calbody"))return;var q=document.querySelector("section.cal-quick");if(!q)return;
+if(!document.getElementById("tt-calbody-css")){var st=document.createElement("style");st.id="tt-calbody-css";st.textContent=CSS;document.head.appendChild(st)}
+var s=document.createElement("section");s.className="t-calbody";s.setAttribute("aria-label","KOLAS 공인교정 안내");s.innerHTML=H;q.parentNode.insertBefore(s,q.nextSibling)}
+function go(){try{vf()}catch(e){}try{mb()}catch(e){}}
+go();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);window.addEventListener("load",go);document.addEventListener("hah:content-swapped",go)})();
