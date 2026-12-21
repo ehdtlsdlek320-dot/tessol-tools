@@ -677,7 +677,13 @@
   }
   function dec(t) { var a = document.createElement('textarea'); for (var i = 0; i < 3 && /&(quot|amp|#39|lt|gt|nbsp);/.test(t); i++) { a.innerHTML = t; t = a.value; } return t.replace(/\s+/g, ' ').trim(); }
   function relList(root, n) {
-    var RX = /^\/(?!\/)[^\s]*\/view\/\d+/, lists = root.querySelectorAll('ul:not(.tt-rl)'), hit = 0;
+    /* 연결 글 요약 조회: 동시 2건, 화면에 가까워진 것만(2026-12-21 서버 부하 줄이기) */
+  var qn = 0, qq = [];
+  function qrun(f) { qq.push(f); qnext(); }
+  window.__ttqrun = qrun;
+  function qnext() { while (qn < 2 && qq.length) { qn++; qq.shift()(function () { qn--; qnext(); }); } }
+  function near(el, go) { if (!('IntersectionObserver' in window)) return go(); var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '400px 0px' }); io.observe(el); }
+  var RX = /^\/(?!\/)[^\s]*\/view\/\d+/, lists = root.querySelectorAll('ul:not(.tt-rl)'), hit = 0;
     Array.prototype.forEach.call(lists, function (ul) {
       var li = Array.prototype.filter.call(ul.children, function (x) { return x.tagName === 'LI'; });
       if (!li.length || !li.every(function (x) { var a = x.querySelectorAll('a'); return a.length === 1 && RX.test((a[0].getAttribute('href') || '').replace(/^https?:\/\/(www\.)?tessol\.com/, '')); })) return;
@@ -690,11 +696,13 @@
         var key = 'ttrc1:' + a.href.split('#')[0], c = null; try { c = JSON.parse(sessionStorage.getItem(key)); } catch (e) {}
         function fill(c) { if (c.i) { var im = new Image(); im.alt = tt; im.decoding = 'async'; im.src = c.i; a.querySelector('.tt-rc__th').appendChild(im); } a.querySelector('.tt-rc__ds').textContent = c.d || ''; }
         if (c) return fill(c);
-        fetch(a.href.split('#')[0], { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
-          var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; };
-          c = { i: g('meta[property="og:image"]'), d: dec(g('meta[property="og:description"]') || g('meta[name="description"]')) };
-          try { sessionStorage.setItem(key, JSON.stringify(c)); } catch (e) {} fill(c);
-        }).catch(function () {});
+        near(a, function () { qrun(function (done) {
+          fetch(a.href.split('#')[0], { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
+            var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; };
+            c = { i: g('meta[property="og:image"]'), d: dec(g('meta[property="og:description"]') || g('meta[name="description"]')) };
+            try { sessionStorage.setItem(key, JSON.stringify(c)); } catch (e) {} fill(c); done();
+          }).catch(done);
+        }); });
       });
     });
     if (!hit && (n || 0) < 12) setTimeout(function () { relList(root, (n || 0) + 1); }, 400);
@@ -1038,7 +1046,7 @@ if(!t&&SA[i.getAttribute("src")])t=SA[i.getAttribute("src")];
 if(!t){var cd=i.closest("a,li,article");var hh=cd&&cd.querySelector("h2,h3,h4,[class*=__name],[class*=__title]");if(hh&&!hh.contains(i))t=hh.textContent.replace(/\s+/g," ").trim().slice(0,90)}
 if(!t){var fg=i.closest("a[title]");if(fg)t=fg.getAttribute("title")}
 if(t)i.setAttribute("alt",t)})}
-var gT;function gg(){try{glob()}catch(e){}}gg();if(window.MutationObserver)new MutationObserver(function(ms){for(var k=0;k<ms.length;k++)for(var j=0;j<ms[k].addedNodes.length;j++){var x=ms[k].addedNodes[j];if(x.nodeName==="IMG"||(x.querySelector&&x.querySelector("img"))){clearTimeout(gT);gT=setTimeout(gg,200);return}}}).observe(document.documentElement,{childList:true,subtree:true});if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",gg);window.addEventListener("load",function(){gg();setTimeout(gg,1500);setTimeout(gg,4000)});
+var gT;function gg(){try{glob()}catch(e){}}gg();var gM=null;function gw(){if(!window.MutationObserver||gM)return;gM=new MutationObserver(function(ms){for(var k=0;k<ms.length;k++)for(var j=0;j<ms[k].addedNodes.length;j++){var x=ms[k].addedNodes[j];if(x.nodeName==="IMG"||(x.querySelector&&x.querySelector("img"))){clearTimeout(gT);gT=setTimeout(gg,200);return}}});gM.observe(document.documentElement,{childList:true,subtree:true});setTimeout(function(){gM.disconnect();gM=null},12000)}gw();document.addEventListener("hah:content-swapped",function(){gg();gw()});if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",gg);window.addEventListener("load",function(){gg();setTimeout(gg,1500);setTimeout(gg,4000)});
 if(!/^\/(cal|val)(\/|$)/.test(p))return;
 var c=""
 +"@media (min-width:768px){.cal-solution__inner{box-sizing:border-box!important;max-width:1440px!important;padding-left:clamp(24px,4.17vw,60px)!important;padding-right:clamp(24px,4.17vw,60px)!important}}"
@@ -1508,22 +1516,27 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   }
   /* 함께 볼 글 요약: 원래는 목록이 화면에 들어온 뒤에야 글을 불러와 2~3초 늦게 채워짐 → 화면 1,500px 앞에서 미리 불러 채움(사진은 쓰지 않음, 같은 세션에서는 저장해 둔 값 사용) */
   function pre() {
-    var ul = document.querySelector('.page-news-post #post-content ul.t-lc'); if (!ul || ul.getAttribute('data-d2')) return; ul.setAttribute('data-d2', '1');
+    Array.prototype.forEach.call(document.querySelectorAll('.page-news-post #post-content ul.t-lc'), pre1);
+  }
+  function pre1(ul) {
+    if (ul.getAttribute('data-d2')) return; ul.setAttribute('data-d2', '1');
     function fill() {
       Array.prototype.forEach.call(ul.querySelectorAll('a.t-card'), function (a) {
         var ds = a.querySelector('.t-ds'), u = a.href.split('#')[0], key = 'ttrc1:' + u, c = null; if (!ds || ds.textContent.trim()) return;
         try { c = JSON.parse(sessionStorage.getItem(key)); } catch (e) {}
         function put(c) { if (c && c.d && !ds.textContent.trim()) ds.textContent = c.d; }
         if (c) return put(c);
-        fetch(u, { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
-          var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; }, t = document.createElement('textarea');
-          t.innerHTML = g('meta[property="og:description"]') || g('meta[name="description"]'); c = { i: g('meta[property="og:image"]'), d: t.value.replace(/\s+/g, ' ').trim() };
-          try { sessionStorage.setItem(key, JSON.stringify(c)); } catch (e) {} put(c);
-        }).catch(function () {});
+        (window.__ttqrun || function (f) { f(function () {}); })(function (done) {
+          fetch(u, { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
+            var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; }, t = document.createElement('textarea');
+            t.innerHTML = g('meta[property="og:description"]') || g('meta[name="description"]'); c = { i: g('meta[property="og:image"]'), d: t.value.replace(/\s+/g, ' ').trim() };
+            try { sessionStorage.setItem(key, JSON.stringify(c)); } catch (e) {} put(c); done();
+          }).catch(done);
+        });
       });
     }
     if (!('IntersectionObserver' in window)) return fill();
-    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); fill(); } }, { rootMargin: '1500px 0px' }); io.observe(ul);
+    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); fill(); } }, { rootMargin: '700px 0px' }); io.observe(ul);
   }
   go(); if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
   document.addEventListener('hah:content-swapped', function () { setTimeout(go, 60); });
