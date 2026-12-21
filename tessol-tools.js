@@ -450,7 +450,8 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
 /* 제품 구성 선택기: 본문에 [[TESSOL-TOOL:config]]가 있으면 tessol-config.min.js를 같은 경로에서 불러옵니다(2026-11-22). */
-(function () { var c = document.currentScript, src = c && c.src, n = 0, done = false; if (!src) return; function go() { if (done) return; if (document.body && document.body.textContent.indexOf('[[TESSOL-TOOL:config') >= 0) { done = true; var u = src.replace(/tessol-tools(\.min)?\.js/, 'tessol-config.min.js'), H = ['', 'fastly.', 'gcore.'], t = 0; (function ld() { var s = document.createElement('script'); s.src = t ? u.replace('//cdn.jsdelivr.net/', '//' + H[t] + 'jsdelivr.net/') : u; s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); }; document.body.appendChild(s); })(); } else if (++n < 20) setTimeout(go, 500); } go(); document.addEventListener('DOMContentLoaded', go); window.addEventListener('load', go); window.addEventListener('pageshow', go); document.addEventListener('hah:content-swapped', function () { if (!done) { n = 0; go(); } }); })();
+/* 데이터 판 고정(2026-12-21): 구성 선택기·비교표(cmp/)·PDF 번호표는 코드 판이 바뀌어도 아래 고정 판 주소에서 읽음. jsDelivr가 새 판 주소의 파일을 한동안 거절(429)하는 일을 피하기 위함. cmp/·cfg/·pdfdocs/ 데이터를 바꾸면 이 고정 판(2ae83241c718b2c4911e998c1745945e5f27b561)도 새 커밋으로 바꿔야 반영됨 */
+(function () { var c = document.currentScript, src = (c && c.src || '').replace(/@[0-9a-f]{7,40}\//,'@'+(window.__TT_DATA||'2ae83241c718b2c4911e998c1745945e5f27b561')+'/'), n = 0, done = false; if (!src) return; function go() { if (done) return; if (document.body && document.body.textContent.indexOf('[[TESSOL-TOOL:config') >= 0) { done = true; var u = src.replace(/tessol-tools(\.min)?\.js/, 'tessol-config.min.js'), H = ['', 'fastly.', 'gcore.'], t = 0; (function ld() { var s = document.createElement('script'); s.src = t ? u.replace('//cdn.jsdelivr.net/', '//' + H[t] + 'jsdelivr.net/') : u; s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); }; document.body.appendChild(s); })(); } else if (++n < 20) setTimeout(go, 500); } go(); document.addEventListener('DOMContentLoaded', go); window.addEventListener('load', go); window.addEventListener('pageshow', go); document.addEventListener('hah:content-swapped', function () { if (!done) { n = 0; go(); } }); })();
 
 /* (주)테솔 교정신청서 다운로드(/cal/request/forms) — 버튼에 서식 파일 연결 v2 (2026-11-23)
    클릭 즉시 파일 주소로 이동해 내려받음(비동기 내려받기는 크롬이 자동 다운로드로 막을 수 있음) */
@@ -1253,7 +1254,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 
 /* 제품 비교표: 상품 상세(/products/대/중/키)에서 tessol-compare.min.js를 같은 경로에서 불러오고, 표 데이터는 cmp/<키>.json(2026-12-06). */
-(function () { var c = document.currentScript, src = c && c.src; if (!src || window.__TESSOL_CMP_LD) return; window.__TESSOL_CMP_LD = 1; var done = false; function go() { if (done || !/^\/products\/[^\/]+\/[^\/]+\/[^\/]+\/?$/.test(location.pathname)) return; done = true; var base = src.replace(/tessol-tools(\.min)?\.js.*$/, ""); window.__TESSOL_CMP_BASE = base; var s = document.createElement("script"); s.src = base + "tessol-compare.min.js"; s.async = true; (document.body || document.head).appendChild(s); } go(); document.addEventListener("DOMContentLoaded", go); document.addEventListener("hah:content-swapped", go); })();
+(function () { var c = document.currentScript, src = (c && c.src || '').replace(/@[0-9a-f]{7,40}\//,'@'+(window.__TT_DATA||'2ae83241c718b2c4911e998c1745945e5f27b561')+'/'); if (!src || window.__TESSOL_CMP_LD) return; window.__TESSOL_CMP_LD = 1; var done = false; function go() { if (done || !/^\/products\/[^\/]+\/[^\/]+\/[^\/]+\/?$/.test(location.pathname)) return; done = true; var base = src.replace(/tessol-tools(\.min)?\.js.*$/, ""); window.__TESSOL_CMP_BASE = base; var s = document.createElement("script"); s.src = base + "tessol-compare.min.js"; s.async = true; (document.body || document.head).appendChild(s); } go(); document.addEventListener("DOMContentLoaded", go); document.addEventListener("hah:content-swapped", go); })();
 
 /* MadgeTech 소프트웨어·드라이버 안내(2026-12-07): 원본 tessol-mtsw.js */
 /* MadgeTech 소프트웨어·USB 드라이버 안내 (2026-12-07)
@@ -1375,7 +1376,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 
 /* 제품 자료 PDF 새 탭 바로 열기(2026-12-07): 상품 상세 a.pview-docs__item 클릭 시 /shopact(500)·자료실 글·/postact 링크를 PDF로 연다. 번호표 pdfdocs/pdf_map.json(클릭 때만 로드). 못 찾으면 원래 링크. */
-;(function(){if(window.__PDFD)return;window.__PDFD=1;var c=document.currentScript,src=c&&c.src||"",ONLY=null,mapP=null;
+;(function(){if(window.__PDFD)return;window.__PDFD=1;var c=document.currentScript,src=(c&&c.src||"").replace(/@[0-9a-f]{7,40}\//,'@'+(window.__TT_DATA||'2ae83241c718b2c4911e998c1745945e5f27b561')+'/'),ONLY=null,mapP=null;
 function mapUrls(){var b=src.replace(/tessol-tools(\.min)?\.js.*$/,"")+"pdfdocs/pdf_map.json";return [b,b.replace(/\/\/[a-z]*\.?jsdelivr\.net\//,"//cdn.jsdelivr.net/"),b.replace(/\/\/[a-z]*\.?jsdelivr\.net\//,"//fastly.jsdelivr.net/")];}
 function getMap(){if(!mapP){var U=mapUrls(),i=0;mapP=new Promise(function(res){(function t(){if(i>=U.length||!src)return res({});fetch(U[i++]).then(function(r){if(!r.ok)throw 0;return r.json()}).then(res).catch(t)})()})}return mapP}
 function code(){var q=document.querySelector('a[href*="/support/quote/"]');return q&&(q.getAttribute("href").match(/quote\/([^?#\/]+)/)||[])[1]}
