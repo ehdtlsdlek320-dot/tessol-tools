@@ -1,3 +1,5 @@
+/* 연결 글 요약 조회 보호(2026-12-21): 방문자의 실제 입력(마우스·터치·키)이 있은 뒤에만 조회하고, 결과는 이 브라우저에 7일 보관. 입력이 없는 자동 수집기는 추가 조회를 만들지 않음 */
+!function(){if(window.__tlcH)return;var q=[],ok=0,ev=["pointerdown","pointermove","mousemove","touchstart","keydown","wheel"];function go(e){if(e&&e.isTrusted===false)return;ok=1;ev.forEach(function(n){removeEventListener(n,go,true)});var a=q;q=[];a.forEach(function(f){try{f()}catch(e){}})}ev.forEach(function(n){addEventListener(n,go,{capture:true,passive:true})});window.__tlcH=function(f){ok?f():q.push(f)};window.__tlcG=function(k){try{var v=JSON.parse(localStorage.getItem(k));if(v&&v.t&&Date.now()-v.t<6048e5)return v.c}catch(e){}return null};window.__tlcS=function(k,c){try{localStorage.setItem(k,JSON.stringify({t:Date.now(),c:c}))}catch(e){}}}();
 /* 제스뮤 요청(v8) 반영 전 원복 스위치: 1이면 제스뮤 몫 임시 보정(B20·B21·B25·B26·B28·B29·B30·B33·B35)을 끔. 0으로 바꾸면 다시 켜짐 */window.__TESSOL_ZR=1;
 /* (주)테솔 실무 계산 도구 v1.3 — 2026-11-22
    페이지 본문의 문단 [[TESSOL-TOOL:이름]] 자리에 계산기를 그립니다.
@@ -448,7 +450,8 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
 /* 제품 구성 선택기: 본문에 [[TESSOL-TOOL:config]]가 있으면 tessol-config.min.js를 같은 경로에서 불러옵니다(2026-11-22). */
-(function () { var c = document.currentScript, src = c && c.src, n = 0, done = false; if (!src) return; function go() { if (done) return; if (document.body && document.body.textContent.indexOf('[[TESSOL-TOOL:config') >= 0) { done = true; var u = src.replace(/tessol-tools(\.min)?\.js/, 'tessol-config.min.js'), H = ['', 'fastly.', 'gcore.'], t = 0; (function ld() { var s = document.createElement('script'); s.src = t ? u.replace('//cdn.jsdelivr.net/', '//' + H[t] + 'jsdelivr.net/') : u; s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); }; document.body.appendChild(s); })(); } else if (++n < 20) setTimeout(go, 500); } go(); document.addEventListener('DOMContentLoaded', go); window.addEventListener('load', go); window.addEventListener('pageshow', go); document.addEventListener('hah:content-swapped', function () { if (!done) { n = 0; go(); } }); })();
+/* 데이터 판 고정(2026-12-21): 구성 선택기·비교표(cmp/)·PDF 번호표는 코드 판이 바뀌어도 아래 고정 판 주소에서 읽음. jsDelivr가 새 판 주소의 파일을 한동안 거절(429)하는 일을 피하기 위함. cmp/·cfg/·pdfdocs/ 데이터를 바꾸면 이 고정 판(2ae83241c718b2c4911e998c1745945e5f27b561)도 새 커밋으로 바꿔야 반영됨 */
+(function () { var c = document.currentScript, src = (c && c.src || '').replace(/@[0-9a-f]{7,40}\//,'@'+(window.__TT_DATA||'2ae83241c718b2c4911e998c1745945e5f27b561')+'/'), n = 0, done = false; if (!src) return; function go() { if (done) return; if (document.body && document.body.textContent.indexOf('[[TESSOL-TOOL:config') >= 0) { done = true; var u = src.replace(/tessol-tools(\.min)?\.js/, 'tessol-config.min.js'), H = ['', 'fastly.', 'gcore.'], t = 0; (function ld() { var s = document.createElement('script'); s.src = t ? u.replace('//cdn.jsdelivr.net/', '//' + H[t] + 'jsdelivr.net/') : u; s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); }; document.body.appendChild(s); })(); } else if (++n < 20) setTimeout(go, 500); } go(); document.addEventListener('DOMContentLoaded', go); window.addEventListener('load', go); window.addEventListener('pageshow', go); document.addEventListener('hah:content-swapped', function () { if (!done) { n = 0; go(); } }); })();
 
 /* (주)테솔 교정신청서 다운로드(/cal/request/forms) — 버튼에 서식 파일 연결 v2 (2026-11-23)
    클릭 즉시 파일 주소로 이동해 내려받음(비동기 내려받기는 크롬이 자동 다운로드로 막을 수 있음) */
@@ -677,7 +680,13 @@
   }
   function dec(t) { var a = document.createElement('textarea'); for (var i = 0; i < 3 && /&(quot|amp|#39|lt|gt|nbsp);/.test(t); i++) { a.innerHTML = t; t = a.value; } return t.replace(/\s+/g, ' ').trim(); }
   function relList(root, n) {
-    var RX = /^\/(?!\/)[^\s]*\/view\/\d+/, lists = root.querySelectorAll('ul:not(.tt-rl)'), hit = 0;
+    /* 연결 글 요약 조회: 동시 2건, 화면에 가까워진 것만(2026-12-21 서버 부하 줄이기) */
+  var qn = 0, qq = [];
+  function qrun(f) { qq.push(f); qnext(); }
+  window.__ttqrun = qrun;
+  function qnext() { while (qn < 2 && qq.length) { qn++; qq.shift()(function () { qn--; qnext(); }); } }
+  function near(el, go) { if (!('IntersectionObserver' in window)) return go(); var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '400px 0px' }); io.observe(el); }
+  var RX = /^\/(?!\/)[^\s]*\/view\/\d+/, lists = root.querySelectorAll('ul:not(.tt-rl)'), hit = 0;
     Array.prototype.forEach.call(lists, function (ul) {
       var li = Array.prototype.filter.call(ul.children, function (x) { return x.tagName === 'LI'; });
       if (!li.length || !li.every(function (x) { var a = x.querySelectorAll('a'); return a.length === 1 && RX.test((a[0].getAttribute('href') || '').replace(/^https?:\/\/(www\.)?tessol\.com/, '')); })) return;
@@ -687,14 +696,16 @@
         x.className = ''; var a = document.createElement('a'); a.className = 'tt-rc'; a.href = href;
         a.innerHTML = '<span class="tt-rc__th"></span><span class="tt-rc__bd"><span class="tt-rc__tt"></span><span class="tt-rc__ds"></span></span>';
         a.querySelector('.tt-rc__tt').textContent = tt; x.innerHTML = ''; x.appendChild(a);
-        var key = 'ttrc1:' + a.href.split('#')[0], c = null; try { c = JSON.parse(sessionStorage.getItem(key)); } catch (e) {}
+        var key = 'ttrc1:' + a.href.split('#')[0], c = window.__tlcG(key);
         function fill(c) { if (c.i) { var im = new Image(); im.alt = tt; im.decoding = 'async'; im.src = c.i; a.querySelector('.tt-rc__th').appendChild(im); } a.querySelector('.tt-rc__ds').textContent = c.d || ''; }
         if (c) return fill(c);
-        fetch(a.href.split('#')[0], { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
-          var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; };
-          c = { i: g('meta[property="og:image"]'), d: dec(g('meta[property="og:description"]') || g('meta[name="description"]')) };
-          try { sessionStorage.setItem(key, JSON.stringify(c)); } catch (e) {} fill(c);
-        }).catch(function () {});
+        near(a, function () { window.__tlcH(function () { qrun(function (done) {
+          fetch(a.href.split('#')[0], { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
+            var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; };
+            c = { i: g('meta[property="og:image"]'), d: dec(g('meta[property="og:description"]') || g('meta[name="description"]')) };
+            window.__tlcS(key, c); fill(c); done();
+          }).catch(done);
+        }); }); });
       });
     });
     if (!hit && (n || 0) < 12) setTimeout(function () { relList(root, (n || 0) + 1); }, 400);
@@ -1038,7 +1049,7 @@ if(!t&&SA[i.getAttribute("src")])t=SA[i.getAttribute("src")];
 if(!t){var cd=i.closest("a,li,article");var hh=cd&&cd.querySelector("h2,h3,h4,[class*=__name],[class*=__title]");if(hh&&!hh.contains(i))t=hh.textContent.replace(/\s+/g," ").trim().slice(0,90)}
 if(!t){var fg=i.closest("a[title]");if(fg)t=fg.getAttribute("title")}
 if(t)i.setAttribute("alt",t)})}
-var gT;function gg(){try{glob()}catch(e){}}gg();if(window.MutationObserver)new MutationObserver(function(ms){for(var k=0;k<ms.length;k++)for(var j=0;j<ms[k].addedNodes.length;j++){var x=ms[k].addedNodes[j];if(x.nodeName==="IMG"||(x.querySelector&&x.querySelector("img"))){clearTimeout(gT);gT=setTimeout(gg,200);return}}}).observe(document.documentElement,{childList:true,subtree:true});if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",gg);window.addEventListener("load",function(){gg();setTimeout(gg,1500);setTimeout(gg,4000)});
+var gT;function gg(){try{glob()}catch(e){}}gg();var gM=null;function gw(){if(!window.MutationObserver||gM)return;gM=new MutationObserver(function(ms){for(var k=0;k<ms.length;k++)for(var j=0;j<ms[k].addedNodes.length;j++){var x=ms[k].addedNodes[j];if(x.nodeName==="IMG"||(x.querySelector&&x.querySelector("img"))){clearTimeout(gT);gT=setTimeout(gg,200);return}}});gM.observe(document.documentElement,{childList:true,subtree:true});setTimeout(function(){gM.disconnect();gM=null},12000)}gw();document.addEventListener("hah:content-swapped",function(){gg();gw()});if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",gg);window.addEventListener("load",function(){gg();setTimeout(gg,1500);setTimeout(gg,4000)});
 if(!/^\/(cal|val)(\/|$)/.test(p))return;
 var c=""
 +"@media (min-width:768px){.cal-solution__inner{box-sizing:border-box!important;max-width:1440px!important;padding-left:clamp(24px,4.17vw,60px)!important;padding-right:clamp(24px,4.17vw,60px)!important}}"
@@ -1243,7 +1254,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 
 /* 제품 비교표: 상품 상세(/products/대/중/키)에서 tessol-compare.min.js를 같은 경로에서 불러오고, 표 데이터는 cmp/<키>.json(2026-12-06). */
-(function () { var c = document.currentScript, src = c && c.src; if (!src || window.__TESSOL_CMP_LD) return; window.__TESSOL_CMP_LD = 1; var done = false; function go() { if (done || !/^\/products\/[^\/]+\/[^\/]+\/[^\/]+\/?$/.test(location.pathname)) return; done = true; var base = src.replace(/tessol-tools(\.min)?\.js.*$/, ""); window.__TESSOL_CMP_BASE = base; var s = document.createElement("script"); s.src = base + "tessol-compare.min.js"; s.async = true; (document.body || document.head).appendChild(s); } go(); document.addEventListener("DOMContentLoaded", go); document.addEventListener("hah:content-swapped", go); })();
+(function () { var c = document.currentScript, src = (c && c.src || '').replace(/@[0-9a-f]{7,40}\//,'@'+(window.__TT_DATA||'2ae83241c718b2c4911e998c1745945e5f27b561')+'/'); if (!src || window.__TESSOL_CMP_LD) return; window.__TESSOL_CMP_LD = 1; var done = false; function go() { if (done || !/^\/products\/[^\/]+\/[^\/]+\/[^\/]+\/?$/.test(location.pathname)) return; done = true; var base = src.replace(/tessol-tools(\.min)?\.js.*$/, ""); window.__TESSOL_CMP_BASE = base; var s = document.createElement("script"); s.src = base + "tessol-compare.min.js"; s.async = true; (document.body || document.head).appendChild(s); } go(); document.addEventListener("DOMContentLoaded", go); document.addEventListener("hah:content-swapped", go); })();
 
 /* MadgeTech 소프트웨어·드라이버 안내(2026-12-07): 원본 tessol-mtsw.js */
 /* MadgeTech 소프트웨어·USB 드라이버 안내 (2026-12-07)
@@ -1365,7 +1376,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 
 /* 제품 자료 PDF 새 탭 바로 열기(2026-12-07): 상품 상세 a.pview-docs__item 클릭 시 /shopact(500)·자료실 글·/postact 링크를 PDF로 연다. 번호표 pdfdocs/pdf_map.json(클릭 때만 로드). 못 찾으면 원래 링크. */
-;(function(){if(window.__PDFD)return;window.__PDFD=1;var c=document.currentScript,src=c&&c.src||"",ONLY=null,mapP=null;
+;(function(){if(window.__PDFD)return;window.__PDFD=1;var c=document.currentScript,src=(c&&c.src||"").replace(/@[0-9a-f]{7,40}\//,'@'+(window.__TT_DATA||'2ae83241c718b2c4911e998c1745945e5f27b561')+'/'),ONLY=null,mapP=null;
 function mapUrls(){var b=src.replace(/tessol-tools(\.min)?\.js.*$/,"")+"pdfdocs/pdf_map.json";return [b,b.replace(/\/\/[a-z]*\.?jsdelivr\.net\//,"//cdn.jsdelivr.net/"),b.replace(/\/\/[a-z]*\.?jsdelivr\.net\//,"//fastly.jsdelivr.net/")];}
 function getMap(){if(!mapP){var U=mapUrls(),i=0;mapP=new Promise(function(res){(function t(){if(i>=U.length||!src)return res({});fetch(U[i++]).then(function(r){if(!r.ok)throw 0;return r.json()}).then(res).catch(t)})()})}return mapP}
 function code(){var q=document.querySelector('a[href*="/support/quote/"]');return q&&(q.getAttribute("href").match(/quote\/([^?#\/]+)/)||[])[1]}
@@ -1508,22 +1519,27 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   }
   /* 함께 볼 글 요약: 원래는 목록이 화면에 들어온 뒤에야 글을 불러와 2~3초 늦게 채워짐 → 화면 1,500px 앞에서 미리 불러 채움(사진은 쓰지 않음, 같은 세션에서는 저장해 둔 값 사용) */
   function pre() {
-    var ul = document.querySelector('.page-news-post #post-content ul.t-lc'); if (!ul || ul.getAttribute('data-d2')) return; ul.setAttribute('data-d2', '1');
+    Array.prototype.forEach.call(document.querySelectorAll('.page-news-post #post-content ul.t-lc'), pre1);
+  }
+  function pre1(ul) {
+    if (ul.getAttribute('data-d2')) return; ul.setAttribute('data-d2', '1');
     function fill() {
       Array.prototype.forEach.call(ul.querySelectorAll('a.t-card'), function (a) {
         var ds = a.querySelector('.t-ds'), u = a.href.split('#')[0], key = 'ttrc1:' + u, c = null; if (!ds || ds.textContent.trim()) return;
-        try { c = JSON.parse(sessionStorage.getItem(key)); } catch (e) {}
+        c = window.__tlcG(key);
         function put(c) { if (c && c.d && !ds.textContent.trim()) ds.textContent = c.d; }
         if (c) return put(c);
-        fetch(u, { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
-          var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; }, t = document.createElement('textarea');
-          t.innerHTML = g('meta[property="og:description"]') || g('meta[name="description"]'); c = { i: g('meta[property="og:image"]'), d: t.value.replace(/\s+/g, ' ').trim() };
-          try { sessionStorage.setItem(key, JSON.stringify(c)); } catch (e) {} put(c);
-        }).catch(function () {});
+        window.__tlcH(function () { (window.__ttqrun || function (f) { f(function () {}); })(function (done) {
+          fetch(u, { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
+            var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; }, t = document.createElement('textarea');
+            t.innerHTML = g('meta[property="og:description"]') || g('meta[name="description"]'); c = { i: g('meta[property="og:image"]'), d: t.value.replace(/\s+/g, ' ').trim() };
+            window.__tlcS(key, c); put(c); done();
+          }).catch(done);
+        }); });
       });
     }
     if (!('IntersectionObserver' in window)) return fill();
-    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); fill(); } }, { rootMargin: '1500px 0px' }); io.observe(ul);
+    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); fill(); } }, { rootMargin: '700px 0px' }); io.observe(ul);
   }
   go(); if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
   document.addEventListener('hah:content-swapped', function () { setTimeout(go, 60); });
