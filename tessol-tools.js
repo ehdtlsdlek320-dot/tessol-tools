@@ -1,3 +1,5 @@
+/* 연결 글 요약 조회 보호(2026-12-21): 방문자의 실제 입력(마우스·터치·키)이 있은 뒤에만 조회하고, 결과는 이 브라우저에 7일 보관. 입력이 없는 자동 수집기는 추가 조회를 만들지 않음 */
+!function(){if(window.__tlcH)return;var q=[],ok=0,ev=["pointerdown","pointermove","mousemove","touchstart","keydown","wheel"];function go(e){if(e&&e.isTrusted===false)return;ok=1;ev.forEach(function(n){removeEventListener(n,go,true)});var a=q;q=[];a.forEach(function(f){try{f()}catch(e){}})}ev.forEach(function(n){addEventListener(n,go,{capture:true,passive:true})});window.__tlcH=function(f){ok?f():q.push(f)};window.__tlcG=function(k){try{var v=JSON.parse(localStorage.getItem(k));if(v&&v.t&&Date.now()-v.t<6048e5)return v.c}catch(e){}return null};window.__tlcS=function(k,c){try{localStorage.setItem(k,JSON.stringify({t:Date.now(),c:c}))}catch(e){}}}();
 /* 제스뮤 요청(v8) 반영 전 원복 스위치: 1이면 제스뮤 몫 임시 보정(B20·B21·B25·B26·B28·B29·B30·B33·B35)을 끔. 0으로 바꾸면 다시 켜짐 */window.__TESSOL_ZR=1;
 /* (주)테솔 실무 계산 도구 v1.3 — 2026-11-22
    페이지 본문의 문단 [[TESSOL-TOOL:이름]] 자리에 계산기를 그립니다.
@@ -693,16 +695,16 @@
         x.className = ''; var a = document.createElement('a'); a.className = 'tt-rc'; a.href = href;
         a.innerHTML = '<span class="tt-rc__th"></span><span class="tt-rc__bd"><span class="tt-rc__tt"></span><span class="tt-rc__ds"></span></span>';
         a.querySelector('.tt-rc__tt').textContent = tt; x.innerHTML = ''; x.appendChild(a);
-        var key = 'ttrc1:' + a.href.split('#')[0], c = null; try { c = JSON.parse(sessionStorage.getItem(key)); } catch (e) {}
+        var key = 'ttrc1:' + a.href.split('#')[0], c = window.__tlcG(key);
         function fill(c) { if (c.i) { var im = new Image(); im.alt = tt; im.decoding = 'async'; im.src = c.i; a.querySelector('.tt-rc__th').appendChild(im); } a.querySelector('.tt-rc__ds').textContent = c.d || ''; }
         if (c) return fill(c);
-        near(a, function () { qrun(function (done) {
+        near(a, function () { window.__tlcH(function () { qrun(function (done) {
           fetch(a.href.split('#')[0], { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
             var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; };
             c = { i: g('meta[property="og:image"]'), d: dec(g('meta[property="og:description"]') || g('meta[name="description"]')) };
-            try { sessionStorage.setItem(key, JSON.stringify(c)); } catch (e) {} fill(c); done();
+            window.__tlcS(key, c); fill(c); done();
           }).catch(done);
-        }); });
+        }); }); });
       });
     });
     if (!hit && (n || 0) < 12) setTimeout(function () { relList(root, (n || 0) + 1); }, 400);
@@ -1523,16 +1525,16 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     function fill() {
       Array.prototype.forEach.call(ul.querySelectorAll('a.t-card'), function (a) {
         var ds = a.querySelector('.t-ds'), u = a.href.split('#')[0], key = 'ttrc1:' + u, c = null; if (!ds || ds.textContent.trim()) return;
-        try { c = JSON.parse(sessionStorage.getItem(key)); } catch (e) {}
+        c = window.__tlcG(key);
         function put(c) { if (c && c.d && !ds.textContent.trim()) ds.textContent = c.d; }
         if (c) return put(c);
-        (window.__ttqrun || function (f) { f(function () {}); })(function (done) {
+        window.__tlcH(function () { (window.__ttqrun || function (f) { f(function () {}); })(function (done) {
           fetch(u, { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
             var d = new DOMParser().parseFromString(h, 'text/html'), g = function (q) { var e = d.querySelector(q); return e ? (e.getAttribute('content') || '').trim() : ''; }, t = document.createElement('textarea');
             t.innerHTML = g('meta[property="og:description"]') || g('meta[name="description"]'); c = { i: g('meta[property="og:image"]'), d: t.value.replace(/\s+/g, ' ').trim() };
-            try { sessionStorage.setItem(key, JSON.stringify(c)); } catch (e) {} put(c); done();
+            window.__tlcS(key, c); put(c); done();
           }).catch(done);
-        });
+        }); });
       });
     }
     if (!('IntersectionObserver' in window)) return fill();
