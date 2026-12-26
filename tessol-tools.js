@@ -1549,4 +1549,4 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 var st=document.createElement("style");st.id="tt-herofit";st.textContent=":is(#sit_inf,.editorjs-content) :is(.tessol-hero__title,.ej-heading--e2,h2.ej-heading){overflow-wrap:break-word}";(document.head||document.documentElement).appendChild(st);
 function fit(){var q=document.querySelectorAll(":is(#sit_inf,.editorjs-content) :is(.tessol-hero__title,.ej-heading--e2,h2.ej-heading)");for(var i=0;i<q.length;i++){var h=q[i];try{if(h.scrollWidth<=h.clientWidth+1)continue;var w=document.createTreeWalker(h,4),t;while(t=w.nextNode())if(t.nodeValue.indexOf("\u2060")>=0)t.nodeValue=t.nodeValue.replace(/\u2060\u00b7\u2060/g,"\u00b7\u200b")}catch(e){}}}
 [400,1200,2500].forEach(function(ms){setTimeout(fit,ms)});window.addEventListener("load",function(){setTimeout(fit,100)});window.addEventListener("resize",function(){clearTimeout(window.__ttHF);window.__ttHF=setTimeout(fit,250)});
-}();
+})();
