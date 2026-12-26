@@ -1552,4 +1552,13 @@ function fit(){var q=document.querySelectorAll(":is(#sit_inf,.editorjs-content) 
 })();
 
 /* 브랜드 페이지 소개 영역: /brands/<key> 에서만 tessol-brand.min.js 를 불러옵니다 (2026-12-26) */
-(function () { var c = document.currentScript, src = c && c.src, on = false; if (!src) return; function go() { if (on || !/^\/brands\/[^\/]+\/?$/.test(location.pathname)) return; on = true; var u = src.replace(/tessol-tools(\.min)?\.js.*$/, 'tessol-brand.min.js'), H = ['gcore', 'cdn', 'fastly'], t = 0; (function ld() { var s = document.createElement('script'); s.src = u.replace(/\/\/[a-z]+\.jsdelivr\.net\//, '//' + H[t] + '.jsdelivr.net/'); s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); }; document.body.appendChild(s); })(); } if (document.body) go(); else document.addEventListener('DOMContentLoaded', go); document.addEventListener('hah:content-swapped', function () { setTimeout(go, 60); }); })();
+(function () { var c = document.currentScript, src = c && c.src, on = false; if (!src) return;
+  /* 브랜드 페이지: 소개 영역이 준비될 때까지 바뀌는 자리(배너 글·목록)를 잠깐 가린다. 늦거나 실패하면 1.2초 뒤 원래 화면. 데이터는 모듈과 동시에 받는다. */
+  var RE = /^\/brands\/([^\/?#]+)\/?$/, H = ['gcore', 'cdn', 'fastly'], de = document.documentElement;
+  function show() { de.classList.remove('tbi-w'); }
+  function veil() { if (window.__tbiShow) return; window.__tbiShow = show; var st = document.createElement('style'); st.id = 'tbi-pre'; st.textContent = '.tbi-w .brands-hero__content,.tbi-w nav.brands-breadcrumb~*{opacity:0!important}'; document.head.appendChild(st); de.classList.add('tbi-w'); setTimeout(show, 1200); }
+  function data(k) { var i = 0; function g() { return fetch(src.replace(/tessol-tools(\.min)?\.js.*$/, 'brand/' + k + '.json').replace(/\/\/[a-z]+\.jsdelivr\.net\//, '//' + H[i] + '.jsdelivr.net/')).then(function (r) { if (r.status === 404) return null; if (!r.ok) throw 0; return r.json(); }).catch(function () { if (++i < H.length) return g(); return null; }); } return g(); }
+  function go(first) { var m = RE.exec(location.pathname); if (on || !m) return; on = true; var k = m[1].toLowerCase();
+    if (first === true && window.fetch && document.querySelector('section.brands-hero')) { veil(); var p = data(k); window.__tbiJ = { k: k, p: p }; p.then(function (d) { if (!d) show(); }); }
+    var u = src.replace(/tessol-tools(\.min)?\.js.*$/, 'tessol-brand.min.js'), t = 0; (function ld() { var s = document.createElement('script'); s.src = u.replace(/\/\/[a-z]+\.jsdelivr\.net\//, '//' + H[t] + '.jsdelivr.net/'); s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); else show(); }; document.body.appendChild(s); })(); }
+  if (document.body) go(true); else document.addEventListener('DOMContentLoaded', function () { go(true); }); document.addEventListener('hah:content-swapped', function () { setTimeout(go, 60); }); })();

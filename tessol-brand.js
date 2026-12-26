@@ -18,6 +18,8 @@
 
   function load(k, cb) {
     if (cache[k] !== undefined) return cb(cache[k]);
+    var J = window.__tbiJ; /* 로더가 먼저 받아 둔 데이터 */
+    if (J && J.k === k && J.p) { window.__tbiJ = null; return J.p.then(function (d) { if (d) { cache[k] = d; cb(d); } else load(k, cb); }); }
     if (!BASE) return cb(null);
     var i = 0;
     (function go() {
@@ -170,20 +172,21 @@
     if (cur === k) return; cur = k;
     load(k, function (d) {
       cur = null;
-      if (!d || key() !== k || document.querySelector('section.tbi')) return;
+      if (!d || key() !== k || document.querySelector('section.tbi')) return show();
       css();
       var hh = html(k, d), w = document.createElement('div'); w.innerHTML = hh[0]; var box = w.firstChild;
-      if (!place(box)) return;
+      if (!place(box)) return show();
       var board = document.querySelector('section.prd-board');
       if (hh[1] && board) { w.innerHTML = hh[1]; board.parentNode.insertBefore(w.firstChild, board.nextSibling); }
       else if (hh[1]) { w.innerHTML = hh[1]; box.parentNode.insertBefore(w.firstChild, box.nextSibling); }
       slim(d); hero(d);
       var b = box.querySelector('[data-tbi-list]');
       if (b) b.addEventListener('click', function (e) { e.preventDefault(); var t = document.querySelector('.prd-sidebar, .prd-grid') || document.getElementById('tbi-list'); if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 110, behavior: 'smooth' }); });
-      ld(k, d); order();
+      ld(k, d); order(); show();
     });
   }
-  function safe() { try { run(); } catch (e) {} }
+  function show() { if (window.__tbiShow) window.__tbiShow(); }
+  function safe() { try { run(); } catch (e) { show(); } }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', safe); else safe();
   window.addEventListener('load', safe); setTimeout(safe, 1500);
   document.addEventListener('hah:content-swapped', function () { setTimeout(safe, 80); });
