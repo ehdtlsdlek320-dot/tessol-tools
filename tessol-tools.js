@@ -1562,3 +1562,17 @@ function fit(){var q=document.querySelectorAll(":is(#sit_inf,.editorjs-content) 
     if (first === true && window.fetch && document.querySelector('section.brands-hero')) { veil(); var p = data(k); window.__tbiJ = { k: k, p: p }; p.then(function (d) { if (!d) show(); }); }
     var u = src.replace(/tessol-tools(\.min)?\.js.*$/, 'tessol-brand.min.js'), t = 0; (function ld() { var s = document.createElement('script'); s.src = u.replace(/\/\/[a-z]+\.jsdelivr\.net\//, '//' + H[t] + '.jsdelivr.net/'); s.onerror = function () { if (++t < H.length) setTimeout(ld, 400); else show(); }; document.body.appendChild(s); })(); }
   if (document.body) go(true); else document.addEventListener('DOMContentLoaded', function () { go(true); }); document.addEventListener('hah:content-swapped', function () { setTimeout(go, 60); }); })();
+
+/* 제품 상세 이미지: 긴 이미지 한 장을 여러 장으로 나눠 올린 것을 한 장으로 이어 붙여 보이게 한다 (2026-12-26) */
+(function () { if (window.__TT_JOIN) return; window.__TT_JOIN = 1;
+  var P = '.editorjs-content .image-tool.tt-j';
+  function css() { if (document.getElementById('tt-join-css')) return; var s = document.createElement('style'); s.id = 'tt-join-css';
+    s.textContent = P + ' .image-tool__image{width:100%!important;margin:0!important;border-radius:0!important}' + P + ' .image-tool__image::after{display:none!important}' + P + ' .image-tool__image img{width:100%!important;max-width:100%!important;max-height:none!important;height:auto!important;border-radius:0!important}' + P + '.tt-jn{margin-top:-1px!important;padding-top:0!important}'; document.head.appendChild(s); }
+  function img(e) { return e.querySelector('.image-tool__image img'); }
+  function pair(a, b) { var x = img(a), y = img(b); if (!x || !y || !x.naturalWidth || !y.naturalWidth) return;
+    if (x.naturalWidth === y.naturalWidth && Math.abs(x.naturalHeight - y.naturalHeight) < 3 && x.naturalHeight > 600) { a.classList.add('tt-j'); b.classList.add('tt-j', 'tt-jn'); } }
+  function run() { var l = document.querySelectorAll('.page-product-view .editorjs-content .image-tool--stretched + .image-tool--stretched, .pview-info .editorjs-content .image-tool--stretched + .image-tool--stretched'); if (!l.length) return; css();
+    [].forEach.call(l, function (b) { if (b.__ttj) return; b.__ttj = 1; var a = b.previousElementSibling; [a, b].forEach(function (e) { var i = img(e); if (i && !i.naturalWidth) { i.addEventListener('load', function () { pair(a, b); }); } }); pair(a, b); }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+  document.addEventListener('hah:content-swapped', function () { setTimeout(run, 60); });
+})();
