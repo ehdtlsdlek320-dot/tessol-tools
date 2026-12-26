@@ -70,8 +70,8 @@
     + '.tbi-q{border-top:2px solid #0e1a24}.tbi-q>div{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:40px;padding:24px 0;border-bottom:1px solid #d5dce2}'
     + '.tbi-q h4{font-size:19px;font-weight:700;line-height:1.5;color:#0e1a24}.tbi-q p{color:#2c3844;font-size:16.5px}'
     + '.tbi-by{margin-top:24px!important;font-size:13.5px;color:#6b7783}'
-    + '.tbi-end{margin-top:64px;border-top:1px solid #c9d1d8}.tbi-hide{display:none!important}'
-    + '@media (max-width:991px){.tbi{font-size:16px}.tbi-in{grid-template-columns:minmax(0,1fr);gap:0;padding:0 0 36px}.tbi-t{display:contents}.tbi-in .tbi-k{order:1;margin:0;padding:38px 0 0;font-size:13px;color:#fff;opacity:1;background:var(--c2);box-shadow:0 0 0 100vmax var(--c2);clip-path:inset(0 -100vmax)}.tbi-in h2{order:2;margin:0!important;padding:14px 0 40px;font-size:28px;line-height:1.38;color:#fff;background:var(--c2);box-shadow:0 0 0 100vmax var(--c2);clip-path:inset(-1px -100vmax 0)}.tbi-in h2 em{color:#fff;box-shadow:inset 0 -.36em 0 rgba(255,255,255,.24)}.tbi-in .tbi-l{order:4;font-size:16.5px}.tbi-in .tbi-ph+.x,.tbi-in .tbi-k~.tbi-l{margin-top:0}.tbi-in h2+.tbi-l{margin-top:30px!important}.tbi-in .tbi-bt{order:5;margin-top:22px}.tbi-in .tbi-b{flex:1 1 0;text-align:center;padding:14px 10px}'
+    + '.tbi-end{margin-top:64px;border-top:1px solid #c9d1d8}.tbi-hide{display:none!important}.tbi-hl,.tbi-hs,.tbi-hb{display:none}'
+    + '@media (max-width:991px){.tbi-hx{position:relative;height:auto!important;min-height:0!important}.tbi-hx .brands-hero__content{position:relative;z-index:2;padding-top:34px!important;padding-bottom:30px!important}.tbi-hl{display:block;width:200px;height:64px;margin:0 auto 16px;background-color:#fff;background-size:1024px 200px;background-position:-12px -68px;background-repeat:no-repeat}.tbi-hs{display:table;margin:16px auto 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.45);font-size:13.5px;font-weight:700;color:#fff;letter-spacing:.01em}.tbi-hb{display:block;position:absolute;inset:0;z-index:1;background-size:cover;background-position:center}.tbi-hb:after{content:\"\";position:absolute;inset:0;background:var(--c2);opacity:.72}.tbi{font-size:16px}.tbi-in{grid-template-columns:minmax(0,1fr);gap:0;padding:0 0 36px}.tbi-t{display:contents}.tbi-in .tbi-k{order:1;margin:0;padding:38px 0 0;font-size:13px;color:#fff;opacity:1;background:var(--c2);box-shadow:0 0 0 100vmax var(--c2);clip-path:inset(0 -100vmax)}.tbi-in h2{order:2;margin:0!important;padding:14px 0 40px;font-size:28px;line-height:1.38;color:#fff;background:var(--c2);box-shadow:0 0 0 100vmax var(--c2);clip-path:inset(-1px -100vmax 0)}.tbi-in h2 em{color:#fff;box-shadow:inset 0 -.36em 0 rgba(255,255,255,.24)}.tbi-in .tbi-l{order:4;font-size:16.5px}.tbi-in .tbi-ph+.x,.tbi-in .tbi-k~.tbi-l{margin-top:0}.tbi-in h2+.tbi-l{margin-top:30px!important}.tbi-in .tbi-bt{order:5;margin-top:22px}.tbi-in .tbi-b{flex:1 1 0;text-align:center;padding:14px 10px}'
     + '.tbi-ph{min-height:0;aspect-ratio:4/3;order:3;width:100vw;margin-left:calc(50% - 50vw)}.tbi-ph.ct{border:0;border-bottom:1px solid #dfe5ea;aspect-ratio:5/4}.tbi-ph.ct img{padding:26px 40px}.tbi-lock{margin-bottom:26px;gap:14px}.tbi-lock img.b{height:34px;max-width:150px}.tbi-lock img.ts{height:18px}.tbi-lock i{height:30px}'
     + '.tbi-n{flex-wrap:wrap}.tbi-n>div{flex:1 1 50%;padding:16px 14px 14px 0!important;border-left:0;border-top:1px solid #e3e8ec}.tbi-n>div:nth-child(-n+2){border-top:0}.tbi-n b{font-size:20px}.tbi-n b.x{font-size:32px}'
     + '.tbi-s{padding-top:48px}.tbi-s>h3{font-size:23px}.tbi-f,.tbi-f.n4,.tbi-f.n2{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid #dfe5ea}.tbi-f a{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:16px;padding:16px 0;border-bottom:1px solid #dfe5ea;align-content:center}.tbi-f .im{grid-row:1/4;aspect-ratio:1;padding:8px}.tbi-f b{font-size:17px;margin:0 0 2px}.tbi-f p{font-size:14.5px}.tbi-f u{margin-top:4px;font-size:14px;justify-self:start}'
@@ -148,6 +148,15 @@
     var p = e.innerHTML.split(/<br\s*\/?>/i); if (p.length < 2) return;
     e.innerHTML = (d && d.sub ? esc(d.sub) : p[0]) + '<span class="tbi-hide">' + p.slice(1).join('<br>') + '</span>';
   }
+  function hero(d) { /* 모바일 배너: 로고 판(배너 그림 왼쪽 면에서 잘라 씀)·공급 자격·배경 사진 */
+    var h = document.querySelector('section.brands-hero'); if (!h || h.querySelector('.tbi-hl')) return;
+    var im = h.querySelector('.brands-hero__bg img'), t = h.querySelector('.brands-hero__title'), c = h.querySelector('.brands-hero__content'); if (!im || !t || !c) return;
+    var l = document.createElement('span'); l.className = 'tbi-hl'; l.setAttribute('role', 'img'); l.setAttribute('aria-label', (d.name || '') + ' 로고');
+    l.style.backgroundImage = 'url("' + im.getAttribute('src') + '")'; t.parentNode.insertBefore(l, t);
+    if (d.status) { var s = document.createElement('div'); s.className = 'tbi-hs'; s.textContent = d.status + ' · (주)테솔'; c.appendChild(s); }
+    if (d.hero) { var b = document.createElement('div'); b.className = 'tbi-hb'; b.setAttribute('aria-hidden', 'true'); b.style.backgroundImage = 'url("' + U(d.hero) + '")'; b.style.setProperty('--c2', d.c2 || '#0e2f4d'); c.parentNode.insertBefore(b, c); }
+    h.classList.add('tbi-hx');
+  }
   function order() { /* MadgeTech 소프트웨어 3칸은 소개 영역 아래로 */
     var me = document.querySelector('section.tbi'), sw = document.querySelector('.tmsw-br');
     if (me && sw && sw.parentNode === me.parentNode && (sw.compareDocumentPosition(me) & 4)) me.parentNode.insertBefore(sw, me.nextSibling);
@@ -168,7 +177,7 @@
       var board = document.querySelector('section.prd-board');
       if (hh[1] && board) { w.innerHTML = hh[1]; board.parentNode.insertBefore(w.firstChild, board.nextSibling); }
       else if (hh[1]) { w.innerHTML = hh[1]; box.parentNode.insertBefore(w.firstChild, box.nextSibling); }
-      slim(d);
+      slim(d); hero(d);
       var b = box.querySelector('[data-tbi-list]');
       if (b) b.addEventListener('click', function (e) { e.preventDefault(); var t = document.querySelector('.prd-sidebar, .prd-grid') || document.getElementById('tbi-list'); if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 110, behavior: 'smooth' }); });
       ld(k, d); order();
