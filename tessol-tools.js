@@ -579,6 +579,8 @@
     JO.forEach(function (r) { oc = Math.max(oc, ((text || '').match(r) || []).length); });
     return gc >= 3 && gc >= oc ? 1 : 0;
   }
+  /* 12-26 사용자 지시: 글 번호별 작성자 예외(분류·키워드 규칙보다 우선) */
+  var OVR = { '11115': 'kimM' };
   function insight(b, c, t) { for (var i = 0; i < KW.length; i++) if (KW[i][1].test(t || '')) return KW[i][0]; return (CAT[b] || {})[c] || 'kimI'; }
   function newsRev(t) {
     t = t || '';
@@ -757,7 +759,7 @@
     var body = document.querySelector('.news-post__body');
     if (body && (m = path.match(/^\/insight\/([^\/]+)\/view\/\d+/))) {
       var pid = path.split('/').pop(), ttl = txt(document.querySelector('.news-post__title')), bt = txt(body.querySelector('.editorjs-content'));
-      var k = jungBrand(pid, ttl, bt) ? 'jung' : insight(m[1], txt(document.querySelector('.news-post__cat')), ttl);
+      var k = OVR[pid] || (jungBrand(pid, ttl, bt) ? 'jung' : insight(m[1], txt(document.querySelector('.news-post__cat')), ttl));
       var rows = [['작성', k], ['편집', 'park']]; if (m[1] === 'cases') rows.push(['감수', 'han']); put(body.querySelector('.editorjs-content') || body, rows, true); meta(k); if (m[1] === 'cases') page(['han']);
       ldPatch(function (o) { if (!/Article/.test(o['@type'])) return 0; o.author = person(k); o.editor = person('park'); return 1; });
       return;
