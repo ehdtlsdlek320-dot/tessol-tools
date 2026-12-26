@@ -1571,7 +1571,7 @@ function fit(){var q=document.querySelectorAll(":is(#sit_inf,.editorjs-content) 
   function img(e) { return e.querySelector('.image-tool__image img'); }
   function pair(a, b) { var x = img(a), y = img(b); if (!x || !y || !x.naturalWidth || !y.naturalWidth) return;
     if (x.naturalWidth === y.naturalWidth && Math.abs(x.naturalHeight - y.naturalHeight) < 3 && x.naturalHeight > 600) { a.classList.add('tt-j'); b.classList.add('tt-j', 'tt-jn'); } }
-  function run() { var l = document.querySelectorAll('.page-product-view .editorjs-content .image-tool--stretched + .image-tool--stretched, .pview-info .editorjs-content .image-tool--stretched + .image-tool--stretched'); if (!l.length) return; css();
+  function run() { if (/\/ncd[^\/]*\/?$/.test(location.pathname)) return; /* NCD는 서로 다른 배선도라 제외 */ var l = document.querySelectorAll('.page-product-view .editorjs-content .image-tool--stretched + .image-tool--stretched, .pview-info .editorjs-content .image-tool--stretched + .image-tool--stretched'); if (!l.length) return; css();
     [].forEach.call(l, function (b) { if (b.__ttj) return; b.__ttj = 1; var a = b.previousElementSibling; [a, b].forEach(function (e) { var i = img(e); if (i && !i.naturalWidth) { i.addEventListener('load', function () { pair(a, b); }); } }); pair(a, b); }); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
   document.addEventListener('hah:content-swapped', function () { setTimeout(run, 60); });
