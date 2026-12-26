@@ -1544,3 +1544,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   go(); if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
   document.addEventListener('hah:content-swapped', function () { setTimeout(go, 60); });
 })();
+;(function(){if(window.__TT_HEROFIT)return;window.__TT_HEROFIT=1;
+/* 히어로·소제목 제목 넘침 보정(2026-12-26): 가운뎃점 앞뒤를 줄바꿈 금지(U+2060)로 붙인 긴 모델명이 칸 밖으로 나가면 점 뒤에서 줄이 바뀌게 풀어 줌 */
+var st=document.createElement("style");st.id="tt-herofit";st.textContent=":is(#sit_inf,.editorjs-content) :is(.tessol-hero__title,.ej-heading--e2,h2.ej-heading){overflow-wrap:break-word}";(document.head||document.documentElement).appendChild(st);
+function fit(){var q=document.querySelectorAll(":is(#sit_inf,.editorjs-content) :is(.tessol-hero__title,.ej-heading--e2,h2.ej-heading)");for(var i=0;i<q.length;i++){var h=q[i];try{if(h.scrollWidth<=h.clientWidth+1)continue;var w=document.createTreeWalker(h,4),t;while(t=w.nextNode())if(t.nodeValue.indexOf("\u2060")>=0)t.nodeValue=t.nodeValue.replace(/\u2060\u00b7\u2060/g,"\u00b7\u200b")}catch(e){}}}
+[400,1200,2500].forEach(function(ms){setTimeout(fit,ms)});window.addEventListener("load",function(){setTimeout(fit,100)});window.addEventListener("resize",function(){clearTimeout(window.__ttHF);window.__ttHF=setTimeout(fit,250)});
+}();
