@@ -33,3 +33,8 @@
 ## 제품 자료 PDF 바로 열기 (`pdfdocs/`)
 
 상품 상세의 제품 자료(`a.pview-docs__item`)를 누르면 새 탭에서 PDF를 엽니다. `/shopact/download`(서버 500)는 `pdfdocs/pdf_map.json`의 `s`(구 사이트 정적 주소 또는 같은 관리번호 자료실 글 번호)로, 자료실 글 링크와 `/postact/download`(`p`)는 글을 한 번 불러 세션을 만든 뒤 첨부 PDF를 받아 엽니다. 찾지 못하면 원래 링크를 엽니다. CMS 자료는 바꾸지 않습니다.
+
+## 브랜드 페이지 소개 영역 (`tessol-brand.js`)
+
+`/brands/<키>`에서만 `tessol-tools.js`가 `tessol-brand.min.js`를 불러옵니다. 위치 표시 아래·제품 목록 위에 제목·소개·사실 표·대표 제품군을, 제품 목록 아래에 공급 안내·적용 산업·FAQ·작성 표기를 그리고 FAQPage·Brand 구조화 데이터를 넣습니다. 배너의 긴 소개 문단은 첫 줄만 남깁니다.
+내용은 `brand/<키>.json`(없으면 아무것도 그리지 않음), 사진은 tessol.com 주소 또는 `brand/img/`. 빌드는 `npx terser tessol-brand.js -c -m -o tessol-brand.min.js`.
