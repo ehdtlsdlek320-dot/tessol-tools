@@ -167,7 +167,6 @@
       var board = document.querySelector('section.prd-board');
       if (hh[1] && board) { w.innerHTML = hh[1]; board.parentNode.insertBefore(w.firstChild, board.nextSibling); }
       else if (hh[1]) { w.innerHTML = hh[1]; box.parentNode.insertBefore(w.firstChild, box.nextSibling); }
-      slim(d);
       var b = box.querySelector('[data-tbi-list]');
       if (b) b.addEventListener('click', function (e) { e.preventDefault(); var t = document.querySelector('.prd-sidebar, .prd-grid') || document.getElementById('tbi-list'); if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 110, behavior: 'smooth' }); });
       ld(k, d); order(); show();
