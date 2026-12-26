@@ -1427,10 +1427,7 @@ s.textContent=JSON.stringify({'@context':'https://schema.org','@graph':[
 document.head.appendChild(s)}
 function run(){if(!/^\/brands\/madgetech\/?$/.test(location.pathname))return;ld();if(document.querySelector('.ttmb'))return;var c=document.getElementById('contents');if(!c)return;
 if(!document.getElementById('ttmb-css')){var st=document.createElement('style');st.id='ttmb-css';st.textContent=CSS;document.head.appendChild(st)}
-var h='<section class="ttmb" aria-labelledby="ttmb-h"><div class="container"><h2 id="ttmb-h">MadgeTech(메지텍) 데이터로거 안내</h2>'
-+'<p>MadgeTech(메지텍)는 1996년 미국 뉴햄프셔주에서 설립된 데이터로거 전문 제조사입니다. 설계·생산·서비스를 모두 미국에서 수행하며, 식품 가공·제약·바이오·의료·산업 공정 현장에서 온도, 습도, 압력, 전압 기록에 쓰입니다.</p>'
-+'<p>(주)테솔은 MadgeTech 본사가 <a class="l" href="https://www.madgetech.com/distributors/tessol/" target="_blank" rel="noopener">대리점 안내</a>에 등재한 한국 독점 공급 파트너입니다. 제품 공급과 함께 MadgeTech 4 소프트웨어 설정, KOLAS 공인 교정, 밸리데이션을 국내에서 지원합니다.</p>'
-+'<h3>용도별 대표 모델</h3><table><thead><tr><th>용도</th><th>모델</th><th>핵심 사양</th></tr></thead><tbody>'
+var h='<section class="ttmb" aria-labelledby="ttmb-h"><div class="container"><h2 id="ttmb-h">MadgeTech(메지텍) 용도별 대표 모델</h2><table><thead><tr><th>용도</th><th>모델</th><th>핵심 사양</th></tr></thead><tbody>'
 +R.map(function(r){return'<tr><td>'+e(r[0])+'</td><td><a href="'+r[2]+'">MadgeTech '+e(r[1])+'</a></td><td>'+e(r[3])+'</td></tr>'}).join('')
 +'</tbody></table><p style="margin-top:14px">용도에 따라 모델을 고르는 자세한 기준은 <a class="l" href="/insight/cases/view/5715">MadgeTech(메지텍) 데이터로거 용도별 모델 선택</a>, 소프트웨어 설치는 <a class="l" href="/support/madgetech-software">MadgeTech 4 소프트웨어·USB 드라이버 안내</a>에서 확인하실 수 있습니다.</p>'
 +'<h3>자주 묻는 질문</h3><dl>'+F.map(function(f){return'<dt>'+e(f[0])+'</dt><dd>'+e(f[1])+'</dd>'}).join('')+'</dl></div></section>';
