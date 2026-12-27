@@ -72,7 +72,7 @@
     + '.tbi-ft .ln{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:24px}.tbi-ft .ln a{font-size:15.5px;font-weight:700;color:#10202d!important;border-bottom:1px solid #10202d;padding-bottom:2px}.tbi-ft .ln a:after{content:" \\2192";font-weight:400}'
     + '.tbi-ft.dk{background:#0d1b2a}.tbi-ft.dk h4,.tbi-ft.dk dt{color:#fff}.tbi-ft.dk .x>p,.tbi-ft.dk dd{color:#c5d0da}.tbi-ft.dk .e{color:#8fb4d9}.tbi-ft.dk dl{border-top-color:#fff}.tbi-ft.dk dl div{border-bottom-color:#2b3b4d}.tbi-ft.dk .ln a{color:#fff!important;border-bottom-color:#fff}'
     + '.tbi-sy{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid #10202d}.tbi-sy>div{padding:26px 26px 30px;border-left:1px solid #d3dae0;border-bottom:1px solid #d3dae0}.tbi-sy>div:first-child{border-left:0;padding-left:0}'
-    + '.tbi-ft .v.wb{background:#fff}.tbi-sy.n3{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:991px){.tbi-sy.n3{grid-template-columns:minmax(0,1fr)}}.tbi-sy .im img[src$=".jpg"]{mix-blend-mode:multiply}'
+    + '.tbi-ft .v.wb{background:#fff}.tbi-ft .v.tl{padding:36px}.tbi-ft .v.tl img{max-height:540px}@media (max-width:991px){.tbi-ft .v.tl{height:380px;padding:24px}.tbi-ft .v.tl img{max-height:332px}}.tbi-sy.n3{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:991px){.tbi-sy.n3{grid-template-columns:minmax(0,1fr)}}.tbi-sy .im img[src$=".jpg"]{mix-blend-mode:multiply}'
     + '.tbi-sy i{display:block;font-style:normal;font-size:14px;font-weight:700;letter-spacing:.12em;color:var(--c1)}.tbi-sy .im{height:150px;display:flex;align-items:center;justify-content:center;margin:14px 0 18px}.tbi-sy .im img{max-height:150px;max-width:78%;object-fit:contain}'
     + '.tbi-sy b{display:block;font-size:19px;font-weight:700;color:#10202d;line-height:1.4}.tbi-sy p{font-size:15px;color:#4a5763;line-height:1.6;margin-top:8px}'
     + '.tbi-tb.tbi-ap thead th{width:auto;font-size:15px;white-space:normal}.tbi-tb.tbi-ap tbody th{background:none;width:20%;font-size:17px;white-space:normal}.tbi-tb.tbi-ap td{width:40%}'
@@ -119,7 +119,7 @@
     var h = '<div class="tbi-s"><h3>' + esc(d.feath || (d.name + ' 대표 제품')) + '</h3>';
     d.feat.forEach(function (f, i) {
       var ims = f.imgs || (f.img ? [{ src: f.img, alt: f.alt }] : []);
-      h += '<div class="tbi-ft' + (i % 2 ? ' r' : '') + (f.dark ? ' dk' : '') + '"><div class="v' + (f.wb ? ' wb' : '') + (f.cover ? ' cv' : ims.length > 1 ? ' tri' : '') + '">';
+      h += '<div class="tbi-ft' + (i % 2 ? ' r' : '') + (f.dark ? ' dk' : '') + '"><div class="v' + (f.wb ? ' wb' : '') + (f.tall ? ' tl' : '') + (f.cover ? ' cv' : ims.length > 1 ? ' tri' : '') + '">';
       ims.forEach(function (m) { h += img(m); });
       h += '</div><div class="x">' + (f.tag ? '<span class="e">' + esc(f.tag) + '</span>' : '') + '<h4>' + rich(f.title) + '</h4><p>' + esc(f.text) + '</p>';
       if (f.spec && f.spec.length) { h += '<dl>'; f.spec.forEach(function (r) { h += '<div><dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd></div>'; }); h += '</dl>'; }
