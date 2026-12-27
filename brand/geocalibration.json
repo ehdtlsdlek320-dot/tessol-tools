@@ -1,1 +1,197 @@
-{"name":"GEO Calibration","c1":"#185f35","status":"한국 독점 공급 파트너","sub":"습도 발생기 · 습도 교정기","h2":"습도 교정 장비 제조사\nGEO Calibration","lead":["GEO Calibration은 미국 뉴욕주 론콘코마의 습도 교정 장비 제조사입니다. 휴대형 습도 발생기와 단일압력식 온습도 발생기를 생산합니다.","(주)테솔은 GEO Calibration 제품의 한국 내 공급과 견적, 기술 지원을 담당합니다."],"main":{"src":"/uploads/editor/2026/12/1798290940_0182a644036e863547f0.jpg","alt":"포도밭에 설치된 기상 관측 센서"},"ov":[["제조사","GEO Calibration (미국)"],["본사","미국 뉴욕주 론콘코마"],["주요 제품","습도 발생기, 습도 교정기"],["한국 공급","(주)테솔 (독점)"]],"famh":"GEO Calibration 제품군","fam":[{"img":"/uploads/shop/2026/12/1797383421_030aac93f68c7542f2c1_2x.webp","alt":"GEO Calibration 2000 SP 습도 발생기","name":"GEO Calibration 2000 SP 습도 발생기","desc":"","href":"/products/calibration/humidity-generator/geo-model-2000-sp"},{"img":"/uploads/shop/1617350510/MultiGen3Front.jpg","alt":"GEO Calibration Multi-Gen3 습도 발생기","name":"GEO Calibration Multi-Gen3 습도 발생기","desc":"","href":"/products/calibration/humidity-generator/geo-multi-gen3"},{"img":"/uploads/shop/1617598264/ChilledMirror18502.jpg","alt":"GEO Calibration 1850-2 정밀 노점계","name":"GEO Calibration 1850-2 정밀 노점계","desc":"","href":"/products/calibration/humidity-generator/geo-chilled-mirror-1850-2"}],"suph":"공급 및 기술 지원","sup":[["공급 자격","GEO Calibration 한국 독점 공급 파트너"],["지원 범위","제품 선정, 견적, 납품, 기술 문의"],["지원 제외","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."],["문의","홈페이지 견적 문의 또는 대표전화"]],"indh":"주요 적용 분야","ind":[{"name":"교정 실험실"},{"name":"제약"},{"name":"산업 공정"}],"faq":[["GEO Calibration 제품의 한국 공급사는 어디입니까?","(주)테솔입니다. (주)테솔은 GEO Calibration의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."],["GEO Calibration은 어떤 제조사입니까?","GEO Calibration은 미국 뉴욕주 론콘코마의 습도 교정 장비 제조사입니다. 휴대형 습도 발생기와 단일압력식 온습도 발생기를 생산합니다."],["견적은 어떻게 요청합니까?","홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."],["다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."]],"by":"작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 geocalibration.com"}
+{
+ "name": "GEO Calibration",
+ "c1": "#185f35",
+ "status": "한국 독점 공급 파트너",
+ "sub": "습도 발생기 · 습도 교정기",
+ "h2": "GEO Calibration 습도 발생기·노점계\n1994년 설립, 미국 뉴욕주 론콘코마 본사",
+ "lead": [
+  "GEO Calibration은 미국 뉴욕주 론콘코마의 습도 교정 장비 제조사입니다. 휴대형 습도 발생기와 단일압력식 온습도 발생기를 생산합니다.",
+  "(주)테솔은 GEO Calibration 제품의 한국 내 공급과 견적, 기술 지원을 담당합니다."
+ ],
+ "main": {
+  "src": "/uploads/editor/2026/12/1798290940_0182a644036e863547f0.jpg",
+  "alt": "포도밭에 설치된 기상 관측 센서"
+ },
+ "ov": [
+  [
+   "제조사",
+   "GEO Calibration (미국)"
+  ],
+  [
+   "설립",
+   "1994년"
+  ],
+  [
+   "본사",
+   "미국 뉴욕주 론콘코마"
+  ],
+  [
+   "주요 제품",
+   "습도 발생기, 냉각 거울식 노점계"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (독점)"
+  ]
+ ],
+ "famh": "GEO Calibration 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/2026/12/1797383421_030aac93f68c7542f2c1_2x.webp",
+   "alt": "GEO Calibration 2000 SP 습도 발생기",
+   "name": "GEO Calibration 2000 SP 습도 발생기",
+   "desc": "",
+   "href": "/products/calibration/humidity-generator/geo-model-2000-sp"
+  },
+  {
+   "img": "/uploads/shop/1617350510/MultiGen3Front.jpg",
+   "alt": "GEO Calibration Multi-Gen3 습도 발생기",
+   "name": "GEO Calibration Multi-Gen3 습도 발생기",
+   "desc": "",
+   "href": "/products/calibration/humidity-generator/geo-multi-gen3"
+  },
+  {
+   "img": "/uploads/shop/1617598264/ChilledMirror18502.jpg",
+   "alt": "GEO Calibration 1850-2 정밀 노점계",
+   "name": "GEO Calibration 1850-2 정밀 노점계",
+   "desc": "",
+   "href": "/products/calibration/humidity-generator/geo-chilled-mirror-1850-2"
+  }
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "GEO Calibration 한국 독점 공급 파트너"
+  ],
+  [
+   "지원 범위",
+   "제품 선정, 견적, 납품, 기술 문의"
+  ],
+  [
+   "지원 제외",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "indh": "주요 적용 분야",
+ "ind": [
+  {
+   "name": "교정 실험실"
+  },
+  {
+   "name": "제약"
+  },
+  {
+   "name": "산업 공정"
+  }
+ ],
+ "faq": [
+  [
+   "GEO Calibration 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔입니다. (주)테솔은 GEO Calibration의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."
+  ],
+  [
+   "GEO Calibration은 어떤 제조사입니까?",
+   "GEO Calibration은 미국 뉴욕주 론콘코마의 습도 교정 장비 제조사입니다. 휴대형 습도 발생기와 단일압력식 온습도 발생기를 생산합니다."
+  ],
+  [
+   "견적은 어떻게 요청합니까?",
+   "홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."
+  ],
+  [
+   "다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."
+  ]
+ ],
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 geocalibration.com",
+ "cath": [
+  "모델",
+  "구분",
+  "범위",
+  "시스템 정확도"
+ ],
+ "feat": [
+  {
+   "name": "2000 SP",
+   "use": "온습도 프로브 실험실 교정",
+   "row": [
+    "습도 발생기",
+    "5 ~ 55 °C, 5 ~ 95 %RH",
+    "±1.00 %RH 이하 · ±0.10 °C 이하"
+   ],
+   "img": "/uploads/shop/2026/12/1797383421_030aac93f68c7542f2c1_2x.webp",
+   "alt": "GEO Calibration 2000 SP 습도 발생기",
+   "links": [
+    [
+     "2000 SP",
+     "/products/calibration/humidity-generator/geo-model-2000-sp"
+    ]
+   ]
+  },
+  {
+   "name": "Multi-Gen3",
+   "use": "세 습도점 동시 교정",
+   "row": [
+    "3챔버 습도 발생기",
+    "5 ~ 55 °C, 5 ~ 95 %RH",
+    "±1.00 %RH 이하 · ±0.12 °C 이하"
+   ],
+   "img": "/uploads/shop/1617350510/MultiGen3Front.jpg",
+   "alt": "GEO Calibration Multi-Gen3 습도 발생기",
+   "links": [
+    [
+     "Multi-Gen3",
+     "/products/calibration/humidity-generator/geo-multi-gen3"
+    ]
+   ]
+  },
+  {
+   "name": "HygroMini",
+   "use": "현장 휴대 교정",
+   "row": [
+    "휴대형 습도 발생기",
+    "18 ~ 35 °C, 5 ~ 85 %RH",
+    "±1.00 %RH · ±0.10 °C"
+   ],
+   "img": "/uploads/shop/1521/HygroMiniFront.jpg",
+   "alt": "GEO Calibration HygroMini 습도 발생기",
+   "links": [
+    [
+     "HygroMini",
+     "/products/calibration/humidity-generator/geo-hygro-mini"
+    ]
+   ]
+  },
+  {
+   "name": "1850-2",
+   "use": "기준 이슬점 측정",
+   "row": [
+    "냉각 거울식 노점계",
+    "이슬점 −40 ~ +25 °C",
+    "이슬점 ±0.2 °C"
+   ],
+   "img": "/uploads/shop/1617598264/ChilledMirror18502.jpg",
+   "alt": "GEO Calibration 1850-2 정밀 노점계",
+   "links": [
+    [
+     "1850-2",
+     "/products/calibration/humidity-generator/geo-chilled-mirror-1850-2"
+    ]
+   ]
+  }
+ ],
+ "sys": [],
+ "maker": {
+  "h": "제조사 GEO Calibration",
+  "text": [
+   "GEO Calibration은 1994년 설립된 온습도 교정 장비 제조사로, 미국 뉴욕주 론콘코마에 본사를 두고 제품을 미국에서 생산합니다."
+  ],
+  "src": "출처: geocalibration.com 회사 소개·연락처, 2026년 12월 확인"
+ },
+ "cat": 1,
+ "feath": "GEO Calibration 대표 제품"
+}

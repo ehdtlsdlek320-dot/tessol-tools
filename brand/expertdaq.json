@@ -1,1 +1,201 @@
-{"name":"ExpertDAQ","c1":"#a91a14","status":"한국 독점 공급 파트너","sub":"리모트 I/O · 통신 컨버터","h2":"산업용 리모트 I/O 브랜드\nExpertDAQ","lead":["ExpertDAQ는 산업용 리모트 I/O와 통신 컨버터 브랜드입니다. RS-485·Modbus 기반 I/O 모듈과 Modbus TCP 모듈, 시리얼 컨버터로 구성됩니다.","(주)테솔은 ExpertDAQ 제품의 한국 내 공급과 견적, 기술 지원을 담당합니다."],"main":{"src":"/uploads/editor/2026/12/1798290935_abf8d09505a840e1f41e.jpg","alt":"제어반 단자대에 연결된 신호 배선"},"ov":[["브랜드","ExpertDAQ"],["주요 제품","리모트 I/O, 통신 컨버터"],["한국 공급","(주)테솔 (독점)"]],"famh":"ExpertDAQ 제품군","fam":[{"img":"/uploads/shop/1348/thumb201614_9520A500_500x500.jpg","alt":"ExpertDAQ EX9520 RS232 to RS485 컨버터","name":"컨버터","desc":"ExpertDAQ EX9520 RS232 to RS485 컨버터","href":"/brands/expertdaq?cat=converter"},{"img":"/uploads/shop/1534/2016120_9024-500.jpg","alt":"ExpertDAQ 4CH,14Bit Analog output EX9024","name":"RS485 I/O","desc":"ExpertDAQ 4CH,14Bit Analog output EX9024","href":"/brands/expertdaq?cat=rs485-io"},{"img":"/uploads/shop/1677644030/ex9017mtcp_500.jpg","alt":"ExpertDAQ Modbus TCP 8 analog input EX9017-MTCP","name":"Modbus TCP","desc":"ExpertDAQ Modbus TCP 8 analog input EX9017-MTCP","href":"/brands/expertdaq?cat=modbus-tcp"}],"suph":"공급 및 기술 지원","sup":[["공급 자격","ExpertDAQ 한국 독점 공급 파트너"],["지원 범위","제품 선정, 견적, 납품, 기술 문의"],["지원 제외","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."],["문의","홈페이지 견적 문의 또는 대표전화"]],"indh":"주요 적용 분야","ind":[{"name":"공장 자동화"},{"name":"빌딩 자동화"},{"name":"환경 모니터링"}],"faq":[["ExpertDAQ 제품의 한국 공급사는 어디입니까?","(주)테솔입니다. (주)테솔은 ExpertDAQ의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."],["ExpertDAQ는 어떤 브랜드입니까?","ExpertDAQ는 산업용 리모트 I/O와 통신 컨버터 브랜드입니다. RS-485·Modbus 기반 I/O 모듈과 Modbus TCP 모듈, 시리얼 컨버터로 구성됩니다."],["견적은 어떻게 요청합니까?","홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."],["다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."]],"by":"작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26"}
+{
+ "name": "ExpertDAQ",
+ "c1": "#a91a14",
+ "status": "한국 독점 공급 파트너",
+ "sub": "리모트 I/O · 통신 컨버터",
+ "h2": "ExpertDAQ 리모트 I/O 모듈\nRS-485와 Modbus TCP 기반 입출력",
+ "lead": [
+  "ExpertDAQ는 산업용 리모트 I/O와 통신 컨버터 브랜드입니다. RS-485·Modbus 기반 I/O 모듈과 Modbus TCP 모듈, 시리얼 컨버터로 구성됩니다.",
+  "(주)테솔은 ExpertDAQ 제품의 한국 내 공급과 견적, 기술 지원을 담당합니다."
+ ],
+ "main": {
+  "src": "/uploads/editor/2026/12/1798290935_abf8d09505a840e1f41e.jpg",
+  "alt": "제어반 단자대에 연결된 신호 배선"
+ },
+ "ov": [
+  [
+   "브랜드",
+   "ExpertDAQ"
+  ],
+  [
+   "제조사",
+   "TOPSCCC Technology (대만)"
+  ],
+  [
+   "설립",
+   "1987년"
+  ],
+  [
+   "본사",
+   "대만 타이베이"
+  ],
+  [
+   "주요 제품",
+   "리모트 I/O, 통신 컨버터"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (독점)"
+  ]
+ ],
+ "famh": "ExpertDAQ 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/1348/thumb201614_9520A500_500x500.jpg",
+   "alt": "ExpertDAQ EX9520 RS232 to RS485 컨버터",
+   "name": "컨버터",
+   "desc": "ExpertDAQ EX9520 RS232 to RS485 컨버터",
+   "href": "/brands/expertdaq?cat=converter"
+  },
+  {
+   "img": "/uploads/shop/1534/2016120_9024-500.jpg",
+   "alt": "ExpertDAQ 4CH,14Bit Analog output EX9024",
+   "name": "RS485 I/O",
+   "desc": "ExpertDAQ 4CH,14Bit Analog output EX9024",
+   "href": "/brands/expertdaq?cat=rs485-io"
+  },
+  {
+   "img": "/uploads/shop/1677644030/ex9017mtcp_500.jpg",
+   "alt": "ExpertDAQ Modbus TCP 8 analog input EX9017-MTCP",
+   "name": "Modbus TCP",
+   "desc": "ExpertDAQ Modbus TCP 8 analog input EX9017-MTCP",
+   "href": "/brands/expertdaq?cat=modbus-tcp"
+  }
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "ExpertDAQ 한국 독점 공급 파트너"
+  ],
+  [
+   "지원 범위",
+   "제품 선정, 견적, 납품, 기술 문의"
+  ],
+  [
+   "지원 제외",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "indh": "주요 적용 분야",
+ "ind": [
+  {
+   "name": "공장 자동화"
+  },
+  {
+   "name": "빌딩 자동화"
+  },
+  {
+   "name": "환경 모니터링"
+  }
+ ],
+ "faq": [
+  [
+   "ExpertDAQ 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔입니다. (주)테솔은 ExpertDAQ의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."
+  ],
+  [
+   "ExpertDAQ는 어떤 브랜드입니까?",
+   "ExpertDAQ는 산업용 리모트 I/O와 통신 컨버터 브랜드입니다. RS-485·Modbus 기반 I/O 모듈과 Modbus TCP 모듈, 시리얼 컨버터로 구성됩니다."
+  ],
+  [
+   "견적은 어떻게 요청합니까?",
+   "홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."
+  ],
+  [
+   "다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."
+  ]
+ ],
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26",
+ "cath": [
+  "모델",
+  "구분",
+  "입출력",
+  "통신"
+ ],
+ "feat": [
+  {
+   "name": "EX9017-MTCP",
+   "use": "이더넷 아날로그 신호 수집",
+   "row": [
+    "아날로그 입력 모듈",
+    "8채널 차동 16비트, 디지털 출력 2채널",
+    "이더넷, Modbus TCP"
+   ],
+   "img": "/uploads/shop/1677644030/ex9017mtcp_500.jpg",
+   "alt": "ExpertDAQ Modbus TCP 8 analog input EX9017-MTCP",
+   "links": [
+    [
+     "EX9017-MTCP",
+     "/products/iot/modbus-tcp/ex9017-mtcp"
+    ]
+   ]
+  },
+  {
+   "name": "EX9051",
+   "use": "접점 상태와 펄스 계수",
+   "row": [
+    "디지털 입력 모듈",
+    "접점 입력 12채널, 32비트 카운트",
+    "이더넷, Modbus TCP"
+   ],
+   "img": "/uploads/shop/1421/201614_EX9017-500.jpg",
+   "alt": "ExpertDAQ Modbus TCP12 channel EX9051",
+   "links": [
+    [
+     "EX9051",
+     "/products/iot/modbus-tcp/ex9051-mtcp"
+    ]
+   ]
+  },
+  {
+   "name": "EX9024",
+   "use": "밸브·드라이브 지령 출력",
+   "row": [
+    "아날로그 출력 모듈",
+    "4채널 14비트, 전압 · 전류",
+    "RS-485, ASCII"
+   ],
+   "img": "/uploads/shop/1534/2016120_9024-500.jpg",
+   "alt": "ExpertDAQ 4CH,14Bit Analog output EX9024",
+   "links": [
+    [
+     "EX9024",
+     "/products/iot/rs485-io/ex9024"
+    ]
+   ]
+  },
+  {
+   "name": "EX9043",
+   "use": "릴레이·표시등 구동",
+   "row": [
+    "디지털 출력 모듈",
+    "16채널 오픈 컬렉터, 최대 30 V",
+    "RS-485"
+   ],
+   "img": "/uploads/shop/1537/2016120_9043-500.jpg",
+   "alt": "ExpertDAQ 16CH RS485 output EX9043",
+   "links": [
+    [
+     "EX9043",
+     "/products/iot/rs485-io/ex9043"
+    ]
+   ]
+  }
+ ],
+ "sys": [],
+ "maker": {
+  "h": "브랜드 ExpertDAQ",
+  "text": [
+   "ExpertDAQ는 대만 타이베이의 TOPSCCC Technology가 보유한 상표입니다. TOPSCCC Technology는 1987년 설립되었습니다."
+  ],
+  "src": "출처: topsccc.com 회사 소개, expertdaq.com 연락처, 2026년 12월 확인"
+ },
+ "cat": 1,
+ "feath": "ExpertDAQ 대표 제품"
+}
