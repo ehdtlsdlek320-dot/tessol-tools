@@ -253,7 +253,13 @@
   "text": [
    "Digi International은 1985년 설립되어 1989년 나스닥에 상장했습니다. 본사는 미네소타주 홉킨스에 있고, 품질·환경 경영 시스템은 ISO 9001:2015와 ISO 14001:2015 인증을 받았습니다."
   ],
-  "src": "출처: digi.com 회사 연혁·소재지·품질 페이지, 2026년 12월 확인"
+  "src": "출처: digi.com 회사 연혁·소재지·품질 페이지, 2026년 12월 확인",
+  "imgs": [
+   {
+    "src": "img/digi-aiot-2025.webp",
+    "alt": "2025 AIoT 전시회의 TESSOL with DIGI 부스에서 Digi XBee 전시대를 살펴보는 관람객"
+   }
+  ]
  },
  "cat": 1,
  "feath": "Digi 대표 제품",

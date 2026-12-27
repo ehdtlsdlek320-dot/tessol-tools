@@ -198,7 +198,13 @@
   "text": [
    "TMI-Orion Dynamics(현 TMI-SubAxis)는 1994년 설립된 프랑스 JRI-TMI의 수중 로봇 사업부로, 몽펠리에에서 설계·제조·판매를 맡습니다. ISO 9001 인증을 받았고 EMA·ELA·ERLA·ERA 기술의 지식재산을 보유합니다."
   ],
-  "src": "출처: tmi-subaxis.com 회사 소개·연락처, 2026년 12월 확인"
+  "src": "출처: tmi-subaxis.com 회사 소개·연락처, 2026년 12월 확인",
+  "imgs": [
+   {
+    "src": "img/tmid-kormarine-2025.webp",
+    "alt": "2025 KORMARINE (주)테솔 부스의 TMI-Orion Dynamics 전동 매니퓰레이터 전시대 앞에 선 참석자들"
+   }
+  ]
  },
  "cat": 1,
  "feath": "TMI-Orion Dynamics 대표 제품"
