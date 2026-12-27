@@ -1,1 +1,400 @@
-{"name":"MadgeTech","c1":"#1f3f7a","status":"한국 독점 공급 파트너","sub":"온도·습도·압력 데이터로거","h2":"미국 데이터로거 전문 제조사\nMadgeTech","lead":["MadgeTech(메지텍)는 1996년 설립된 미국의 데이터로거 전문 제조사입니다. 뉴햄프셔주 워너 본사에서 설계와 생산을 모두 수행하며, 100개국 이상에 제품을 공급합니다.","(주)테솔은 MadgeTech 제품의 한국 내 공급과 견적, 교정, 기술 지원을 담당합니다."],"main":{"src":"/uploads/editor/2026/11/1795940034_a4fef4e071658afa862a.jpg","alt":"멸균기 안에 놓인 멸균 트레이"},"famh":"MadgeTech 제품군","fam":[{"img":"/uploads/shop/351/Temp101Aweb1.jpg","alt":"MadgeTech Temp101A 온도 데이터로거","name":"온도 데이터로거","desc":"Temp101A, HiTemp140 시리즈","href":"/brands/madgetech?cat=temperature-logger"},{"img":"/uploads/shop/352/RHTemp101Aweb1.jpg","alt":"MadgeTech RHTemp101A 소형 온/습도 데이터로거","name":"온습도 데이터로거","desc":"RHTemp101A","href":"/brands/madgetech?cat=temperature-humidity-logger"},{"img":"/uploads/shop/2026/12/1797383515_57ab85f5e75cb84972bb_2x.webp","alt":"MadgeTech PR140 고온 압력 데이터로거","name":"압력 데이터로거","desc":"PR140, PRTemp140","href":"/brands/madgetech?cat=pressure-dp-logger"}],"indh":"주요 적용 분야","ind":[{"name":"식품"},{"name":"제약·생명과학"},{"name":"에너지"},{"name":"산업"}],"faq":[],"by":"작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 madgetech.com","ov":[["제조사","MadgeTech (미국)"],["설립","1996년"],["본사·생산","미국 뉴햄프셔주 워너"],["공급 국가","100개국 이상"],["주요 제품","온도·습도·압력·충격 데이터로거"],["한국 공급","(주)테솔 (독점)"],["교정","(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"],["제조사 등재","madgetech.com 대리점 목록 · South Korea","https://www.madgetech.com/distributors/tessol/"]],"suph":"공급 및 기술 지원","sup":[["공급 자격","MadgeTech 한국 독점 공급 파트너"],["지원 범위","제품 선정, 견적, 납품, 설치·소프트웨어 설정, 기술 문의"],["교정","(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"],["지원 제외","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."],["문의","홈페이지 견적 문의 또는 대표전화"]]}
+{
+ "name": "MadgeTech",
+ "c1": "#1f3f7a",
+ "status": "한국 독점 공급 파트너",
+ "sub": "온도·습도·압력 데이터로거",
+ "h2": "미국 데이터로거 전문 제조사\nMadgeTech",
+ "lead": [
+  "MadgeTech(메지텍)는 1996년 설립된 미국의 데이터로거 전문 제조사입니다. 뉴햄프셔주 워너 본사에서 로거를 설계하고 조립·포장까지 한 건물 안에서 끝내며, 100개국 이상에 공급합니다.",
+  "(주)테솔은 MadgeTech 제품의 한국 내 공급과 견적, 교정, 기술 지원을 담당합니다."
+ ],
+ "main": {
+  "src": "/uploads/editor/2026/11/1795940034_a4fef4e071658afa862a.jpg",
+  "alt": "멸균기 안에 놓인 멸균 트레이"
+ },
+ "famh": "MadgeTech 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/351/Temp101Aweb1.jpg",
+   "alt": "MadgeTech Temp101A 온도 데이터로거",
+   "name": "온도 데이터로거",
+   "desc": "Temp101A · HiTemp140 · CryoTemp",
+   "href": "/brands/madgetech?cat=temperature-logger"
+  },
+  {
+   "img": "/uploads/shop/352/RHTemp101Aweb1.jpg",
+   "alt": "MadgeTech RHTemp101A 온습도 데이터로거",
+   "name": "온습도 데이터로거",
+   "desc": "RHTemp101A · RHTemp1000IS",
+   "href": "/brands/madgetech?cat=temperature-humidity-logger"
+  },
+  {
+   "img": "/uploads/shop/2026/12/1797383515_57ab85f5e75cb84972bb_2x.webp",
+   "alt": "MadgeTech PR140 압력 데이터로거",
+   "name": "압력 데이터로거",
+   "desc": "PR140 · PRTemp140",
+   "href": "/brands/madgetech?cat=pressure-dp-logger"
+  },
+  {
+   "img": "/uploads/shop/1576112923/Shock300web.jpg",
+   "alt": "MadgeTech Shock300 충격 데이터로거",
+   "name": "충격 데이터로거",
+   "desc": "Shock300 · UltraShock",
+   "href": "/brands/madgetech?cat=shock-logger"
+  },
+  {
+   "img": "/uploads/shop/2000/2017413_Titan_S8_Web_1%20copy-500x500.jpg",
+   "alt": "MadgeTech Titan S8 8채널 데이터 수집 시스템",
+   "name": "다채널 데이터로거",
+   "desc": "RTDTempX · TCTempX · Titan S8",
+   "href": "/brands/madgetech?cat=multichannel-logger"
+  },
+  {
+   "img": "/uploads/shop/430/Volt101Aweb1.jpg",
+   "alt": "MadgeTech Volt101A 직류 전압 데이터로거",
+   "name": "전류·전압 데이터로거",
+   "desc": "Volt101A · Process101A",
+   "href": "/brands/madgetech?cat=current-voltage-logger"
+  },
+  {
+   "img": "/uploads/shop/827/RHTemp1000ISweb1.jpg",
+   "alt": "MadgeTech RHTemp1000IS 본질안전 온습도 데이터로거",
+   "name": "본질안전 데이터로거",
+   "desc": "Temp1000IS · RHTemp1000IS",
+   "href": "/products/logger/temperature-humidity-logger/madgetech-rhtemp1000is"
+  },
+  {
+   "img": "/uploads/shop/2026/12/1797383543_ba3201a18c6b4e9f00f5_2x.webp",
+   "alt": "MadgeTech IFC400 USB 도킹 스테이션",
+   "name": "인터페이스·액세서리",
+   "desc": "IFC200 · IFC400 · IFC406 · 배터리",
+   "href": "/brands/madgetech?cat=datalogger-accessory"
+  }
+ ],
+ "indh": "주요 적용 분야",
+ "ind": [
+  {
+   "name": "제약·생명과학"
+  },
+  {
+   "name": "식품 가공"
+  },
+  {
+   "name": "물류·운송"
+  },
+  {
+   "name": "창고·박물관 보관"
+  },
+  {
+   "name": "산업 제조"
+  },
+  {
+   "name": "에너지"
+  }
+ ],
+ "faq": [],
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 madgetech.com",
+ "ov": [
+  [
+   "제조사",
+   "MadgeTech (미국)"
+  ],
+  [
+   "설립",
+   "1996년"
+  ],
+  [
+   "본사·생산",
+   "미국 뉴햄프셔주 워너"
+  ],
+  [
+   "품질 인증",
+   "ISO 9001:2015"
+  ],
+  [
+   "교정 시험소",
+   "ISO/IEC 17025 인정 (ANAB)"
+  ],
+  [
+   "공급 국가",
+   "100개국 이상"
+  ],
+  [
+   "주요 제품",
+   "온도·습도·압력·충격 데이터로거"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (독점)"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"
+  ],
+  [
+   "제조사 등재",
+   "madgetech.com 대리점 목록 · South Korea",
+   "https://www.madgetech.com/distributors/tessol/"
+  ]
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "MadgeTech 한국 독점 공급 파트너"
+  ],
+  [
+   "지원 범위",
+   "제품 선정, 견적, 납품, 설치·소프트웨어 설정, 기술 문의"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"
+  ],
+  [
+   "지원 제외",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "stats": [
+  [
+   "1996",
+   "설립 연도",
+   "년"
+  ],
+  [
+   "100",
+   "공급 국가",
+   "+"
+  ],
+  [
+   "100",
+   "전 세계 대리점",
+   "+"
+  ],
+  [
+   "17025",
+   "ISO/IEC 인정 교정 시험소",
+   ""
+  ]
+ ],
+ "statsrc": "수치 출처: MadgeTech 본사 회사 소개·보도자료(madgetech.com), 2026년 12월 확인",
+ "feath": "MadgeTech 대표 제품",
+ "feat": [
+  {
+   "tag": "HITEMP140",
+   "title": "멸균기 안 온도를 기록하는\n고온 데이터로거 HiTemp140",
+   "text": "316 스테인리스 본체는 IP68 잠수형이라 오토클레이브나 오븐 같은 고온 공정 안에 PC 없이 넣어 둡니다. 프로브는 1 in부터 5.25 in까지 고르고, 굽힘 프로브를 단 PT 모델은 병과 바이알 속까지 넣을 수 있습니다.",
+   "spec": [
+    [
+     "측정 범위",
+     "프로브 −200 ~ +260 °C (본체 −40 ~ +140 °C)"
+    ],
+    [
+     "정확도",
+     "±0.1 °C (+20 ~ +140 °C), 분해능 0.01 °C"
+    ],
+    [
+     "메모리",
+     "32,256개, 측정 간격 1초 ~ 24시간"
+    ],
+    [
+     "보호",
+     "IP68 잠수형, 316 스테인리스"
+    ],
+    [
+     "통신",
+     "IFC400·IFC406 USB 도킹 스테이션"
+    ]
+   ],
+   "links": [
+    [
+     "HiTemp140",
+     "/products/logger/temperature-logger/madgetech-hitemp140"
+    ],
+    [
+     "HiTemp140-PT",
+     "/products/logger/temperature-logger/madgetech-hitemp140-pt"
+    ],
+    [
+     "온도 데이터로거 전체",
+     "/brands/madgetech?cat=temperature-logger"
+    ]
+   ],
+   "imgs": [
+    {
+     "src": "/uploads/shop/2026/12/1797383485_1ae3eaa11f6a32f07033_2x.webp",
+     "alt": "MadgeTech HiTemp140 고온 온도 데이터로거 본체"
+    },
+    {
+     "src": "/uploads/shop/2026/12/1797383502_fc0f201607932ccf5e9d_2x.webp",
+     "alt": "MadgeTech HiTemp140-PT 굽힘 프로브 데이터로거"
+    }
+   ]
+  },
+  {
+   "tag": "PR140",
+   "dark": 1,
+   "wb": 1,
+   "title": "증기 멸균의 압력을 기록하는\n고온 압력 데이터로거 PR140",
+   "text": "반도체 스트레인 게이지로 0 ~ 5 bar를 기록하는 IP68 잠수형 로거입니다. 온도 채널이 없으므로 HiTemp140과 함께 넣고, MadgeTech 4 화면에서 두 기록을 한 사이클 기준으로 겹쳐 봅니다.",
+   "spec": [
+    [
+     "압력 범위",
+     "0 ~ 5 bar (0 ~ 72.5 PSIA), 분해능 0.0001 bar"
+    ],
+    [
+     "정확도",
+     "±0.03 bar (+20 ~ +140 °C)"
+    ],
+    [
+     "작동 환경",
+     "−20 ~ +140 °C, +60 °C 초과는 24시간 중 8시간까지"
+    ],
+    [
+     "압력 포트",
+     "Flush 또는 1/8-27 NPT"
+    ],
+    [
+     "통신",
+     "IFC400·IFC406 USB 도킹 스테이션"
+    ]
+   ],
+   "links": [
+    [
+     "PR140",
+     "/products/logger/pressure-dp-logger/madgetech-pr140"
+    ],
+    [
+     "압력 데이터로거 전체",
+     "/brands/madgetech?cat=pressure-dp-logger"
+    ]
+   ],
+   "img": "/uploads/shop/2026/12/1797383515_57ab85f5e75cb84972bb_2x.webp",
+   "alt": "MadgeTech PR140 고온 압력 데이터로거 본체"
+  },
+  {
+   "tag": "RHTEMP101A · TEMP101A",
+   "title": "선반과 상자 사이에 끼우는\n소형 온습도·온도 로거",
+   "text": "24 g 폴리카보네이트 본체를 창고와 실험실, 운송 상자 안에 둡니다. 푸시 버튼으로 시작과 정지를 반복해 구간별 기록을 나누고, 상태 LED 두 개로 기록 여부와 경보를 현장에서 확인합니다.",
+   "spec": [
+    [
+     "온도",
+     "±0.5 °C (0 ~ 55 °C), 측정 범위 −40 ~ +80 °C"
+    ],
+    [
+     "습도",
+     "±3.0 %RH (25 ~ 75 %RH, +20 ~ +40 °C)"
+    ],
+    [
+     "메모리",
+     "RHTemp101A 채널당 1,047,552개"
+    ],
+    [
+     "무게",
+     "24 g"
+    ],
+    [
+     "통신",
+     "IFC200 USB 인터페이스 케이블"
+    ]
+   ],
+   "links": [
+    [
+     "RHTemp101A",
+     "/products/logger/temperature-humidity-logger/madgetech-rhtemp101a"
+    ],
+    [
+     "Temp101A",
+     "/products/logger/temperature-logger/madgetech-temp101a"
+    ],
+    [
+     "온습도 데이터로거 전체",
+     "/brands/madgetech?cat=temperature-humidity-logger"
+    ]
+   ],
+   "imgs": [
+    {
+     "src": "/uploads/shop/352/RHTemp101Aweb1.jpg",
+     "alt": "MadgeTech RHTemp101A 소형 온/습도 데이터로거"
+    },
+    {
+     "src": "/uploads/shop/351/Temp101Aweb1.jpg",
+     "alt": "MadgeTech Temp101A 소형 온도 데이터로거"
+    }
+   ]
+  },
+  {
+   "tag": "SHOCK300",
+   "title": "낙하와 적재 충격을 남기는\n3축 충격 데이터로거 Shock300",
+   "text": "충격 범위를 ±15 g, ±100 g, ±300 g 가운데 기록 전에 하나 정하고 1,000 Hz로 샘플링해 충격의 크기와 시점을 남깁니다. 충전식 리튬이온 배터리와 USB-C 인터페이스를 쓰며 IP64입니다.",
+   "spec": [
+    [
+     "충격 범위",
+     "±15 g / ±100 g / ±300 g (기록당 1개)"
+    ],
+    [
+     "분해능",
+     "0.02 g / 0.05 g / 0.2 g"
+    ],
+    [
+     "샘플링",
+     "1,000 Hz, 3축"
+    ],
+    [
+     "규격",
+     "86 × 43 × 33 mm, 227 g, IP64"
+    ],
+    [
+     "통신",
+     "USB-C 케이블 (포함)"
+    ]
+   ],
+   "links": [
+    [
+     "Shock300",
+     "/products/logger/shock-logger/madgetech-shock300"
+    ],
+    [
+     "충격 데이터로거 전체",
+     "/brands/madgetech?cat=shock-logger"
+    ]
+   ],
+   "img": "/uploads/shop/1576112923/Shock300web.jpg",
+   "alt": "MadgeTech Shock300 3축 충격 데이터로거 본체"
+  }
+ ],
+ "sysh": "MadgeTech 시스템 구성",
+ "sys": [
+  {
+   "step": "측정",
+   "img": "/uploads/shop/2026/12/1797383485_1ae3eaa11f6a32f07033_2x.webp",
+   "alt": "MadgeTech HiTemp140 데이터로거",
+   "name": "데이터로거",
+   "desc": "측정 항목에 맞는 로거를 고르면 로거가 PC 없이 단독으로 기록합니다."
+  },
+  {
+   "step": "연결",
+   "img": "/uploads/shop/1299/IFC4062copycopy.jpg",
+   "alt": "MadgeTech IFC406 USB 도킹 스테이션에 꽂힌 로거와 프로브",
+   "name": "IFC 인터페이스",
+   "desc": "IFC400·IFC406 도킹 스테이션이나 IFC200 케이블로 로거를 PC에 연결해 설정하고 기록을 내려받습니다."
+  },
+  {
+   "step": "분석",
+   "img": "/uploads/editor/2026/12/1796649990_c6690d43015f869404fc.jpg",
+   "alt": "MadgeTech 4 소프트웨어 장치 목록 화면",
+   "name": "MadgeTech 4",
+   "desc": "로거 시작·정지, 다운로드, 그래프와 보고서를 지원하는 Windows 소프트웨어입니다. Secure 버전은 전자서명과 감사추적을 갖춥니다."
+  }
+ ],
+ "maker": {
+  "h": "제조사 MadgeTech",
+  "text": "MadgeTech은 1996년부터 로거를 만들어 온 제조사로, 뉴햄프셔주 워너 본사에서 설계와 조립, 포장을 모두 수행합니다. ISO 9001:2015 인증과 ISO/IEC 17025 인정 교정 시험소를 갖추고 있으며, HiTemp140과 PR140 같은 주요 제품에는 ISO 17025 인정 교정성적서가 포함됩니다.",
+  "src": "출처: MadgeTech 본사(madgetech.com)"
+ }
+}
