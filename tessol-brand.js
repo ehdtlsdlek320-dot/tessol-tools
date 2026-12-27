@@ -153,7 +153,7 @@
   function maker(d) {
     var m = d.maker; if (!m) return '';
     var h = '<div class="tbi-s"><h3>' + esc(m.h || ('제조사 ' + d.name)) + '</h3>';
-    if (m.imgs && m.imgs.length) { h += '<div class="tbi-mk' + (m.wide ? ' w1' : '') + '">'; m.imgs.forEach(function (x) { h += '<div class="im">' + img(x) + '</div>'; }); h += '</div>'; }
+    if (m.imgs && m.imgs.length) { h += '<div class="tbi-mk' + (m.wide ? ' w1' : '') + '">'; m.imgs.forEach(function (x) { h += '<div class="im"' + (x.ar ? ' style="aspect-ratio:' + esc(x.ar) + '"' : '') + '>' + img(x) + '</div>'; }); h += '</div>'; }
     if (m.text) h += '<p class="tbi-mt">' + esc(m.text) + '</p>';
     if (d.ov && d.ov.length) h += rows(d.ov, 1);
     return h + (m.src ? '<p class="tbi-src">' + esc(m.src) + '</p>' : '') + '</div>';
