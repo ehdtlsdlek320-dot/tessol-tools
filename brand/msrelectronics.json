@@ -1,1 +1,235 @@
-{"name":"MSR","c1":"#1429dc","status":"한국 독점 공급 파트너","sub":"초소형 멀티센서 데이터로거 · 충격 로거","h2":"초소형 데이터로거 제조사\nMSR","lead":["MSR Electronics는 스위스 조이차흐의 데이터로거 제조사입니다. 초소형 멀티센서 로거 MSR145와 충격 로거 MSR165·MSR175를 생산합니다.","(주)테솔은 MSR 제품의 한국 내 공급과 견적, 교정, 기술 지원을 담당합니다."],"main":{"src":"/uploads/editor/2026/11/1795919306_23a5d4e00391664166e8.jpg","alt":"항만 크레인이 들어 올리는 컨테이너"},"ov":[["제조사","MSR (스위스)"],["본사","스위스 조이차흐"],["주요 제품","초소형 멀티센서 데이터로거, 충격 로거"],["한국 공급","(주)테솔 (독점)"],["교정","(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"]],"famh":"MSR 제품군","fam":[{"img":"/uploads/shop/838/2016114_500x500(3).JPG","alt":"MSR165 가속도/충격/진동 데이터로거","name":"온도 로거","desc":"MSR165 가속도/충격/진동 데이터로거","href":"/brands/msrelectronics?cat=temperature-logger"},{"img":"/uploads/shop/1560754869/MSR145_data_logger_OLED_BLE_7001.jpg","alt":"MSR145W2D (WiFi) 데이터로거","name":"온·습도 로거","desc":"MSR145W2D (WiFi) 데이터로거","href":"/brands/msrelectronics?cat=temperature-humidity-logger"}],"suph":"공급 및 기술 지원","sup":[["공급 자격","MSR 한국 독점 공급 파트너"],["지원 범위","제품 선정, 견적, 납품, 기술 문의"],["교정","(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"],["지원 제외","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."],["문의","홈페이지 견적 문의 또는 대표전화"]],"indh":"주요 적용 분야","ind":[{"name":"산업"},{"name":"과학·연구"},{"name":"항공"},{"name":"운송"}],"faq":[["MSR 제품의 한국 공급사는 어디입니까?","(주)테솔입니다. (주)테솔은 MSR의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."],["MSR은 어떤 제조사입니까?","MSR Electronics는 스위스 조이차흐의 데이터로거 제조사입니다. 초소형 멀티센서 로거 MSR145와 충격 로거 MSR165·MSR175를 생산합니다."],["견적은 어떻게 요청합니까?","홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."],["다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."]],"by":"작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 msr.ch"}
+{
+ "name": "MSR",
+ "c1": "#1429dc",
+ "status": "한국 독점 공급 파트너",
+ "sub": "초소형 멀티센서 데이터로거 · 충격 로거",
+ "h2": "MSR 소형 데이터로거\n스위스 본사에서 주문 사양으로 생산",
+ "lead": [
+  "MSR Electronics는 2006년 설립된 스위스 조이차흐의 데이터로거 제조사입니다. 온도·습도·기압·가속도·조도 센서를 한 본체에 넣는 MSR145와 충격 로거 MSR165·MSR175를 본사에서 주문 사양대로 생산하며, 50개국 이상의 판매 파트너를 통해 공급합니다.",
+  "(주)테솔은 MSR 제품의 한국 내 공급과 견적, 교정, 기술 지원을 담당합니다."
+ ],
+ "main": {
+  "src": "/uploads/editor/2026/11/1795919306_23a5d4e00391664166e8.jpg",
+  "alt": "항만 크레인이 들어 올리는 컨테이너"
+ },
+ "ov": [
+  [
+   "제조사",
+   "MSR Electronics GmbH (스위스)"
+  ],
+  [
+   "설립",
+   "2006년"
+  ],
+  [
+   "본사·생산",
+   "스위스 조이차흐"
+  ],
+  [
+   "판매망",
+   "판매 파트너 90곳 이상, 50개국 이상"
+  ],
+  [
+   "주요 제품",
+   "소형 멀티센서 데이터로거, 충격 로거"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (독점)"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)",
+   null,
+   1
+  ]
+ ],
+ "famh": "MSR 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/2026/12/1797383550_c963135e14dcec1a22cb_2x.webp",
+   "alt": "MSR145 데이터로거",
+   "name": "데이터로거",
+   "desc": "MSR145 · MSR165 · MSR175 · MSR255",
+   "href": "/brands/msrelectronics?cat=temperature-logger"
+  },
+  {
+   "img": "/uploads/shop/1560754869/MSR145_data_logger_OLED_BLE_7001.jpg",
+   "alt": "MSR145W2D (WiFi) 데이터로거",
+   "name": "무선 데이터로거",
+   "desc": "MSR145W2D",
+   "href": "/brands/msrelectronics?cat=temperature-humidity-logger"
+  },
+  {
+   "img": "/uploads/shop/1715558751/FlexSensor.jpg",
+   "alt": "MSR FlexSensors",
+   "name": "센서",
+   "desc": "MSR FlexSensors",
+   "href": "/brands/msrelectronics?cat=sensor-probe"
+  },
+  {
+   "img": "/uploads/shop/1639634325/msr_1600.png",
+   "alt": "MSR SmartCloud MSR 스마트 클라우드",
+   "name": "소프트웨어·액세서리",
+   "desc": "PC 소프트웨어 · ShockViewer · SmartCloud",
+   "href": "/brands/msrelectronics?cat=datalogger-accessory"
+  }
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "MSR 한국 독점 공급 파트너"
+  ],
+  [
+   "지원 범위",
+   "제품 선정, 견적, 납품, 기술 문의"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"
+  ],
+  [
+   "지원 제외",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "indh": "주요 적용 분야",
+ "ind": [
+  {
+   "name": "산업"
+  },
+  {
+   "name": "과학·연구"
+  },
+  {
+   "name": "항공"
+  },
+  {
+   "name": "운송"
+  }
+ ],
+ "faq": [
+  [
+   "MSR 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔입니다. (주)테솔은 MSR의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."
+  ],
+  [
+   "MSR은 어떤 제조사입니까?",
+   "MSR Electronics는 스위스 조이차흐의 데이터로거 제조사입니다. 초소형 멀티센서 로거 MSR145와 충격 로거 MSR165·MSR175를 생산합니다."
+  ],
+  [
+   "견적은 어떻게 요청합니까?",
+   "홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."
+  ],
+  [
+   "다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."
+  ]
+ ],
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 msr.ch",
+ "cath": [
+  "모델",
+  "측정 항목",
+  "메모리",
+  "통신"
+ ],
+ "feat": [
+  {
+   "name": "MSR145",
+   "use": "좁은 공간의 환경 조건 기록",
+   "row": [
+    "온도 · 습도 · 기압 · 가속도 · 조도 중 선택",
+    "2,000,000개 이상",
+    "USB · microSD"
+   ],
+   "img": "/uploads/shop/2026/12/1797383550_c963135e14dcec1a22cb_2x.webp",
+   "alt": "MSR145 데이터로거",
+   "links": [
+    [
+     "MSR145",
+     "/products/logger/temperature-logger/msr-msr145"
+    ]
+   ]
+  },
+  {
+   "name": "MSR165",
+   "use": "충격·진동 시험과 운송 감시",
+   "row": [
+    "3축 가속도 ±15 g 또는 ±200 g, 최대 1,600 Hz",
+    "2,000,000개 이상 (충격 10,000회 이상)",
+    "USB · microSD"
+   ],
+   "img": "/uploads/shop/838/2016114_500x500(3).JPG",
+   "alt": "MSR165 가속도/충격/진동 데이터로거",
+   "links": [
+    [
+     "MSR165",
+     "/products/logger/temperature-logger/msr-msr165"
+    ]
+   ]
+  },
+  {
+   "name": "MSR175plus",
+   "use": "화물 운송 중 충격과 위치 기록",
+   "row": [
+    "3축 가속도 ±15 g · ±200 g 동시, GPS 위치, 온습도·기압",
+    "4,000,000개 이상 (충격 1,000회 이상)",
+    "USB"
+   ],
+   "img": "/uploads/shop/1608516092/GPSDataloggerMSR175plus500X500.jpg",
+   "alt": "MSR175plus GPS 운송용 데이터로거",
+   "links": [
+    [
+     "MSR175plus",
+     "/products/logger/temperature-logger/msr-msr175plus"
+    ]
+   ]
+  },
+  {
+   "name": "MSR145W2D",
+   "use": "무선으로 모으는 환경 기록",
+   "row": [
+    "FlexSensor 최대 5개, 아날로그 입력 4 또는 8",
+    "1,000,000개 이상",
+    "Wi-Fi · MSR SmartCloud · LocalCloud"
+   ],
+   "img": "/uploads/shop/1560754869/MSR145_data_logger_OLED_BLE_7001.jpg",
+   "alt": "MSR145W2D (WiFi) 데이터로거",
+   "links": [
+    [
+     "MSR145W2D",
+     "/products/logger/temperature-humidity-logger/msr-msr145w2d"
+    ]
+   ]
+  }
+ ],
+ "sysh": "MSR 시스템 구성",
+ "sys": [
+  {
+   "name": "데이터로거",
+   "desc": "측정 항목과 센서 위치(내장·외장)를 주문 사양으로 정한 로거가 단독으로 기록합니다."
+  },
+  {
+   "name": "MSR PC 소프트웨어·ShockViewer",
+   "desc": "USB로 기록을 내려받아 그래프로 확인하고 충격 이벤트를 분석합니다."
+  },
+  {
+   "name": "MSR SmartCloud·LocalCloud",
+   "desc": "Wi-Fi·BLE 모델의 기록을 클라우드나 사내 서버에 모아 원격으로 확인합니다."
+  }
+ ],
+ "maker": {
+  "h": "제조사 MSR Electronics",
+  "text": [
+   "MSR Electronics GmbH는 2006년 취리히의 prospective concepts ag 계측 부문이 경영진 인수로 독립해 세운 회사입니다. 본사는 스위스 조이차흐에 있으며, 90곳 이상의 판매 파트너가 50개국 이상에 제품을 공급합니다."
+  ],
+  "src": "출처: msr.ch 회사 소개, 2026년 12월 확인"
+ },
+ "cat": 1,
+ "feath": "MSR 대표 제품"
+}

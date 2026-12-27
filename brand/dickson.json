@@ -1,1 +1,285 @@
-{"name":"Dickson","c1":"#1a5c96","status":"한국 독점 공급 파트너","h2":"1923년 설립, 환경 모니터링 전문 제조사\nDickson","lead":["Dickson(딕슨)은 1923년 미국에서 설립된 환경 모니터링 전문 제조사입니다. 온습도 데이터로거와 차트 레코더, 무선 모니터링 시스템 OCEAView를 제약·의료·항공우주·식품·콜드체인 분야에 공급합니다.","(주)테솔은 Dickson 제품의 한국 내 공급과 견적, 교정, 기술 지원을 담당합니다."],"main":{"src":"img/dickson-cobaltx-wall.webp","alt":"냉장 보관실 벽에 설치된 Dickson Cobalt X 온습도 데이터로거"},"famh":"Dickson 제품군","fam":[{"img":"img/dickson-loggers.webp","name":"온습도 데이터로거","desc":"Cobalt X, TH700 · WiFi, LoRaWAN, USB","href":"/brands/dickson?cat=datalogger","alt":"Dickson 터치스크린·Cobalt X 온습도 데이터로거 제품군"},{"img":"img/dickson-chart.webp","name":"차트 레코더","desc":"SL4100, SL4350, PW4 시리즈","href":"/brands/dickson?cat=chart-recorder","alt":"Dickson 원형 차트 레코더 두 대"},{"img":"/uploads/shop/1683006294/7KCc66qp7J2E7J6F66Cl7ZW07KO87IS47JqU_0012.png","alt":"Dickson Emerald Bluetooth 온도 데이터로거","name":"OCEAView 무선 모니터링","desc":"Emerald, Atlas, Cobalt X · OCEAView 연동","href":"/brands/dickson?cat=wireless-data-logger"}],"indh":"주요 적용 분야","ind":[{"src":"img/dickson-ind-meddevice.webp","name":"의료기기"},{"src":"img/dickson-ind-warehouse.webp","name":"물류·콜드체인"},{"src":"img/dickson-ind-aero.webp","name":"항공우주"},{"src":"img/dickson-ind-mfg.webp","name":"제조"}],"faq":[["Dickson 제품의 한국 공급사는 어디입니까?","(주)테솔입니다. (주)테솔은 Dickson의 한국 독점 공급 파트너로, 견적과 납품, 교정, 기술 지원을 직접 수행합니다."],["Dickson은 어떤 제조사입니까?","1923년 미국에서 설립된 환경 모니터링 전문 제조사입니다. 본사는 일리노이주 애디슨에 있으며, 온습도 데이터로거와 차트 레코더, 무선 모니터링 시스템을 생산합니다."],["견적은 어떻게 요청합니까?","홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 측정 대상과 설치 환경, 필요한 통신 방식을 기재하면 적합한 모델을 제안합니다."],["다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."]],"by":"작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 dicksondata.com","sub":"온습도 데이터로거 · 차트 레코더 · 무선 모니터링","ov":[["제조사","Dickson (미국)"],["설립","1923년"],["본사","미국 일리노이주 애디슨"],["시험소 인정","A2LA (Cert 1621.01, 제조사)"],["주요 제품","온습도 데이터로거, 차트 레코더, OCEAView 무선 모니터링"],["한국 공급","(주)테솔 (독점)"],["교정","(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)",null,1]],"suph":"공급 및 기술 지원","sup":[["공급 자격","Dickson 한국 독점 공급 파트너"],["지원 범위","제품 선정, 견적, 납품, 설치·소프트웨어 설정, 기술 문의"],["교정","(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"],["지원 제외","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."],["문의","홈페이지 견적 문의 또는 대표전화"]]}
+{
+ "name": "Dickson",
+ "c1": "#1a5c96",
+ "status": "한국 독점 공급 파트너",
+ "h2": "Dickson 환경 모니터링 장비\n1923년 설립, 미국 본사 설계·생산·교정",
+ "lead": [
+  "Dickson(딕슨)은 1923년 미국에서 설립된 환경 모니터링 장비 제조사입니다. 일리노이주 애디슨 본사에서 온습도 데이터로거와 차트 레코더를 설계·생산·교정하며, 무선 모니터링 시스템 OCEAView와 함께 50개국 이상에 공급합니다.",
+  "(주)테솔은 Dickson 제품의 한국 내 공급과 견적, 교정, 기술 지원을 담당합니다."
+ ],
+ "main": {
+  "src": "img/dickson-cobaltx-wall.webp",
+  "alt": "냉장 보관실 벽에 설치된 Dickson Cobalt X 온습도 데이터로거"
+ },
+ "famh": "Dickson 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/1680500652/7L2U67Cc7Yq4X7I2464Sk7J28.jpg",
+   "alt": "Dickson Cobalt X™ LoRaWAN® 지원 모니터링 데이터로거",
+   "name": "온습도 데이터로거",
+   "desc": "Cobalt X · TWE · TSB · TH700",
+   "href": "/brands/dickson?cat=temperature-logger"
+  },
+  {
+   "img": "/uploads/shop/1683006294/7KCc66qp7J2E7J6F66Cl7ZW07KO87IS47JqU_0012.png",
+   "alt": "Dickson Emerald Bluetooth® 무선 온도 데이터로거",
+   "name": "OCEAView 무선 데이터로거",
+   "desc": "Emerald · Atlas",
+   "href": "/brands/dickson?cat=wireless-data-logger"
+  },
+  {
+   "img": "/uploads/shop/851/8ch1.jpg",
+   "alt": "Dickson KT8 / TH8 8인치 차트 레코더",
+   "name": "차트 레코더",
+   "desc": "KT8 · TH8 · SL4350 · PW4",
+   "href": "/brands/dickson?cat=chart-recorder"
+  },
+  {
+   "img": "/uploads/shop/1758090048/CobaltXwith7LCo7JWV7IS87ISc.jpg",
+   "alt": "Dickson Cobalt X with 차압센서",
+   "name": "차압 데이터로거",
+   "desc": "Cobalt X 차압 구성",
+   "href": "/brands/dickson?cat=pressure-dp-logger"
+  },
+  {
+   "img": "/uploads/shop/1758006742/CobaltXwithCo2_7Jio64E_7Iq164E7IS87ISc.jpg",
+   "alt": "Dickson Cobalt X with Co2/온도/습도센서",
+   "name": "CO2 데이터로거",
+   "desc": "Cobalt X CO2 구성",
+   "href": "/brands/dickson?cat=co2-logger"
+  },
+  {
+   "img": "/uploads/shop/1684386005/SON.HYG.0003.png",
+   "alt": "Dickson 스마트-센서™(온/습도)",
+   "name": "센서·프로브",
+   "desc": "Smart-Sensor · 교체형 센서",
+   "href": "/brands/dickson?cat=sensor-probe"
+  },
+  {
+   "img": "/uploads/shop/1113/20151218_TC700_Indicator_Front_w_probe-12248-12482 copy.jpg",
+   "alt": "Dickson TC700 휴대용 터치스크린 온도계",
+   "name": "온도계",
+   "desc": "D115 · TC700",
+   "href": "/brands/dickson?cat=thermometer"
+  },
+  {
+   "img": "/uploads/shop/380/2013620_1(1).jpg",
+   "alt": "Dickson 챠트 & 팬",
+   "name": "액세서리·소프트웨어",
+   "desc": "차트·펜 · 연장 케이블 · DicksonWare",
+   "href": "/brands/dickson?cat=datalogger-accessory"
+  }
+ ],
+ "indh": "주요 적용 분야",
+ "ind": [
+  {
+   "src": "img/dickson-ind-meddevice.webp",
+   "name": "의료기기"
+  },
+  {
+   "src": "img/dickson-ind-warehouse.webp",
+   "name": "물류·콜드체인"
+  },
+  {
+   "src": "img/dickson-ind-aero.webp",
+   "name": "항공우주"
+  },
+  {
+   "src": "img/dickson-ind-mfg.webp",
+   "name": "제조"
+  }
+ ],
+ "faq": [
+  [
+   "Dickson 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔입니다. (주)테솔은 Dickson의 한국 독점 공급 파트너로, 견적과 납품, 교정, 기술 지원을 직접 수행합니다."
+  ],
+  [
+   "Dickson은 어떤 제조사입니까?",
+   "1923년 미국에서 설립된 환경 모니터링 전문 제조사입니다. 본사는 일리노이주 애디슨에 있으며, 온습도 데이터로거와 차트 레코더, 무선 모니터링 시스템을 생산합니다."
+  ],
+  [
+   "견적은 어떻게 요청합니까?",
+   "홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 측정 대상과 설치 환경, 필요한 통신 방식을 기재하면 적합한 모델을 제안합니다."
+  ],
+  [
+   "다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."
+  ]
+ ],
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 dicksondata.com",
+ "sub": "온습도 데이터로거 · 차트 레코더 · 무선 모니터링",
+ "ov": [
+  [
+   "제조사",
+   "Dickson (미국)"
+  ],
+  [
+   "설립",
+   "1923년"
+  ],
+  [
+   "본사·생산",
+   "미국 일리노이주 애디슨"
+  ],
+  [
+   "품질 인증",
+   "ISO 9001:2015 (설계·생산·교정)"
+  ],
+  [
+   "교정 시험소",
+   "ISO/IEC 17025 인정 (A2LA 1621.01)"
+  ],
+  [
+   "모회사",
+   "Copeland (2026년 9월 인수)"
+  ],
+  [
+   "주요 제품",
+   "온습도 데이터로거, 차트 레코더, OCEAView 무선 모니터링"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (독점)"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)",
+   null,
+   1
+  ]
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "Dickson 한국 독점 공급 파트너"
+  ],
+  [
+   "지원 범위",
+   "제품 선정, 견적, 납품, 설치·소프트웨어 설정, 기술 문의"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"
+  ],
+  [
+   "지원 제외",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "top": {
+  "src": "img/dickson-recorders.webp",
+  "alt": "Dickson 본사 선반에 놓인 Dickson 원형 차트 레코더 두 대"
+ },
+ "cath": [
+  "모델",
+  "측정 항목",
+  "측정 범위",
+  "기록·메모리",
+  "통신"
+ ],
+ "feat": [
+  {
+   "name": "Cobalt X",
+   "use": "냉장고·인큐베이터·청정실 상시 감시",
+   "row": [
+    "온도 · 습도 · CO2 · 차압 (최대 4채널)",
+    "온습도 센서 −40 ~ +100 °C, 0 ~ 99.9 %RH",
+    "채널당 4,000개",
+    "LoRaWAN · Bluetooth"
+   ],
+   "img": "/uploads/shop/1680500652/7L2U67Cc7Yq4X7I2464Sk7J28.jpg",
+   "alt": "Dickson Cobalt X™ LoRaWAN® 지원 모니터링 데이터로거",
+   "links": [
+    [
+     "Cobalt X",
+     "/products/logger/temperature-logger/dickson-cobalt-x"
+    ]
+   ]
+  },
+  {
+   "name": "Emerald",
+   "use": "운송·보관 구간 온도 기록",
+   "row": [
+    "온도",
+    "내장 −40 ~ +85 °C, 외부 Pt100 −200 ~ +200 °C",
+    "16,000개",
+    "Bluetooth · NFC"
+   ],
+   "img": "/uploads/shop/1683006294/7KCc66qp7J2E7J6F66Cl7ZW07KO87IS47JqU_0012.png",
+   "alt": "Dickson Emerald Bluetooth® 무선 온도 데이터로거",
+   "links": [
+    [
+     "Emerald",
+     "/products/logger/wireless-data-logger/dickson-emerald"
+    ]
+   ]
+  },
+  {
+   "name": "TWE · TWP",
+   "use": "설비 앞 화면 확인과 기록",
+   "row": [
+    "온도 · 습도 (교체형 센서)",
+    "온습도 센서 −40 ~ +85 °C, 5 ~ 95 %RH",
+    "약 1,000,000개",
+    "이더넷 · Wi-Fi · USB"
+   ],
+   "img": "/uploads/shop/1582777745/TWE__Graph_Screen12538.jpg",
+   "alt": "Dickson TWE/TWP 터치스크린 온/습도 데이터로거",
+   "links": [
+    [
+     "TWE · TWP",
+     "/products/logger/current-voltage-logger/dickson-twe-twp"
+    ]
+   ]
+  },
+  {
+   "name": "KT8 · TH8",
+   "use": "종이 차트로 남기는 온도·온습도 기록",
+   "row": [
+    "온도 · 습도",
+    "RS010 센서 −40 ~ +85 °C, 5 ~ 95 %RH",
+    "8 in 차트, 24시간 또는 7일",
+    "종이 차트 (PC 불필요)"
+   ],
+   "img": "/uploads/shop/851/8ch1.jpg",
+   "alt": "Dickson KT8 / TH8 8인치 차트 레코더",
+   "links": [
+    [
+     "KT8 · TH8",
+     "/products/logger/chart-recorder/dickson-kt8-th8"
+    ]
+   ]
+  }
+ ],
+ "sysh": "Dickson 시스템 구성",
+ "sys": [
+  {
+   "name": "데이터로거·무선 센서",
+   "desc": "Cobalt X에 Smart-Sensor를 연결하고, Emerald·Atlas는 Bluetooth 무선 센서로 함께 묶습니다."
+  },
+  {
+   "name": "LoRaWAN 게이트웨이",
+   "desc": "Dickson LoRaWAN 게이트웨이가 로거 데이터를 OCEAView로 전달합니다."
+  },
+  {
+   "name": "OCEAView",
+   "desc": "클라우드 또는 사내 서버에서 기록 조건과 상·하한 경보를 설정하고 데이터와 경보 이력을 관리합니다."
+  }
+ ],
+ "maker": {
+  "h": "제조사 Dickson",
+  "text": [
+   "Dickson은 1923년 창립자 Hunter A. Dickson이 세운 회사로, 본사는 미국 일리노이주 애디슨에 있습니다. 본사는 ISO 9001:2015 인증 범위에 설계·생산·교정을 포함하고, 교정 시험소는 A2LA에서 ISO/IEC 17025 인정을 받았습니다.",
+   "프랑스 몽펠리에와 말레이시아에 거점을 두고 있으며, 2026년 9월 Copeland가 인수를 완료했습니다."
+  ],
+  "src": "출처: dicksondata.com 회사 소개·인증서, Copeland 보도자료(2026-09-23), 2026년 12월 확인"
+ },
+ "cat": 1,
+ "feath": "Dickson 대표 제품"
+}

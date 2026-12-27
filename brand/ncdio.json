@@ -1,1 +1,234 @@
-{"name":"NCD","c1":"#12607e","status":"한국 독점 공급 파트너","sub":"산업용 무선 IoT 센서 · 게이트웨이","h2":"산업용 무선 IoT 센서 제조사\nNCD","lead":["NCD(National Control Devices)는 1995년 미국에서 설립된 산업용 무선 IoT 센서 제조사입니다. 진동·온습도·전류 센서의 측정값을 게이트웨이로 수집해 AWS, Azure, MQTT로 전송합니다.","(주)테솔은 NCD 제품의 한국 내 공급과 센서 선정, 게이트웨이 구성, 기술 지원을 담당합니다."],"main":{"src":"/uploads/shop/1620368776/01.jpg","alt":"NCD MIRPRO 4-20mA 무선 입력·출력 모듈 한 쌍","fit":"contain"},"ov":[["제조사","NCD · National Control Devices (미국)"],["설립","1995년"],["본사","미국 미주리주 오시올라"],["클라우드 연동","AWS, Azure, MQTT"],["주요 제품","무선 진동·온습도·전류 센서, 게이트웨이"],["한국 공급","(주)테솔 (독점)"]],"famh":"NCD 제품군","fam":[{"img":"img/ncd-vibration.webp","alt":"NCD 1채널 무선 진동 센서","name":"무선 진동 센서","desc":"회전 설비 진동 측정, 예지보전용","href":"/brands/ncdio?cat=device-enterprise-sensor"},{"img":"img/ncd-temphum.webp","alt":"NCD 무선 온습도 센서","name":"무선 온습도 센서","desc":"창고·설비실 온습도 수집","href":"/brands/ncdio?cat=device-enterprise-sensor"},{"img":"img/ncd-current.webp","alt":"NCD 3채널 무선 전류 센서","name":"무선 전류 센서","desc":"3채널 전류 측정, 설비 가동 상태 확인","href":"/brands/ncdio?cat=device-enterprise-sensor"}],"suph":"공급 및 기술 지원","sup":[["공급 자격","NCD 한국 독점 공급 파트너"],["지원 범위","센서 선정, 게이트웨이 구성, 견적, 납품, 기술 문의"],["지원 제외","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."],["문의","홈페이지 견적 문의 또는 대표전화"]],"indh":"주요 적용 분야","ind":[{"src":"img/ncd-ind-health.webp","name":"헬스케어"},{"src":"img/ncd-ind-energy.webp","name":"에너지"},{"src":"img/ncd-ind-hvac.webp","name":"HVAC"},{"src":"img/ncd-ind-agri.webp","name":"농업"}],"faq":[["NCD 제품의 한국 공급사는 어디입니까?","(주)테솔입니다. (주)테솔은 NCD의 한국 독점 공급 파트너로, 센서 선정과 견적, 납품, 기술 지원을 직접 수행합니다."],["NCD는 어떤 제조사입니까?","1995년 설립된 미국의 산업용 무선 IoT 센서 제조사입니다. 정식 명칭은 National Control Devices이며, 본사는 미주리주 오시올라에 있습니다."],["NCD 센서 데이터는 어디로 전송할 수 있습니까?","게이트웨이를 통해 AWS, Azure, MQTT 브로커로 전송할 수 있습니다. 구성 방법은 (주)테솔에서 안내합니다."],["견적은 어떻게 요청합니까?","홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 측정 대상과 설치 환경을 기재하면 적합한 모델을 제안합니다."],["다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."]],"by":"작성 정광호 (주)테솔 계측기사업부 총괄 차장 · 편집 김동신 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 ncd.io"}
+{
+ "name": "NCD",
+ "c1": "#12607e",
+ "status": "한국 독점 공급 파트너",
+ "sub": "산업용 무선 IoT 센서 · 게이트웨이",
+ "h2": "NCD 산업용 무선 IoT 센서\n미국 미주리주 본사 설계·생산",
+ "lead": [
+  "NCD(National Control Devices)는 1995년 미국에서 설립된 산업용 무선 IoT 센서 제조사입니다. 모든 제품을 미주리주 오시올라 본사에서 설계·조립·시험하며, 센서 측정값을 게이트웨이로 모아 AWS, Azure, MQTT로 전송합니다.",
+  "(주)테솔은 NCD 제품의 한국 내 공급과 견적, 교정, 기술 지원을 담당합니다."
+ ],
+ "main": {
+  "src": "img/ncd-smt-line.webp",
+  "alt": "NCD 생산 현장의 표면실장(SMT) 장비 라인"
+ },
+ "ov": [
+  [
+   "제조사",
+   "NCD · National Control Devices (미국)"
+  ],
+  [
+   "설립",
+   "1995년"
+  ],
+  [
+   "본사·생산",
+   "미국 미주리주 오시올라"
+  ],
+  [
+   "품질 인증",
+   "ISO 9001:2015 (설계·제조)"
+  ],
+  [
+   "클라우드 연동",
+   "AWS, Azure, MQTT"
+  ],
+  [
+   "주요 제품",
+   "산업용 무선 센서, 게이트웨이, 릴레이 컨트롤러"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (독점)"
+  ]
+ ],
+ "famh": "NCD 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/2026/12/1797384448_eea2396d7454841f8c8b_2x.webp",
+   "alt": "NCD PR52-33A 산업용 IoT 무선 온도 습도 센서",
+   "name": "산업용 무선 센서",
+   "desc": "온습도 · 차압 · 전류 · 접점",
+   "href": "/brands/ncdio?cat=device-enterprise-sensor"
+  },
+  {
+   "img": "/uploads/shop/1620973433/1.png",
+   "alt": "NCD5500 이더넷-직렬 통신 모듈-새로운 Gen 3",
+   "name": "릴레이 컨트롤러·I/O",
+   "desc": "471개 제품",
+   "href": "/brands/ncdio?cat=relay-controller-io"
+  },
+  {
+   "img": "/uploads/shop/1620690133/21.jpeg",
+   "alt": "PR49-35_NCD5500 이더넷 -I2C 변환기",
+   "name": "IoT 개발 모듈·I2C",
+   "desc": "417개 제품",
+   "href": "/brands/ncdio?cat=iot-dev-module-i2c"
+  }
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "NCD 한국 독점 공급 파트너"
+  ],
+  [
+   "지원 범위",
+   "센서 선정, 게이트웨이 구성, 견적, 납품, 기술 문의"
+  ],
+  [
+   "지원 제외",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "indh": "주요 적용 분야",
+ "ind": [
+  {
+   "src": "img/ncd-ind-health.webp",
+   "name": "헬스케어"
+  },
+  {
+   "src": "img/ncd-ind-energy.webp",
+   "name": "에너지"
+  },
+  {
+   "src": "img/ncd-ind-hvac.webp",
+   "name": "HVAC"
+  },
+  {
+   "src": "img/ncd-ind-agri.webp",
+   "name": "농업"
+  }
+ ],
+ "faq": [
+  [
+   "NCD 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔입니다. (주)테솔은 NCD의 한국 독점 공급 파트너로, 센서 선정과 견적, 납품, 기술 지원을 직접 수행합니다."
+  ],
+  [
+   "NCD는 어떤 제조사입니까?",
+   "1995년 설립된 미국의 산업용 무선 IoT 센서 제조사입니다. 정식 명칭은 National Control Devices이며, 본사는 미주리주 오시올라에 있습니다."
+  ],
+  [
+   "NCD 센서 데이터는 어디로 전송할 수 있습니까?",
+   "게이트웨이를 통해 AWS, Azure, MQTT 브로커로 전송할 수 있습니다. 구성 방법은 (주)테솔에서 안내합니다."
+  ],
+  [
+   "견적은 어떻게 요청합니까?",
+   "홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 측정 대상과 설치 환경을 기재하면 적합한 모델을 제안합니다."
+  ],
+  [
+   "다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."
+  ]
+ ],
+ "by": "작성 정광호 (주)테솔 계측기사업부 총괄 차장 · 편집 김동신 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 ncd.io",
+ "top": {
+  "src": "img/ncd-hq.webp",
+  "alt": "미국 미주리주 오시올라에 있는 NCD 본사 건물 전경"
+ },
+ "cath": [
+  "모델",
+  "측정·입출력",
+  "무선",
+  "전원"
+ ],
+ "feat": [
+  {
+   "name": "PR52-33A 무선 온습도 센서",
+   "use": "설비·창고 온습도 원격 감시",
+   "row": [
+    "온도 · 습도, ±0.2 °C · ±2 %RH, −40 ~ +85 °C",
+    "DigiMesh 메시, 가시거리 2마일",
+    "AA 4개 · 외부 전원 옵션"
+   ],
+   "img": "/uploads/shop/2026/12/1797384448_eea2396d7454841f8c8b_2x.webp",
+   "alt": "NCD PR52-33A 산업용 IoT 무선 온도 습도 센서",
+   "links": [
+    [
+     "PR52-33A 무선 온습도 센서",
+     "/products/iot/device-enterprise-sensor/ncd-temperature-humidity-pr52-33a"
+    ]
+   ]
+  },
+  {
+   "name": "PR55-24 무선 차압 센서",
+   "use": "청정실·덕트 차압 감시",
+   "row": [
+    "양방향 차압 ±500 Pa · 온도",
+    "DigiMesh 메시, 128비트 AES",
+    "D셀 배터리 · 외부 전원 옵션"
+   ],
+   "img": "/uploads/shop/1621221489/1.jpeg",
+   "alt": "NCD PR55-24 IoT 장거리 무선 정밀 양방향 차압 센서",
+   "links": [
+    [
+     "PR55-24 무선 차압 센서",
+     "/products/iot/device-enterprise-sensor/ncd-differential-pressure-2"
+    ]
+   ]
+  },
+  {
+   "name": "PR55-1A 무선 접점 입력 센서",
+   "use": "도어·설비 상태 접점 감시",
+   "row": [
+    "접점 입력",
+    "DigiMesh 메시, 가시거리 2마일",
+    "AA 4개"
+   ],
+   "img": "/uploads/shop/1721726803/01_600.jpg",
+   "alt": "NCD PR55-1A 산업용 IoT 무선 접점 인풋 센서",
+   "links": [
+    [
+     "PR55-1A 무선 접점 입력 센서",
+     "/products/iot/device-enterprise-sensor/ncd-contact-closure"
+    ]
+   ]
+  },
+  {
+   "name": "PR55-17B 무선 이더넷 모뎀",
+   "use": "센서 데이터를 사내 네트워크로 수집",
+   "row": [
+    "이더넷",
+    "DigiMesh 메시, 모뎀 간 중계",
+    "12 VDC 어댑터"
+   ],
+   "img": "/uploads/shop/1621223702/1.jpeg",
+   "alt": "NCD PR55-17B 산업용 IoT 무선 이더넷 모뎀",
+   "links": [
+    [
+     "PR55-17B 무선 이더넷 모뎀",
+     "/products/iot/device-enterprise-sensor/ncd-wireless-modems-4"
+    ]
+   ]
+  }
+ ],
+ "sysh": "NCD 시스템 구성",
+ "sys": [
+  {
+   "name": "무선 센서",
+   "desc": "온습도·차압·전류·접점 센서가 측정값을 DigiMesh 메시 무선으로 전송합니다. 통신 월 사용료가 없습니다."
+  },
+  {
+   "name": "게이트웨이·모뎀",
+   "desc": "이더넷 모뎀이나 Wi-Fi 게이트웨이가 센서 데이터를 수신해 네트워크로 넘깁니다."
+  },
+  {
+   "name": "클라우드·서버",
+   "desc": "AWS, Azure, MQTT 브로커로 전송해 기존 모니터링 화면과 연동합니다."
+  }
+ ],
+ "maker": {
+  "h": "제조사 NCD",
+  "text": [
+   "NCD는 1995년 설립 이후 미주리주 오시올라 본사에서 제어 회로기판과 센서를 직접 설계하고 조립·시험·포장합니다. 설계와 제조 전 과정이 ISO 9001:2015 인증 범위에 들어 있습니다."
+  ],
+  "src": "출처: ncd.io 회사 소개·ISO 인증서, 2026년 12월 확인"
+ },
+ "cat": 1,
+ "feath": "NCD 대표 제품"
+}
