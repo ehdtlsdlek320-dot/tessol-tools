@@ -77,7 +77,7 @@
     + '.tbi-sy b{display:block;font-size:19px;font-weight:700;color:#10202d;line-height:1.4}.tbi-sy p{font-size:15px;color:#4a5763;line-height:1.6;margin-top:8px}'
     + '.tbi-tb.tbi-ap thead th{width:auto;font-size:15px;white-space:normal}.tbi-tb.tbi-ap tbody th{background:none;width:20%;font-size:17px;white-space:normal}.tbi-tb.tbi-ap td{width:40%}'
     + '.tbi-mk{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;margin-bottom:34px}.tbi-mk .im{position:relative;aspect-ratio:3/2;overflow:hidden;background:#eef2f5}.tbi-mk .im+.im{aspect-ratio:auto}.tbi-mk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}'
-    + '.tbi-mk.w1{grid-template-columns:minmax(0,1fr)}.tbi-mk.w1 .im{aspect-ratio:3/1}.tbi-mt{max-width:860px;font-size:17px;color:#2c3a47;margin-bottom:28px!important}'
+    + '.tbi-tp{position:relative;aspect-ratio:3/1;overflow:hidden;background:#eef2f5;margin-top:44px}.tbi-tp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}@media (max-width:991px){.tbi-tp{margin-top:0;width:100vw;margin-left:calc(50% - 50vw);aspect-ratio:5/2}.tbi.tp .tbi-ph{order:0;width:auto;margin-left:0}}.tbi-mk.w1{grid-template-columns:minmax(0,1fr)}.tbi-mk.w1 .im{aspect-ratio:3/1}.tbi-mt{max-width:860px;font-size:17px;color:#2c3a47;margin-bottom:28px!important}'
     + '.tbi-bot{padding:8px 0 76px}'
     + '.tbi-i{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.tbi-i.n4{grid-template-columns:repeat(4,minmax(0,1fr))}.tbi-i.n3{grid-template-columns:repeat(3,minmax(0,1fr))}'
     + '.tbi-i .im{aspect-ratio:4/3;overflow:hidden;background:#eef2f5}.tbi-i img{width:100%;height:100%;object-fit:cover;display:block}.tbi-i b{display:block;margin-top:12px;font-size:16px;font-weight:700}'
@@ -155,7 +155,9 @@
       var chip = document.querySelector('.prd-sidebar a.is-active span'), nm = chip ? chip.textContent.replace(/\s*\((\d+)\)\s*$/, '') : '', n = chip && /\((\d+)\)/.exec(chip.textContent);
       return ['<section class="tbi"' + st + ' data-cat="' + esc(c) + '"><div class="container"><div class="tbi-c"><h2>' + esc(d.name) + ' ' + esc(nm) + '</h2>' + (n ? '<span>' + n[1] + '개 제품</span>' : '') + '<a href="/brands/' + esc(k) + '">' + esc(d.name) + ' 전체 보기</a></div></div></section>', ''];
     }
-    var h = '<section class="tbi"' + st + '><div class="container">';
+    var h = '<section class="tbi' + (d.top ? ' tp' : '') + '"' + st + '><div class="container">';
+    /* 0. 맨 위 가로 사진(선택) */
+    if (d.top) h += '<div class="tbi-tp">' + img(d.top) + '</div>';
     /* 1. 로고 병기 */
     if (d.logo) h += '<div class="tbi-lk">' + img({ src: d.logo, alt: d.name + ' 로고' }, 'b') + '<i></i><img class="ts" src="/assets/images/logo-tessol-blue.svg" alt="TESSOL 로고"><span>' + esc(d.status || '') + '</span></div>';
     /* 2. 제목 + 소개 + 사진 */
