@@ -1,1 +1,196 @@
-{"name":"Fluke Networks","c1":"#002d78","status":"정품 공급 · 기술 지원","sub":"케이블 인증 시험기 · 네트워크 테스터","h2":"케이블 인증 시험기 브랜드\nFluke Networks","lead":["Fluke Networks는 케이블 인증 시험기와 광케이블 테스터, 네트워크 테스터 브랜드입니다. 데이터센터와 통신 인프라 시공 현장의 케이블 성능 인증에 사용됩니다.","(주)테솔은 Fluke Networks 정품을 공급하며, 제품 선정과 기술 문의를 지원합니다."],"main":{"src":"/uploads/editor/2026/11/1795966878_a01875906b7f3e22a6f4.jpg","alt":"광케이블이 연결된 통신 랙"},"ov":[["브랜드","Fluke Networks"],["주요 제품","케이블 인증 시험기, 네트워크 테스터"],["한국 공급","(주)테솔 (정품 공급)"]],"famh":"Fluke Networks 제품군","fam":[{"img":"/uploads/shop/1577344519/ms2100_5x5.jpg","alt":"Fluke Networks Microscanner™ 케이블 검사기","name":"케이블 설치 및 테스트용","desc":"Fluke Networks Microscanner™ 케이블 검사기","href":"/brands/flukenetworks?cat=cable-install-test"},{"img":"/uploads/shop/1576480404/OptiFiberProOTDR7IKs7KeE01x500.jpg","alt":"Fluke Networks OptiFiber Pro OTDR","name":"케이블 설치 인증용","desc":"Fluke Networks OptiFiber Pro OTDR","href":"/brands/flukenetworks?cat=cable-install-certification"}],"suph":"공급 및 기술 지원","sup":[["공급 자격","Fluke Networks 정품 공급 · 기술 지원"],["지원 범위","제품 선정, 견적, 납품, 기술 문의"],["문의","홈페이지 견적 문의 또는 대표전화"]],"indh":"주요 적용 분야","ind":[{"name":"IT·데이터센터"},{"name":"통신 인프라 시공"}],"faq":[["Fluke Networks 제품의 한국 공급사는 어디입니까?","(주)테솔에서 공급합니다. (주)테솔은 Fluke Networks 정품을 공급하며, 제품 선정과 기술 문의를 지원합니다."],["Fluke Networks는 어떤 브랜드입니까?","Fluke Networks는 케이블 인증 시험기와 광케이블 테스터, 네트워크 테스터 브랜드입니다. 데이터센터와 통신 인프라 시공 현장의 케이블 성능 인증에 사용됩니다."],["견적은 어떻게 요청합니까?","홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."]],"by":"작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 flukenetworks.com"}
+{
+ "name": "Fluke Networks",
+ "c1": "#002d78",
+ "status": "정품 공급 · 기술 지원",
+ "sub": "케이블 인증 시험기 · 네트워크 테스터",
+ "h2": "Fluke Networks 케이블 인증 시험기\n구리·광 배선 인증과 네트워크 점검",
+ "lead": [
+  "Fluke Networks는 Fluke Electronics Corporation의 사업부로, 본사는 미국 워싱턴주 에버렛에 있습니다. 구리 케이블 인증 시험기와 OTDR, 광 손실 시험기를 데이터센터와 통신 인프라 시공 현장에 공급합니다.",
+  "(주)테솔은 Fluke Networks 정품을 공급하며, 제품 선정과 기술 문의를 지원합니다."
+ ],
+ "main": {
+  "src": "img/fnet-use-linkiq.webp",
+  "alt": "배선 작업대에서 Fluke Networks LinkIQ로 랜 케이블을 시험하는 손"
+ },
+ "ov": [
+  [
+   "브랜드",
+   "Fluke Networks"
+  ],
+  [
+   "제조사",
+   "Fluke Electronics Corporation (미국)"
+  ],
+  [
+   "본사",
+   "미국 워싱턴주 에버렛"
+  ],
+  [
+   "품질 인증",
+   "ISO 9001:2015"
+  ],
+  [
+   "주요 제품",
+   "구리 케이블 인증 시험기, OTDR, 광 손실 시험기, 네트워크 테스터"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (정품 공급)"
+  ]
+ ],
+ "famh": "Fluke Networks 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/1578039907/DSXCableAnalyzer7Iuc66as7KaI7IKs7KeE00x500.jpg",
+   "alt": "Fluke Networks DSX2-8000 / DSX2-8000QI DSX 케이블 분석기 (Cat8)",
+   "name": "케이블 인증 시험기",
+   "desc": "DSX2-8000 · DSX2-5000 · CertiFiber Pro · OptiFiber Pro",
+   "href": "/brands/flukenetworks?cat=cable-install-certification"
+  },
+  {
+   "img": "/uploads/shop/1619772877/linkiqcablenetworktesterfront.jpg",
+   "alt": "Fluke Networks LinkIQ™ 케이블 + 네트워크 테스터",
+   "name": "케이블 · 네트워크 테스터",
+   "desc": "LinkIQ · MicroScanner · SimpliFiber Pro",
+   "href": "/brands/flukenetworks?cat=cable-install-test"
+  }
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "Fluke Networks 정품 공급 · 기술 지원"
+  ],
+  [
+   "지원 범위",
+   "제품 선정, 견적, 납품, 기술 문의"
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "indh": "Fluke Networks 시험기 사용 현장",
+ "ind": [
+  {
+   "src": "img/fnet-use-port.webp",
+   "name": "광 패치패널 포트 확인",
+   "alt": "광 패치패널 포트에 Fluke Networks FiberLert를 대어 신호를 확인하는 손"
+  },
+  {
+   "src": "img/fnet-use-patch.webp",
+   "name": "광 패치코드 점검",
+   "alt": "통신 랙 앞에서 FiberLert로 광 패치코드를 점검하는 손"
+  },
+  {
+   "src": "img/fnet-use-venue.webp",
+   "name": "경기장 배선 시험",
+   "alt": "경기장 관람석 옆에서 Fluke Networks LinkIQ 화면을 확인하는 작업자의 손"
+  }
+ ],
+ "faq": [
+  [
+   "Fluke Networks 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔에서 공급합니다. (주)테솔은 Fluke Networks 정품을 공급하며, 제품 선정과 기술 문의를 지원합니다."
+  ],
+  [
+   "Fluke Networks는 어떤 브랜드입니까?",
+   "Fluke Networks는 케이블 인증 시험기와 광케이블 테스터, 네트워크 테스터 브랜드입니다. 데이터센터와 통신 인프라 시공 현장의 케이블 성능 인증에 사용됩니다."
+  ],
+  [
+   "견적은 어떻게 요청합니까?",
+   "홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."
+  ]
+ ],
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 flukenetworks.com",
+ "top": {
+  "src": "img/fnet-campus.webp",
+  "alt": "Fluke Networks 본사가 있는 미국 워싱턴주 에버렛 Fluke 캠퍼스 건물 전경"
+ },
+ "cath": [
+  "모델",
+  "구분",
+  "주요 사양",
+  "시험 속도"
+ ],
+ "feat": [
+  {
+   "name": "DSX2-8000",
+   "use": "Cat 8 구리 배선 인증",
+   "row": [
+    "구리 케이블 인증 시험기",
+    "Cat 8 / Class I·II, 2000 MHz, Level VI/2G",
+    "Cat 6A 오토테스트 8초"
+   ],
+   "img": "/uploads/shop/1578039907/DSXCableAnalyzer7Iuc66as7KaI7IKs7KeE00x500.jpg",
+   "alt": "Fluke Networks DSX2-8000 / DSX2-8000QI DSX 케이블 분석기 (Cat8)",
+   "links": [
+    [
+     "DSX2-8000",
+     "/products/measurement/cable-install-certification/fluke-networks-dsx2-8000"
+    ]
+   ]
+  },
+  {
+   "name": "OptiFiber Pro",
+   "use": "광 링크 장애 위치 확인",
+   "row": [
+    "OTDR",
+    "850 · 1300 · 1310 · 1550 nm, 최대 130 km (1550 nm)",
+    "Quick 모드 멀티모드 2초 · 싱글모드 5초"
+   ],
+   "img": "/uploads/shop/1576480404/OptiFiberProOTDR7IKs7KeE01x500.jpg",
+   "alt": "Fluke Networks OptiFiber Pro OTDR",
+   "links": [
+    [
+     "OptiFiber Pro",
+     "/products/measurement/cable-install-certification/fluke-networks-optifiber-pro"
+    ]
+   ]
+  },
+  {
+   "name": "CertiFiber Pro",
+   "use": "광 배선 손실 인증",
+   "row": [
+    "광 손실 시험기",
+    "850 · 1300 · 1310 · 1550 nm, 0 ~ −65 dBm",
+    "두 섬유 · 두 파장 3초 미만"
+   ],
+   "img": "/uploads/shop/1577171802/CertiFiberProOpticalLossTestSet7IKs7KeE01x500.jpg",
+   "alt": "Fluke Networks CertiFiber Pro Optical Loss 테스트 세트",
+   "links": [
+    [
+     "CertiFiber Pro",
+     "/products/measurement/cable-install-certification/fluke-networks-certifiber-pro"
+    ]
+   ]
+  },
+  {
+   "name": "LinkIQ",
+   "use": "랜 케이블과 스위치 포트 점검",
+   "row": [
+    "케이블 · 네트워크 테스터",
+    "와이어 맵, 한국어 화면, USB Type-C",
+    "길이 120 m 미만 1초"
+   ],
+   "img": "/uploads/shop/1619772877/linkiqcablenetworktesterfront.jpg",
+   "alt": "Fluke Networks LinkIQ™ 케이블 + 네트워크 테스터",
+   "links": [
+    [
+     "LinkIQ",
+     "/products/measurement/cable-install-test/fluke-networks-liq-100"
+    ]
+   ]
+  }
+ ],
+ "sys": [],
+ "maker": {
+  "h": "제조사 Fluke Networks",
+  "text": [
+   "Fluke Networks는 Fluke 본사와 같은 워싱턴주 에버렛 캠퍼스에 자리한 Fluke Electronics Corporation의 사업부입니다. Fluke의 ISO 9001:2015 품질 경영 시스템 인증 범위에 Fluke Networks 브랜드가 포함됩니다."
+  ],
+  "src": "출처: flukenetworks.com 회사 소개, Fluke ISO 9001 인증서, 2026년 12월 확인"
+ },
+ "cat": 1,
+ "feath": "Fluke Networks 대표 제품"
+}

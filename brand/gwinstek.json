@@ -1,1 +1,242 @@
-{"name":"GW Instek","c1":"#154670","status":"한국 공식 대리점","sub":"오실로스코프 · 전원공급기 · 스펙트럼 분석기","h2":"전자계측기 제조사\nGW Instek","lead":["GW Instek은 1975년 설립된 대만의 전자계측기 제조사입니다. 오실로스코프와 전원공급기, 전자부하, 스펙트럼 분석기, LCR 미터를 80개국 이상에 공급합니다.","(주)테솔은 GW Instek의 한국 공식 대리점으로, 제품 공급과 견적, 기술 지원을 담당합니다."],"main":{"src":"/uploads/editor/2026/12/1798290893_f7408c4a0e273ce7b75e.jpg","alt":"실험대 위에서 파형을 표시하는 오실로스코프"},"ov":[["제조사","GW Instek (대만)"],["설립","1975년"],["본사","대만 타이베이"],["공급 국가","80개국 이상"],["주요 제품","오실로스코프, 전원공급기, 스펙트럼 분석기"],["한국 공급","(주)테솔 (공식 대리점)"]],"famh":"GW Instek 제품군","fam":[{"img":"/uploads/shop/1737371934/145273b207b1c85c56347b6a03d476550.jpg","alt":"GW Instek 디지털 오실로스코프, GDS-1102B","name":"오실로스코프","desc":"GW Instek 디지털 오실로스코프, GDS-1102B","href":"/brands/gwinstek?cat=oscilloscope"},{"img":"/uploads/shop/1733467377/PPX001x600.jpg","alt":"GW Instek DC 전원공급기 PPX 시리즈","name":"DC 전원공급기","desc":"GW Instek DC 전원공급기 PPX 시리즈","href":"/brands/gwinstek?cat=dc-power-supply"},{"img":"/uploads/shop/1734920292/1.jpg","alt":"GW Instek Return Loss Bridge RLB-001","name":"스펙트럼 분석기","desc":"GW Instek Return Loss Bridge RLB-001","href":"/brands/gwinstek?cat=spectrum-analyzer"}],"suph":"공급 및 기술 지원","sup":[["공급 자격","GW Instek 한국 공식 대리점"],["지원 범위","제품 선정, 견적, 납품, 기술 문의"],["문의","홈페이지 견적 문의 또는 대표전화"]],"indh":"주요 적용 분야","ind":[{"name":"연구소"},{"name":"교육기관"},{"name":"생산 라인"}],"faq":[["GW Instek 제품의 한국 공급사는 어디입니까?","(주)테솔에서 공급합니다. (주)테솔은 GW Instek의 한국 공식 대리점으로, 견적과 납품, 기술 지원을 수행합니다."],["GW Instek는 어떤 제조사입니까?","GW Instek은 1975년 설립된 대만의 전자계측기 제조사입니다. 오실로스코프와 전원공급기, 전자부하, 스펙트럼 분석기, LCR 미터를 80개국 이상에 공급합니다."],["견적은 어떻게 요청합니까?","홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."]],"by":"작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 gwinstek.com"}
+{
+ "name": "GW Instek",
+ "c1": "#154670",
+ "status": "한국 공식 대리점",
+ "sub": "오실로스코프 · 전원공급기 · 스펙트럼 분석기",
+ "h2": "GW Instek 전자계측기\n1975년 설립, 대만 본사 설계·생산",
+ "lead": [
+  "GW Instek은 1975년 설립된 대만의 전자계측기 제조사입니다. 오실로스코프와 DC 전원공급기, 전자부하, 안전 시험기, 벤치 멀티미터 등 300종 이상의 제품을 80개국 이상에 공급합니다.",
+  "(주)테솔은 GW Instek의 한국 공식 대리점으로, 제품 공급과 견적, 기술 지원을 담당합니다."
+ ],
+ "main": {
+  "src": "img/gwinstek-hq.webp",
+  "alt": "GW Instek 간판과 표지석이 선 대만 본사 사옥 외관"
+ },
+ "ov": [
+  [
+   "제조사",
+   "GW Instek · Good Will Instrument (대만)"
+  ],
+  [
+   "설립",
+   "1975년"
+  ],
+  [
+   "본사",
+   "대만 타이베이"
+  ],
+  [
+   "상장",
+   "대만 증권거래소 (2000년)"
+  ],
+  [
+   "품질 인증",
+   "ISO 9001:2015 · ISO 14001 · ISO/IEC 17025 시험소"
+  ],
+  [
+   "공급 국가",
+   "80개국 이상"
+  ],
+  [
+   "주요 제품",
+   "오실로스코프, 전원공급기, 전자부하, 안전 시험기, 멀티미터"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (공식 대리점)"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)",
+   null,
+   1
+  ]
+ ],
+ "famh": "GW Instek 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/1737371934/145273b207b1c85c56347b6a03d476550.jpg",
+   "alt": "GW Instek 디지털 오실로스코프, GDS-1102B",
+   "name": "오실로스코프",
+   "desc": "GDS-1000B · MDO-2000A · MSO-2000",
+   "href": "/brands/gwinstek?cat=oscilloscope"
+  },
+  {
+   "img": "/uploads/shop/1733894817/PSWSeries001x600.jpg",
+   "alt": "GW Instek PSW Series 프로그래머블 스위칭 DC전원공급기 PSW 시리즈",
+   "name": "DC 전원공급기",
+   "desc": "PSW · PPX · GPP · PSU",
+   "href": "/brands/gwinstek?cat=dc-power-supply"
+  },
+  {
+   "img": "/uploads/shop/1733383363/ASR6000001x600.jpg",
+   "alt": "GW Instek AC/DC 전원공급기 ASR-6000 시리즈",
+   "name": "AC 전원공급기",
+   "desc": "ASR-6000 · ASR-3000 · APS-7000",
+   "href": "/brands/gwinstek?cat=ac-power-supply"
+  },
+  {
+   "img": "/uploads/shop/1736310598/1892b2ff3b8be559c34d72a6c84d81120.jpg",
+   "alt": "GW Instek 프로그래머블 벤치탑 DC 전자부하, PEL-3000(H) Combination",
+   "name": "전자부하",
+   "desc": "PEL-3000 · PEL-5000 · AEL-5000",
+   "href": "/brands/gwinstek?cat=electronic-load"
+  },
+  {
+   "img": "/uploads/shop/1737357201/36416505de51e9ef3010484350b8ba261.jpg",
+   "alt": "GW Instek 내전압시험기(하이팟 테스터) GPT-9801 / GPT-9802 / GPT-9803 / GPT-9804",
+   "name": "안전 시험기",
+   "desc": "GPT-9800 · GLC-10000 · GCT-9040",
+   "href": "/brands/gwinstek?cat=hipot-tester"
+  },
+  {
+   "img": "/uploads/shop/1737419232/6b93722c870596adee3ac7b32763df490.jpg",
+   "alt": "GW Instek 6 ½ 디지트 듀얼 측정 멀티미터, GDM-9061/9060",
+   "name": "벤치 멀티미터",
+   "desc": "GDM-906x · GDM-904x · GDM-8351",
+   "href": "/brands/gwinstek?cat=bench-multimeter"
+  },
+  {
+   "img": "/uploads/shop/1747099283/AFG4000.jpg",
+   "alt": "GW Instek AFG-4000 임의함수발생기",
+   "name": "신호 발생기",
+   "desc": "AFG-4000 · AFG-3000 · GSG-2000",
+   "href": "/brands/gwinstek?cat=signal-generator"
+  },
+  {
+   "img": "/uploads/shop/1733991258/7KCV66m0.png",
+   "alt": "GW Instek 스펙트럼 분석기 GSP-818",
+   "name": "스펙트럼 분석기",
+   "desc": "GSP-818 · EMI 솔루션",
+   "href": "/brands/gwinstek?cat=spectrum-analyzer"
+  }
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "GW Instek 한국 공식 대리점"
+  ],
+  [
+   "지원 범위",
+   "제품 선정, 견적, 납품, 기술 문의"
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "indh": "주요 적용 분야",
+ "ind": [
+  {
+   "name": "연구소"
+  },
+  {
+   "name": "교육기관"
+  },
+  {
+   "name": "생산 라인"
+  }
+ ],
+ "faq": [
+  [
+   "GW Instek 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔에서 공급합니다. (주)테솔은 GW Instek의 한국 공식 대리점으로, 견적과 납품, 기술 지원을 수행합니다."
+  ],
+  [
+   "GW Instek는 어떤 제조사입니까?",
+   "GW Instek은 1975년 설립된 대만의 전자계측기 제조사입니다. 오실로스코프와 전원공급기, 전자부하, 스펙트럼 분석기, LCR 미터를 80개국 이상에 공급합니다."
+  ],
+  [
+   "견적은 어떻게 요청합니까?",
+   "홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."
+  ]
+ ],
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 gwinstek.com",
+ "cath": [
+  "모델",
+  "구분",
+  "주요 사양",
+  "인터페이스 · 구성"
+ ],
+ "feat": [
+  {
+   "name": "GDS-1000B",
+   "use": "회로 개발·교육용 파형 관측",
+   "row": [
+    "디지털 오실로스코프",
+    "100 · 200 MHz, 최대 1 GSa/s, 채널당 10 Mpts",
+    "2채널 · 4채널 모델"
+   ],
+   "img": "/uploads/shop/1737371934/145273b207b1c85c56347b6a03d476550.jpg",
+   "alt": "GW Instek 디지털 오실로스코프, GDS-1102B",
+   "links": [
+    [
+     "GDS-1000B",
+     "/products/measurement/oscilloscope/gw-gds-1000b"
+    ]
+   ]
+  },
+  {
+   "name": "PSW 시리즈",
+   "use": "생산·시험용 가변 직류 전원",
+   "row": [
+    "프로그래머블 DC 전원공급기",
+    "30 ~ 800 V 멀티레인지, 전압 정확도 0.1 % + 10 mV부터",
+    "LAN · USB · 아날로그 제어 기본"
+   ],
+   "img": "/uploads/shop/1733894817/PSWSeries001x600.jpg",
+   "alt": "GW Instek PSW Series 프로그래머블 스위칭 DC전원공급기 PSW 시리즈",
+   "links": [
+    [
+     "PSW 시리즈",
+     "/products/measurement/dc-power-supply/gw-instek-psw-series"
+    ]
+   ]
+  },
+  {
+   "name": "GPT-9800 시리즈",
+   "use": "전기 제품 안전 규격 시험",
+   "row": [
+    "내전압 · 절연 · 접지 시험기",
+    "AC 0.05 ~ 5 kV, DC 0.05 ~ 6 kV",
+    "150 µs 출력 차단, 영점 교차 출력"
+   ],
+   "img": "/uploads/shop/1737357201/36416505de51e9ef3010484350b8ba261.jpg",
+   "alt": "GW Instek 내전압시험기(하이팟 테스터) GPT-9801 / GPT-9802 / GPT-9803 / GPT-9804",
+   "links": [
+    [
+     "GPT-9800 시리즈",
+     "/products/measurement/hipot-tester/gw-instek-gpt-9801-9804"
+    ]
+   ]
+  },
+  {
+   "name": "GDM-9060 · 9061",
+   "use": "정밀 전압·전류·저항 측정",
+   "row": [
+    "6½ 디지트 벤치 멀티미터",
+    "DCV 기본 정확도 0.0035 %, 분해능 0.1 µV",
+    "USB · RS-232C · LAN 기본, GPIB 선택"
+   ],
+   "img": "/uploads/shop/1737419232/6b93722c870596adee3ac7b32763df490.jpg",
+   "alt": "GW Instek 6 ½ 디지트 듀얼 측정 멀티미터, GDM-9061/9060",
+   "links": [
+    [
+     "GDM-9060 · 9061",
+     "/products/measurement/bench-multimeter/gw-instek-gdm-906x"
+    ]
+   ]
+  }
+ ],
+ "sys": [],
+ "maker": {
+  "h": "제조사 GW Instek",
+  "text": [
+   "GW Instek(Good Will Instrument)은 1975년 대만에서 설립되어 2000년 대만 증권거래소에 상장했습니다. ISO 9001과 ISO 14001 인증을 갖추고 ISO/IEC 17025 인정 시험소를 운영하며, 미국·일본·한국·유럽 등에 해외 법인을 둡니다."
+  ],
+  "src": "출처: gwinstek.com 회사 소개·품질 정책 페이지, 2026년 12월 확인"
+ },
+ "cat": 1,
+ "feath": "GW Instek 대표 제품"
+}

@@ -1,1 +1,253 @@
-{"name":"Fluke","c1":"#154670","status":"한국 공식 대리점","sub":"멀티미터 · 클램프 미터 · 열화상 카메라","h2":"전기 계측기 제조사\nFluke","lead":["Fluke(플루크)는 1948년 설립된 미국 워싱턴주 에버렛의 계측기 제조사입니다. 디지털 멀티미터와 클램프 미터, 절연저항계, 열화상 카메라, 프로세스 교정기를 생산합니다.","(주)테솔은 Fluke의 한국 공식 대리점으로, 제품 공급과 견적, 교정, 기술 지원을 담당합니다."],"main":{"src":"/uploads/editor/2026/12/1797928713_37b4aa42f4876edc8b7d.jpg#side","alt":"변전 설비 앞에서 Fluke 검전기를 든 작업자"},"ov":[["제조사","Fluke (미국)"],["설립","1948년"],["본사","미국 워싱턴주 에버렛"],["주요 제품","멀티미터, 클램프 미터, 열화상 카메라"],["한국 공급","(주)테솔 (공식 대리점)"],["교정","(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"]],"famh":"Fluke 제품군","fam":[{"img":"/uploads/shop/2026/12/1797383285_dbe7022e4ea3b875ffa8_2x.webp","alt":"FLUKE 17B MAX-01, 17B MAX-02, 17B MAX-KIT 디지털 멀티미터","name":"멀티미터","desc":"FLUKE 17B MAX-01, 17B MAX-02, 17B MAX-KIT 디지털 멀티미터","href":"/brands/fluke?cat=multimeter"},{"img":"/uploads/shop/2026/12/1797383311_f1db754cdcc6c3943678_2x.webp","alt":"FLUKE-376FC 클램프미터 (Fluke 커넥트 지원)","name":"클램프미터","desc":"FLUKE-376FC 클램프미터 (Fluke 커넥트 지원)","href":"/brands/fluke?cat=clamp"},{"img":"/uploads/shop/1685420560/TC01001x600.jpg","alt":"TC01A, TC01B, TC01C FLUKE iSEE 휴대폰 열화상카메라","name":"열화상 카메라","desc":"TC01A, TC01B, TC01C FLUKE iSEE 휴대폰 열화상카메라","href":"/brands/fluke?cat=thermal-camera"}],"suph":"공급 및 기술 지원","sup":[["공급 자격","Fluke 한국 공식 대리점"],["지원 범위","제품 선정, 견적, 납품, 기술 문의"],["교정","(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"],["문의","홈페이지 견적 문의 또는 대표전화"]],"indh":"주요 적용 분야","ind":[{"name":"전기"},{"name":"HVAC"},{"name":"산업 유지보수"},{"name":"프로세스 계측"}],"faq":[["Fluke 제품의 한국 공급사는 어디입니까?","(주)테솔에서 공급합니다. (주)테솔은 Fluke의 한국 공식 대리점으로, 견적과 납품, 기술 지원을 수행합니다."],["Fluke는 어떤 제조사입니까?","Fluke(플루크)는 1948년 설립된 미국 워싱턴주 에버렛의 계측기 제조사입니다. 디지털 멀티미터와 클램프 미터, 절연저항계, 열화상 카메라, 프로세스 교정기를 생산합니다."],["견적은 어떻게 요청합니까?","홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."]],"by":"작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 fluke.com"}
+{
+ "name": "Fluke",
+ "c1": "#154670",
+ "status": "한국 공식 대리점",
+ "sub": "멀티미터 · 클램프 미터 · 열화상 카메라",
+ "h2": "Fluke 휴대용 계측기\n1948년 설립, 미국 워싱턴주 에버렛 본사",
+ "lead": [
+  "Fluke는 1948년 설립된 미국의 휴대용 전기·전자 계측기 제조사입니다. 워싱턴주 에버렛 본사를 중심으로 디지털 멀티미터와 클램프미터, 열화상 카메라, 전력 품질 분석기를 생산해 100개국 이상에 공급합니다.",
+  "(주)테솔은 Fluke의 한국 공식 대리점으로, 제품 공급과 견적, 교정, 기술 지원을 담당합니다."
+ ],
+ "main": {
+  "src": "img/fluke-use-fan.webp",
+  "alt": "대형 송풍 설비 옆에서 Fluke 휴대용 측정기로 점검하는 작업자"
+ },
+ "ov": [
+  [
+   "제조사",
+   "Fluke Corporation (미국)"
+  ],
+  [
+   "설립",
+   "1948년"
+  ],
+  [
+   "본사",
+   "미국 워싱턴주 에버렛"
+  ],
+  [
+   "모회사",
+   "Fortive Corporation"
+  ],
+  [
+   "품질 인증",
+   "ISO 9001:2015"
+  ],
+  [
+   "공급 국가",
+   "100개국 이상"
+  ],
+  [
+   "주요 제품",
+   "디지털 멀티미터, 클램프미터, 열화상 카메라, 전력 품질 분석기"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (공식 대리점)"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)",
+   null,
+   1
+  ]
+ ],
+ "famh": "Fluke 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/21/Fluke87V_TrueRMS_Multimeter5x5.jpg",
+   "alt": "FLUKE 87V / FLUKE 87-5 디지털 멀티미터",
+   "name": "디지털 멀티미터",
+   "desc": "87V · 179 · 117 · 289",
+   "href": "/brands/fluke?cat=multimeter"
+  },
+  {
+   "img": "/uploads/shop/2026/12/1797383311_f1db754cdcc6c3943678_2x.webp",
+   "alt": "FLUKE-376FC 클램프미터 (Fluke 커넥트 지원)",
+   "name": "클램프미터",
+   "desc": "376 FC · 325 · 368 FC",
+   "href": "/brands/fluke?cat=clamp"
+  },
+  {
+   "img": "/uploads/shop/1690937880/Ti480_S3.jpg",
+   "alt": "Fluke Ti480U 열화상카메라",
+   "name": "열화상 카메라",
+   "desc": "Ti480U · Ti300U · RSE",
+   "href": "/brands/fluke?cat=thermal-camera"
+  },
+  {
+   "img": "/uploads/shop/2026/12/1797383298_2a4184ad2cbbab43c775_2x.webp",
+   "alt": "FLUKE-1773, 1775, 1777 3상 전력 품질 분석기(1770 시리즈)",
+   "name": "전력 품질 분석기",
+   "desc": "1770 시리즈 · 1732 · 1734",
+   "href": "/brands/fluke?cat=power-logger"
+  },
+  {
+   "img": "/uploads/shop/1550637357/1902_500x500px.jpg",
+   "alt": "FLUKE-190-202-III 스코프미터 200MHz, 2Ch + DMM",
+   "name": "스코프미터",
+   "desc": "190 III · 123B · MDA-550",
+   "href": "/brands/fluke?cat=scope"
+  },
+  {
+   "img": "/uploads/shop/2026/12/1797383335_08aa9af2c3bfa55b7a86_2x.webp",
+   "alt": "Fluke 1587FC 절연저항 멀티미터 (Fluke 커넥트 지원)",
+   "name": "절연저항계",
+   "desc": "1587 FC · 1507",
+   "href": "/brands/fluke?cat=insulation"
+  },
+  {
+   "img": "/uploads/shop/1698/20161024_753-01a-600x402.jpg",
+   "alt": "Fluke 753 다기능교정기",
+   "name": "프로세스 교정기",
+   "desc": "753 · 725 · 726 · 789",
+   "href": "/brands/fluke?cat=multifunction-calibrator"
+  },
+  {
+   "img": "/uploads/shop/94/201378_62.jpg",
+   "alt": "Fluke 62 Max/Max+ 비접촉식 적외선온도계",
+   "name": "온도계",
+   "desc": "62 MAX · 52 II · 54 II",
+   "href": "/brands/fluke?cat=thermometer"
+  }
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "Fluke 한국 공식 대리점"
+  ],
+  [
+   "지원 범위",
+   "제품 선정, 견적, 납품, 기술 문의"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)"
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "indh": "주요 적용 분야",
+ "ind": [
+  {
+   "name": "전기"
+  },
+  {
+   "name": "HVAC"
+  },
+  {
+   "name": "산업 유지보수"
+  },
+  {
+   "name": "프로세스 계측"
+  }
+ ],
+ "faq": [
+  [
+   "Fluke 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔에서 공급합니다. (주)테솔은 Fluke의 한국 공식 대리점으로, 견적과 납품, 기술 지원을 수행합니다."
+  ],
+  [
+   "Fluke는 어떤 제조사입니까?",
+   "Fluke(플루크)는 1948년 설립된 미국 워싱턴주 에버렛의 계측기 제조사입니다. 디지털 멀티미터와 클램프 미터, 절연저항계, 열화상 카메라, 프로세스 교정기를 생산합니다."
+  ],
+  [
+   "견적은 어떻게 요청합니까?",
+   "홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."
+  ]
+ ],
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 fluke.com",
+ "top": {
+  "src": "img/fluke-hq.webp",
+  "alt": "미국 워싱턴주 에버렛에 있는 Fluke 본사 건물과 중정 전경"
+ },
+ "cath": [
+  "모델",
+  "측정 항목",
+  "주요 사양",
+  "안전 등급"
+ ],
+ "feat": [
+  {
+   "name": "87V",
+   "use": "산업 설비 전기 점검",
+   "row": [
+    "전압 · 전류 · 저항 · 주파수 · 온도",
+    "DC 1000 V ±(0.05 % + 1), AC true-rms",
+    "CAT III 1000 V / CAT IV 600 V"
+   ],
+   "img": "/uploads/shop/21/Fluke87V_TrueRMS_Multimeter5x5.jpg",
+   "alt": "FLUKE 87V / FLUKE 87-5 디지털 멀티미터",
+   "links": [
+    [
+     "87V",
+     "/products/measurement/multimeter/fluke-87v-fluke-87-5"
+    ]
+   ]
+  },
+  {
+   "name": "376 FC",
+   "use": "배전반·모터 전류 측정",
+   "row": [
+    "AC/DC 전류 · 전압",
+    "AC/DC 999.9 A, 1000 V",
+    "CAT III 1000 V / CAT IV 600 V"
+   ],
+   "img": "/uploads/shop/2026/12/1797383311_f1db754cdcc6c3943678_2x.webp",
+   "alt": "FLUKE-376FC 클램프미터 (Fluke 커넥트 지원)",
+   "links": [
+    [
+     "376 FC",
+     "/products/measurement/clamp/fluke-376-fc"
+    ]
+   ]
+  },
+  {
+   "name": "Ti480U",
+   "use": "전기·기계 설비 열화상 점검",
+   "row": [
+    "표면 온도 (열화상)",
+    "−20 ~ +1200 °C, ±2 °C 또는 2 %",
+    "IP52, 1 m 낙하"
+   ],
+   "img": "/uploads/shop/1690937880/Ti480_S3.jpg",
+   "alt": "Fluke Ti480U 열화상카메라",
+   "links": [
+    [
+     "Ti480U",
+     "/products/measurement/thermal-camera/fluke-ti480u"
+    ]
+   ]
+  },
+  {
+   "name": "1773 · 1775 · 1777",
+   "use": "3상 전력 품질 분석과 기록",
+   "row": [
+    "전압 · 전류 · 고조파 · 전력",
+    "IEC 61000-4-30 Class A, 24 bit 샘플링",
+    "1000 V CAT III / 600 V CAT IV"
+   ],
+   "img": "/uploads/shop/2026/12/1797383298_2a4184ad2cbbab43c775_2x.webp",
+   "alt": "FLUKE-1773, 1775, 1777 3상 전력 품질 분석기(1770 시리즈)",
+   "links": [
+    [
+     "1773 · 1775 · 1777",
+     "/products/measurement/power-logger/fluke-1770-series"
+    ]
+   ]
+  }
+ ],
+ "sys": [],
+ "maker": {
+  "h": "제조사 Fluke",
+  "text": [
+   "Fluke는 John Fluke가 1948년 창업해 1981년 본사를 워싱턴주 에버렛으로 옮겼으며, 현재 Fortive Corporation의 자회사입니다. 품질 경영 시스템은 ISO 9001:2015 인증을 받았고, 에버렛 서비스 센터는 A2LA 인정 교정 기관입니다."
+  ],
+  "src": "출처: fluke.com 회사 소개·품질 인증 페이지, 2026년 12월 확인"
+ },
+ "cat": 1,
+ "feath": "Fluke 대표 제품"
+}
