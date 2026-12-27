@@ -1,1 +1,251 @@
-{"name":"Ralston Instruments","c1":"#115498","status":"한국 독점 공급 파트너","sub":"압력 교정 펌프 · 압력 호스 · 어댑터","h2":"압력 교정 장비 제조사\nRalston Instruments","lead":["Ralston Instruments는 1969년 설립된 미국 오하이오주의 압력 교정 장비 제조사입니다. 휴대용 교정 펌프와 디지털 압력계, 압력 호스·어댑터를 미국에서 설계·생산합니다.","(주)테솔은 Ralston Instruments 제품의 한국 내 공급과 견적, 기술 지원을 담당합니다."],"main":{"src":"/uploads/editor/2026/10/1792999379_95c1bb18d24cac2e6bb1.jpg","alt":"압력 트랜스미터에 연결한 Ralston 디지털 압력계"},"ov":[["제조사","Ralston Instruments (미국)"],["설립","1969년"],["본사","미국 오하이오주"],["주요 제품","압력 교정 펌프, 압력 호스, 어댑터"],["한국 공급","(주)테솔 (독점)"]],"famh":"Ralston Instruments 제품군","fam":[{"img":"/uploads/shop/2132/1562648023_0087_bundleDCAP500PSIGFL5x5.jpg","alt":"Ralston DCAP 공압 펌프 650 psi/4.50 MPa","name":"압력 펌프","desc":"Ralston DCAP 공압 펌프 650 psi/4.50 MPa","href":"/brands/ralstoninstruments?cat=bench-pressure-pump"},{"img":"/uploads/shop/1663287388/domessenger_screenshot_20221006_10_03_44.png","alt":"Ralston LC20 디지털 위생 압력게이지","name":"휴대용 압력계","desc":"Ralston LC20 디지털 위생 압력게이지","href":"/brands/ralstoninstruments?cat=portable-pressure-calibrator"},{"img":"/uploads/shop/1621987777/item56d7769871180.jpg","alt":"Ralston 퀵 테스트 6900 psi, 황동 호스 (61cm ~ 31m)","name":"압력 호스","desc":"Ralston 퀵 테스트 6900 psi, 황동 호스 (61cm ~ 31m)","href":"/brands/ralstoninstruments?cat=pressure-hose"}],"suph":"공급 및 기술 지원","sup":[["공급 자격","Ralston Instruments 한국 독점 공급 파트너"],["지원 범위","제품 선정, 견적, 납품, 기술 문의"],["지원 제외","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."],["문의","홈페이지 견적 문의 또는 대표전화"]],"indh":"주요 적용 분야","ind":[{"name":"석유·가스"},{"name":"유틸리티"},{"name":"프로세스 산업"}],"faq":[["Ralston Instruments 제품의 한국 공급사는 어디입니까?","(주)테솔입니다. (주)테솔은 Ralston Instruments의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."],["Ralston Instruments는 어떤 제조사입니까?","Ralston Instruments는 1969년 설립된 미국 오하이오주의 압력 교정 장비 제조사입니다. 휴대용 교정 펌프와 디지털 압력계, 압력 호스·어댑터를 미국에서 설계·생산합니다."],["견적은 어떻게 요청합니까?","홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."],["다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."]],"by":"작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 ralstoninst.com"}
+{
+ "name": "Ralston Instruments",
+ "c1": "#115498",
+ "status": "한국 독점 공급 파트너",
+ "sub": "압력 교정 펌프 · 압력 호스 · 어댑터",
+ "h2": "Ralston Instruments 압력 교정 장비\n1969년 설립, 미국 오하이오주 설계·생산",
+ "lead": [
+  "Ralston Instruments는 1969년 설립된 미국 오하이오주의 가족 소유 압력 교정 장비 제조사입니다. 디지털 압력 게이지와 휴대용 교정 펌프, Quick-test 호스·어댑터를 모두 오하이오에서 설계·제조·조립합니다.",
+  "(주)테솔은 Ralston Instruments 제품의 한국 내 공급과 견적, 기술 지원을 담당합니다."
+ ],
+ "main": {
+  "src": "img/ralston-use-snow.webp",
+  "alt": "눈 내린 야외 배관 옆에서 Ralston 디지털 압력 게이지와 휴대용 교정 장비로 트랜스미터를 교정하는 장면"
+ },
+ "ov": [
+  [
+   "제조사",
+   "Ralston Instruments (미국)"
+  ],
+  [
+   "설립",
+   "1969년"
+  ],
+  [
+   "본사",
+   "미국 오하이오주"
+  ],
+  [
+   "생산",
+   "미국 오하이오주"
+  ],
+  [
+   "교정실 인정",
+   "A2LA · ISO/IEC 17025:2017"
+  ],
+  [
+   "주요 제품",
+   "디지털 압력 게이지, 교정 펌프, Quick-test 호스 · 어댑터"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (독점)"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)",
+   null,
+   1
+  ]
+ ],
+ "famh": "Ralston Instruments 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/1608528297/LC20Front_6x6.jpg",
+   "alt": "Ralston LC20 디지털 압력게이지 (Bluetooth 옵션)",
+   "name": "디지털 압력 게이지",
+   "desc": "LC10 · LC20 · LC30",
+   "href": "/brands/ralstoninstruments?cat=portable-pressure-calibrator"
+  },
+  {
+   "img": "/uploads/shop/2132/1562648023_0087_bundleDCAP500PSIGFL5x5.jpg",
+   "alt": "Ralston DCAP 공압 펌프 650 psi/4.50 MPa",
+   "name": "교정 펌프",
+   "desc": "DCAP · DPPV · DP0V",
+   "href": "/brands/ralstoninstruments?cat=bench-pressure-pump"
+  },
+  {
+   "img": "/uploads/shop/2026/12/1797383399_b5b1845a767e80235244_2x.webp",
+   "alt": "Ralston NPAK 휴대용 질소 압력 교정기",
+   "name": "질소 압력 교정기",
+   "desc": "NPAK",
+   "href": "/brands/ralstoninstruments?cat=manual-pressure-calibrator"
+  },
+  {
+   "img": "/uploads/shop/1621987777/item56d7769871180.jpg",
+   "alt": "Ralston 퀵 테스트 6900 psi, 황동 호스 (61cm ~ 31m)",
+   "name": "Quick-test 호스",
+   "desc": "황동 · 스테인리스 호스",
+   "href": "/brands/ralstoninstruments?cat=pressure-hose"
+  },
+  {
+   "img": "/uploads/shop/1613702995/item56d7782d77e63.jpg",
+   "alt": "Ralston QTHA-2FSA-QD 1/4\" NPT(F) x 퀵-테스트(F) 커넥터, S.S.",
+   "name": "NPT 어댑터",
+   "desc": "Quick-test · Quick-test XT",
+   "href": "/brands/ralstoninstruments?cat=npt-connector"
+  },
+  {
+   "img": "/uploads/shop/1561689537/item56d7790ca9d1c_5x5.jpg",
+   "alt": "Ralston MF4S-XF-XM-PL 밴치형 매니폴드(4포트)",
+   "name": "벤치 매니폴드",
+   "desc": "2포트 · 4포트",
+   "href": "/brands/ralstoninstruments?cat=manifold"
+  },
+  {
+   "img": "/uploads/shop/1614234895/item56d77797dee4e.jpg",
+   "alt": "Ralston QTVF-000B 1/4 차단밸브 MNPT, 1/4 FNPT (M) QT 테스트 포트",
+   "name": "차단 · 블리드 밸브",
+   "desc": "QTVF · Block & bleed",
+   "href": "/brands/ralstoninstruments?cat=valve-connector"
+  },
+  {
+   "img": "/uploads/shop/2026/12/1797827072_66b75e4730fcd5d74f6e_2x.webp",
+   "alt": "Ralston FieldLab Desktop 게이지 관리·교정 소프트웨어 (Windows)",
+   "name": "FieldLab 소프트웨어",
+   "desc": "Desktop · Mobile",
+   "href": "/brands/ralstoninstruments?cat=misc-software"
+  }
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "Ralston Instruments 한국 독점 공급 파트너"
+  ],
+  [
+   "지원 범위",
+   "제품 선정, 견적, 납품, 기술 문의"
+  ],
+  [
+   "지원 제외",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "indh": "Ralston 제품 사용·생산 현장",
+ "ind": [
+  {
+   "src": "img/ralston-use-pipeline.webp",
+   "name": "배관 현장 압력 시험",
+   "alt": "야외 배관 플랜지에 Ralston 압력 게이지와 호스를 연결한 압력 시험 현장"
+  },
+  {
+   "src": "img/ralston-assembly.webp",
+   "name": "오하이오 공장 조립",
+   "alt": "Ralston 공장에서 프레스로 부품을 조립하는 작업자의 뒷모습"
+  }
+ ],
+ "faq": [
+  [
+   "Ralston Instruments 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔입니다. (주)테솔은 Ralston Instruments의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."
+  ],
+  [
+   "Ralston Instruments는 어떤 제조사입니까?",
+   "Ralston Instruments는 1969년 설립된 미국 오하이오주의 압력 교정 장비 제조사입니다. 휴대용 교정 펌프와 디지털 압력계, 압력 호스·어댑터를 미국에서 설계·생산합니다."
+  ],
+  [
+   "견적은 어떻게 요청합니까?",
+   "홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."
+  ],
+  [
+   "다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."
+  ]
+ ],
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 ralstoninst.com",
+ "top": {
+  "src": "img/ralston-hq.webp",
+  "alt": "지붕에 태양광 패널을 얹은 미국 오하이오주 Ralston Instruments 사옥 항공 전경"
+ },
+ "cath": [
+  "모델",
+  "구분",
+  "범위",
+  "정확도 · 구성"
+ ],
+ "feat": [
+  {
+   "name": "LC20",
+   "use": "현장 압력계 교정 기준",
+   "row": [
+    "디지털 압력 게이지",
+    "진공 ~ 30,000 psi (15개 범위)",
+    "±0.1 % FS, Bluetooth 옵션"
+   ],
+   "img": "/uploads/shop/1608528297/LC20Front_6x6.jpg",
+   "alt": "Ralston LC20 디지털 압력게이지 (Bluetooth 옵션)",
+   "links": [
+    [
+     "LC20",
+     "/products/calibration/portable-pressure-calibrator/ralston-lc20"
+    ]
+   ]
+  },
+  {
+   "name": "LC30",
+   "use": "패널·벤치 상시 압력 표시",
+   "row": [
+    "정밀 디지털 압력계",
+    "진공 · 5 ~ 10,000 psi",
+    "±0.1 % FS, USB 전원 + AAA 백업"
+   ],
+   "img": "/uploads/shop/1608533673/LC30angle.jpg",
+   "alt": "Ralston LC30 정밀 디지털 압력계",
+   "links": [
+    [
+     "LC30",
+     "/products/calibration/portable-pressure-calibrator/ralston-lc30"
+    ]
+   ]
+  },
+  {
+   "name": "DCAP",
+   "use": "저압 계기 공압 교정",
+   "row": [
+    "공압 교정 펌프",
+    "최대 45 bar (650 psi)",
+    "미세 조정 0.001 psi, 출구 포트 2개"
+   ],
+   "img": "/uploads/shop/2132/1562648023_0087_bundleDCAP500PSIGFL5x5.jpg",
+   "alt": "Ralston DCAP 공압 펌프 650 psi/4.50 MPa",
+   "links": [
+    [
+     "DCAP",
+     "/products/calibration/bench-pressure-pump/ralston-dcap"
+    ]
+   ]
+  },
+  {
+   "name": "NPAK",
+   "use": "전원 없는 현장의 고압 가스 교정",
+   "row": [
+    "휴대용 질소 압력 교정기",
+    "최대 3,000 psi, 진공 10 inHg",
+    "미세 조절 0.0005 psi"
+   ],
+   "img": "/uploads/shop/2026/12/1797383399_b5b1845a767e80235244_2x.webp",
+   "alt": "Ralston NPAK 휴대용 질소 압력 교정기",
+   "links": [
+    [
+     "NPAK",
+     "/products/calibration/manual-pressure-calibrator/ralston-npak-nitropak"
+    ]
+   ]
+  }
+ ],
+ "sys": [],
+ "maker": {
+  "h": "제조사 Ralston Instruments",
+  "text": [
+   "Ralston Instruments는 1969년 설립 이후 가족 소유로 운영되며, 전 제품을 미국 오하이오주에서 설계·제조·조립합니다. 자체 교정실은 A2LA의 ISO/IEC 17025:2017 인정을 받았습니다."
+  ],
+  "src": "출처: ralstoninst.com 회사 소개·보도자료, 2026년 12월 확인"
+ },
+ "cat": 1,
+ "feath": "Ralston Instruments 대표 제품"
+}

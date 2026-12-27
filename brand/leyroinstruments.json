@@ -1,1 +1,234 @@
-{"name":"Leyro Instruments","c1":"#9c205e","status":"한국 독점 공급 파트너","sub":"드라이블록 · 액체 항온조 · 흑체로","h2":"온도 교정 장비 제조사\nLeyro Instruments","lead":["Leyro Instruments는 스페인 마드리드 인근의 교정 장비 제조사입니다. 드라이블록 온도 교정기와 액체 항온조, 흑체 교정 소스를 생산합니다.","(주)테솔은 Leyro Instruments 제품의 한국 내 공급과 견적, 기술 지원을 담당합니다."],"main":{"src":"/uploads/shop/1665627288/MicroBaw7Eodecalibraciw7MnavanzadoLCA50.png","alt":"Leyro LCA50 소형 교정용 항온조/드라이블럭","fit":"contain"},"ov":[["제조사","Leyro Instruments (스페인)"],["본사","스페인 마드리드"],["주요 제품","드라이블록, 액체 항온조, 흑체로"],["한국 공급","(주)테솔 (독점)"]],"famh":"Leyro Instruments 제품군","fam":[{"img":"/uploads/shop/1665627288/MicroBaw7Eodecalibraciw7MnavanzadoLCA50.png","alt":"Leyro LCA50 소형 교정용 항온조/드라이블럭","name":"액체 항온조","desc":"Leyro LCA50 소형 교정용 항온조/드라이블럭","href":"/brands/leyroinstruments?cat=liquid-bath"},{"img":"/uploads/shop/1612/2016222_lmp404.png","alt":"Leyro LMP40 압력 펌프","name":"압력 펌프","desc":"Leyro LMP40 압력 펌프","href":"/brands/leyroinstruments?cat=bench-pressure-pump"},{"img":"/uploads/shop/1616128399/lhc75.jpg","alt":"Leyro LHC75 드라이블럭","name":"드라이블럭","desc":"Leyro LHC75 드라이블럭","href":"/brands/leyroinstruments?cat=dry-block"}],"suph":"공급 및 기술 지원","sup":[["공급 자격","Leyro Instruments 한국 독점 공급 파트너"],["지원 범위","제품 선정, 견적, 납품, 기술 문의"],["지원 제외","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."],["문의","홈페이지 견적 문의 또는 대표전화"]],"indh":"주요 적용 분야","ind":[{"name":"제약"},{"name":"식품"},{"name":"화학"},{"name":"연구·교육"}],"faq":[["Leyro Instruments 제품의 한국 공급사는 어디입니까?","(주)테솔입니다. (주)테솔은 Leyro Instruments의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."],["Leyro Instruments는 어떤 제조사입니까?","Leyro Instruments는 스페인 마드리드 인근의 교정 장비 제조사입니다. 드라이블록 온도 교정기와 액체 항온조, 흑체 교정 소스를 생산합니다."],["견적은 어떻게 요청합니까?","홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."],["다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?","병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."]],"by":"작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 leyro.es"}
+{
+ "name": "Leyro Instruments",
+ "c1": "#9c205e",
+ "status": "한국 독점 공급 파트너",
+ "sub": "드라이블록 · 액체 항온조 · 흑체로",
+ "h2": "Leyro Instruments 교정 장비\n스페인 마드리드 본사",
+ "lead": [
+  "Leyro Instruments는 스페인 마드리드 인근 산세바스티안 데 로스 레예스에 본사를 둔 교정 장비 제조사입니다. 드라이블록과 소형 항온조, 흑체, 압력 컨트롤러와 교정 펌프를 제약·식품·화학 산업에 공급합니다.",
+  "(주)테솔은 Leyro Instruments 제품의 한국 내 공급과 견적, 기술 지원을 담당합니다."
+ ],
+ "main": {
+  "src": "img/leyro-assembly.webp",
+  "alt": "선반 위에서 조립·시험 중인 Leyro 교정기의 전자 회로부"
+ },
+ "ov": [
+  [
+   "제조사",
+   "Leyro Instruments (스페인)"
+  ],
+  [
+   "본사",
+   "스페인 마드리드주 산세바스티안 데 로스 레예스"
+  ],
+  [
+   "거점",
+   "바르셀로나 바달로나"
+  ],
+  [
+   "주요 제품",
+   "드라이블록, 소형 항온조, 흑체, 압력 컨트롤러, 교정 펌프"
+  ],
+  [
+   "한국 공급",
+   "(주)테솔 (독점)"
+  ],
+  [
+   "교정",
+   "(주)테솔 교정사업부 · KOLAS 공인교정기관(KC21-383)",
+   null,
+   1
+  ]
+ ],
+ "famh": "Leyro Instruments 제품군",
+ "fam": [
+  {
+   "img": "/uploads/shop/2029/lhc650_2.png",
+   "alt": "Leyro LHC650 드라이 블럭 교정기",
+   "name": "드라이블록",
+   "desc": "LHC40 · LHC75 · LHC400 · LHC650",
+   "href": "/brands/leyroinstruments?cat=dry-block"
+  },
+  {
+   "img": "/uploads/shop/1522136319/LCA30.png",
+   "alt": "Leyro LCA30 소형 교정용 항온조/드라이블럭",
+   "name": "소형 항온조",
+   "desc": "LCA30 · LCA50 · LCB30 · LCB50",
+   "href": "/brands/leyroinstruments?cat=liquid-bath"
+  },
+  {
+   "img": "/uploads/shop/1602467518/BB_small_front.png",
+   "alt": "Leyro LBB70 온도 교정 드라이블럭",
+   "name": "흑체",
+   "desc": "LBB70 · LBB90",
+   "href": "/brands/leyroinstruments?cat=blackbody"
+  },
+  {
+   "img": "/uploads/shop/1620/201633_ldt2000.PNG",
+   "alt": "Leyro LDT2000 정밀형 온도계",
+   "name": "기준 온도계",
+   "desc": "LDT2000 · LDT100",
+   "href": "/brands/leyroinstruments?cat=standard-thermometer"
+  },
+  {
+   "img": "/uploads/shop/2026/10/1793368608_c91dfe6bee0b80a90349_2x.webp",
+   "alt": "Leyro LPG800 정밀 압력 교정기",
+   "name": "압력 컨트롤러",
+   "desc": "LPG800 · LPG300",
+   "href": "/brands/leyroinstruments?cat=automatic-pressure-calibrator"
+  },
+  {
+   "img": "/uploads/shop/1607/1522113307_7965_LMP700.jpg",
+   "alt": "Leyro LMP700 압력펌프 (유압용)",
+   "name": "교정 펌프",
+   "desc": "LMP40 · LMP60 · LMP700 · LPC",
+   "href": "/brands/leyroinstruments?cat=bench-pressure-pump"
+  },
+  {
+   "img": "/uploads/shop/1596/IKA300.jpg",
+   "alt": "Leyro IKA300 정밀 압력 게이지",
+   "name": "정밀 압력 게이지",
+   "desc": "IKA200 · IKA300 · IKA500",
+   "href": "/brands/leyroinstruments?cat=precision-digital-pressure-gauge"
+  }
+ ],
+ "suph": "공급 및 기술 지원",
+ "sup": [
+  [
+   "공급 자격",
+   "Leyro Instruments 한국 독점 공급 파트너"
+  ],
+  [
+   "지원 범위",
+   "제품 선정, 견적, 납품, 기술 문의"
+  ],
+  [
+   "지원 제외",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다."
+  ],
+  [
+   "문의",
+   "홈페이지 견적 문의 또는 대표전화"
+  ]
+ ],
+ "indh": "주요 적용 분야",
+ "ind": [
+  {
+   "name": "제약"
+  },
+  {
+   "name": "식품"
+  },
+  {
+   "name": "화학"
+  },
+  {
+   "name": "연구·교육"
+  }
+ ],
+ "faq": [
+  [
+   "Leyro Instruments 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔입니다. (주)테솔은 Leyro Instruments의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."
+  ],
+  [
+   "Leyro Instruments는 어떤 제조사입니까?",
+   "Leyro Instruments는 스페인 마드리드 인근의 교정 장비 제조사입니다. 드라이블록 온도 교정기와 액체 항온조, 흑체 교정 소스를 생산합니다."
+  ],
+  [
+   "견적은 어떻게 요청합니까?",
+   "홈페이지 견적 문의에 모델명과 수량을 기재하면 담당자가 회신합니다. 모델이 정해지지 않은 경우 용도와 측정 조건을 기재하면 적합한 모델을 제안합니다."
+  ],
+  [
+   "다른 경로로 구입한 제품도 기술 지원을 받을 수 있습니까?",
+   "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."
+  ]
+ ],
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26 · 제조사 정보 출처 leyro.es",
+ "cath": [
+  "모델",
+  "교정 분야",
+  "범위",
+  "정확도 · 안정도"
+ ],
+ "feat": [
+  {
+   "name": "LHC650",
+   "use": "고온 온도 센서 교정",
+   "row": [
+    "온도 (드라이블록)",
+    "40 ~ 650 °C",
+    "0.3 °C, 안정도 0.05 °C"
+   ],
+   "img": "/uploads/shop/2029/lhc650_2.png",
+   "alt": "Leyro LHC650 드라이 블럭 교정기",
+   "links": [
+    [
+     "LHC650",
+     "/products/calibration/dry-block/leyro-lhc-650"
+    ]
+   ]
+  },
+  {
+   "name": "LCA30",
+   "use": "저온·상온 센서 교정",
+   "row": [
+    "온도 (소형 항온조 · 드라이블록)",
+    "−35 ~ 165 °C",
+    "±0.1 °C"
+   ],
+   "img": "/uploads/shop/1522136319/LCA30.png",
+   "alt": "Leyro LCA30 소형 교정용 항온조/드라이블럭",
+   "links": [
+    [
+     "LCA30",
+     "/products/calibration/liquid-bath/leyro-lca-30-50-3"
+    ]
+   ]
+  },
+  {
+   "name": "LPG800",
+   "use": "압력 계기 자동 교정",
+   "row": [
+    "압력 (컨트롤러)",
+    "게이지 −1 ~ 10 bar, 절대 최대 100 bar",
+    "0.01 % FS, 제어 안정도 0.003 % FS"
+   ],
+   "img": "/uploads/shop/2026/10/1793368608_c91dfe6bee0b80a90349_2x.webp",
+   "alt": "Leyro LPG800 정밀 압력 교정기",
+   "links": [
+    [
+     "LPG800",
+     "/products/calibration/automatic-pressure-calibrator/leyro-lpg-800"
+    ]
+   ]
+  },
+  {
+   "name": "LBB70",
+   "use": "적외선 온도계·열화상 카메라 점검",
+   "row": [
+    "적외선 온도 (흑체)",
+    "30 ~ 70 °C, 타깃 지름 57 mm",
+    "±0.3 °C, 안정도 ±0.05 °C"
+   ],
+   "img": "/uploads/shop/1602467518/BB_small_front.png",
+   "alt": "Leyro LBB70 온도 교정 드라이블럭",
+   "links": [
+    [
+     "LBB70",
+     "/products/calibration/blackbody/leyro-lbb-70"
+    ]
+   ]
+  }
+ ],
+ "sys": [],
+ "maker": {
+  "h": "제조사 Leyro Instruments",
+  "text": [
+   "Leyro Instruments는 스페인 마드리드주 산세바스티안 데 로스 레예스에 본사를, 바르셀로나 바달로나에 거점을 두고 있습니다. 온도와 압력 교정·측정 장비를 제약, 식품, 화학 산업에 공급합니다."
+  ],
+  "src": "출처: leyroinstruments.com 회사·연락처 페이지, 2026년 12월 확인"
+ },
+ "cat": 1,
+ "feath": "Leyro Instruments 대표 제품"
+}
