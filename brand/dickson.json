@@ -282,13 +282,11 @@
   "imgs": [
    {
     "src": "img/dickson-partner-2023.webp",
-    "alt": "2023년 APAC 파트너 미팅에서 Dickson 로고 벽 앞에 나란히 선 참석자들"
-   },
-   {
-    "src": "img/dickson-cophex-2025.webp",
-    "alt": "2025 COPHEX (주)테솔 부스의 Dickson 전시대 앞에 선 참석자들"
+    "alt": "2023년 APAC 파트너 미팅에서 Dickson 로고 벽 앞에 나란히 선 참석자들",
+    "ar": "1132/755"
    }
-  ]
+  ],
+  "side": 1
  },
  "cat": 1,
  "feath": "Dickson 대표 제품"

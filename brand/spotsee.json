@@ -9,8 +9,8 @@
   "(주)테솔은 SpotSee의 한국 공식 대리점으로, 제품 공급과 견적, 기술 지원을 담당합니다."
  ],
  "main": {
-  "src": "img/spotsee-cophex-2025.webp",
-  "alt": "2025 COPHEX SpotSee 부스에서 충격·기울기 인디케이터 전시대 뒤에 선 (주)테솔 직원들"
+  "src": "img/spotsee-building.webp",
+  "alt": "SpotSee 간판이 걸린 SpotSee 사업장 건물 외관"
  },
  "ov": [
   [
@@ -214,7 +214,15 @@
   "text": [
    "SpotSee는 텍사스·일리노이와 멕시코, 브라질, 영국에 시설 6곳을 두고 직원 251명이 일하며, 생산 시설은 미국·영국·멕시코에 있습니다. 62개국에 고객과 파트너 4,500곳 이상을 두고 있습니다."
   ],
-  "src": "출처: spotsee.io 회사 소개·연혁, 2026년 12월 확인"
+  "src": "출처: spotsee.io 회사 소개·연혁, 2026년 12월 확인",
+  "imgs": [
+   {
+    "src": "img/spotsee-cophex-2025.webp",
+    "alt": "2025 COPHEX SpotSee 부스에서 충격·기울기 인디케이터 전시대 뒤에 선 (주)테솔 직원들",
+    "ar": "960/640"
+   }
+  ],
+  "side": 1
  },
  "cat": 1,
  "feath": "SpotSee 대표 제품"

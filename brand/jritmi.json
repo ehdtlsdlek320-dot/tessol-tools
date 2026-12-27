@@ -9,8 +9,8 @@
   "(주)테솔은 JRI-TMI 제품의 한국 내 공급과 견적, 교정, 기술 지원을 담당합니다."
  ],
  "main": {
-  "src": "img/jritmi-hq-visit.webp",
-  "alt": "프랑스 몽펠리에 JRI-TMI(옛 TMI-Orion) 본사 입구 표지판 앞에 선 방문자와 임직원"
+  "src": "/uploads/editor/2026/11/1795918512_b23f0bf9d4b8c290c414.jpg",
+  "alt": "대형 멸균기 문을 여는 작업자"
  },
  "ov": [
   [
@@ -210,7 +210,15 @@
   "text": [
    "JRI-TMI(옛 TMI-Orion)는 1994년 설립되어 프랑스 몽펠리에에 본사를 두고 가혹 환경용 자율 내장형 데이터로거를 만듭니다. JRI와 함께 MMS(Metrology & Monitoring Solutions) 그룹에 속합니다."
   ],
-  "src": "출처: jri-tmi.com 회사 소개·연락처, 2026년 12월 확인"
+  "src": "출처: jri-tmi.com 회사 소개·연락처, 2026년 12월 확인",
+  "imgs": [
+   {
+    "src": "img/jritmi-hq-visit.webp",
+    "alt": "프랑스 몽펠리에 JRI-TMI(옛 TMI-Orion) 본사 입구 표지판 앞에 선 방문자와 임직원",
+    "ar": "1013/599"
+   }
+  ],
+  "side": 1
  },
  "cat": 1,
  "feath": "JRI-TMI 대표 제품"

@@ -120,8 +120,10 @@
   "imgs": [
    {
     "src": "img/baluntech-office-visit.webp",
-    "alt": "INON 로고가 걸린 Baluntech 사무실에서 나란히 선 방문자와 임직원"
+    "alt": "INON 로고가 걸린 Baluntech 사무실에서 나란히 선 방문자와 임직원",
+    "ar": "1280/959"
    }
-  ]
+  ],
+  "side": 1
  }
 }

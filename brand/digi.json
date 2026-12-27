@@ -257,9 +257,11 @@
   "imgs": [
    {
     "src": "img/digi-aiot-2025.webp",
-    "alt": "2025 AIoT 전시회의 TESSOL with DIGI 부스에서 Digi XBee 전시대를 살펴보는 관람객"
+    "alt": "2025 AIoT 전시회의 TESSOL with DIGI 부스에서 Digi XBee 전시대를 살펴보는 관람객",
+    "ar": "1280/960"
    }
-  ]
+  ],
+  "side": 1
  },
  "cat": 1,
  "feath": "Digi 대표 제품",
