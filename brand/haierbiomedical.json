@@ -3,14 +3,14 @@
  "c1": "#0056a6",
  "status": "한국 공식 파트너",
  "sub": "초저온 냉동고 · 의약품 냉장고 · 액체질소 보관",
- "h2": "Haier Biomedical 바이오메디컬 보관 장비\n초저온 냉동고부터 액체질소 보관까지",
+ "h2": "Haier Biomedical 보관 장비\n초저온 냉동고부터 액체질소 보관까지",
  "lead": [
   "Haier Biomedical(하이얼 바이오메디컬)은 2005년부터 바이오메디컬 보관 장비를 생산해 온 제조사입니다. 초저온 냉동고와 의약품 냉장고, 액체질소 보관 용기, 생물안전작업대를 135개 이상 국가와 지역에 공급합니다.",
   "(주)테솔은 Haier Biomedical 제품의 한국 내 공급과 견적, 설치, 기술 지원을 담당합니다."
  ],
  "main": {
-  "src": "/uploads/editor/2026/12/1798290871_d6531638dc9364f7f8ee.jpg",
-  "alt": "초저온 냉동고에서 시료 용기를 꺼내는 장갑 낀 손"
+  "src": "img/haier-bsc-lab.webp",
+  "alt": "실험실에 나란히 설치된 Haier Biomedical 생물안전작업대"
  },
  "ov": [
   [
@@ -220,5 +220,9 @@
   "src": "출처: haiermedical.com 회사 소개, 2026년 12월 확인"
  },
  "cat": 1,
- "feath": "Haier Biomedical 대표 제품"
+ "feath": "Haier Biomedical 대표 제품",
+ "top": {
+  "src": "img/haier-building.webp",
+  "alt": "외벽에 Haier 로고가 있는 Haier 사옥 건물 외관"
+ }
 }

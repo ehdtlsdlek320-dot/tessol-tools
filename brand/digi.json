@@ -3,7 +3,7 @@
  "c1": "#35631b",
  "status": "한국 독점 공급 파트너",
  "sub": "XBee 무선 모듈 · 셀룰러 라우터 · 게이트웨이",
- "h2": "Digi IoT 통신 장비\n1985년 설립, XBee 무선 모듈과 산업용 라우터",
+ "h2": "Digi IoT 통신 장비\nXBee 무선 모듈과 산업용 셀룰러 라우터",
  "lead": [
   "Digi International은 1985년 설립된 미국 미네소타주 홉킨스의 IoT 통신 장비 제조사입니다. XBee 무선 모듈과 산업용 셀룰러 라우터, 시리얼 서버, 임베디드 모듈 ConnectCore를 생산하며 나스닥(DGII)에 상장되어 있습니다.",
   "(주)테솔은 Digi 제품의 한국 내 공급과 견적, 교정, 기술 지원을 담당합니다."
@@ -256,5 +256,9 @@
   "src": "출처: digi.com 회사 연혁·소재지·품질 페이지, 2026년 12월 확인"
  },
  "cat": 1,
- "feath": "Digi 대표 제품"
+ "feath": "Digi 대표 제품",
+ "top": {
+  "src": "img/digi-hq.webp",
+  "alt": "미국 미네소타주 홉킨스에 있는 Digi International 본사 건물 항공 전경"
+ }
 }
