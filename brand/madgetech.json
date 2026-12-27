@@ -3,14 +3,14 @@
  "c1": "#1f3f7a",
  "status": "한국 독점 공급 파트너",
  "sub": "온도·습도·압력 데이터로거",
- "h2": "미국 데이터로거 전문 제조사\nMadgeTech",
+ "h2": "MadgeTech 데이터로거\n미국 본사 설계·생산, 100개국 공급",
  "lead": [
-  "MadgeTech(메지텍)는 1996년 설립된 미국의 데이터로거 전문 제조사입니다. 뉴햄프셔주 워너 본사에서 로거를 설계하고 조립·포장까지 한 건물 안에서 끝내며, 100개국 이상에 공급합니다.",
+  "MadgeTech(메지텍)는 1996년 설립된 미국 데이터로거 제조사입니다. 뉴햄프셔주 워너 본사에서 로거를 설계하고 조립·포장까지 한 건물 안에서 끝내며, 100개국 이상에 공급합니다.",
   "(주)테솔은 MadgeTech 제품의 한국 내 공급과 견적, 교정, 기술 지원을 담당합니다."
  ],
  "main": {
-  "src": "img/madgetech-lab.webp",
-  "alt": "MadgeTech 교정 시험실의 항온 챔버와 교정 장비"
+  "src": "img/madgetech-factory.webp",
+  "alt": "위에서 내려다본 MadgeTech 본사 생산 현장의 조립 작업대와 부품 선반"
  },
  "famh": "MadgeTech 제품군",
  "fam": [
@@ -43,8 +43,8 @@
    "href": "/brands/madgetech?cat=shock-logger"
   },
   {
-   "img": "/uploads/shop/2000/2017413_Titan_S8_Web_1%20copy-500x500.jpg",
-   "alt": "MadgeTech Titan S8 8채널 데이터 수집 시스템",
+   "img": "/uploads/shop/1587606677/90217300XSeriesX12RTDTemp.1.jpg",
+   "alt": "MadgeTech RTDTempX 다채널 RTD 온도 데이터로거",
    "name": "다채널 데이터로거",
    "desc": "RTDTempX · TCTempX · Titan S8",
    "href": "/brands/madgetech?cat=multichannel-logger"
@@ -347,51 +347,51 @@
    ]
   },
   {
-   "tag": "SHOCK300",
-   "title": "낙하와 적재 충격을 남기는\n3축 충격 데이터로거 Shock300",
-   "text": "충격 범위를 ±15 g, ±100 g, ±300 g 가운데 기록 전에 하나 정하고 1,000 Hz로 샘플링해 충격의 크기와 시점을 남깁니다. 충전식 리튬이온 배터리와 USB-C 인터페이스를 쓰며 IP64입니다.",
+   "tag": "TITAN S8",
+   "name": "Titan S8",
+   "use": "설비 점검 온도·전압·전류 동시 기록",
+   "title": "온도와 전기 신호를 함께 기록하는\n8채널 데이터 수집 시스템 Titan S8",
+   "text": "열전대, Pt100, 서미스터, 전압, 전류, 펄스를 8개 입력으로 받아 같은 시간축에 기록합니다. 5 in 컬러 터치스크린에서 PC 없이 채널을 설정하고 값을 확인합니다.",
    "spec": [
     [
-     "충격 범위",
-     "±15 g / ±100 g / ±300 g (기록당 1개)"
+     "입력",
+     "열전대 · Pt100 RTD · 서미스터 · 전압 · 전류 · 주파수·펄스"
     ],
     [
-     "분해능",
-     "0.02 g / 0.05 g / 0.2 g"
+     "채널",
+     "8채널"
     ],
     [
-     "샘플링",
-     "1,000 Hz, 3축"
+     "정확도",
+     "Pt100 ±0.1 °C (−200 ~ +400 °C)"
     ],
     [
-     "규격",
-     "86 × 43 × 33 mm, 227 g, IP64"
+     "메모리",
+     "1.8 GB, 세션당 최대 5,000,000개"
     ],
     [
-     "통신",
-     "USB-C 케이블 (포함)"
+     "연결",
+     "Wi-Fi 동글, USB-이더넷 어댑터, USB"
     ]
+   ],
+   "row": [
+    "온도 · 전압 · 전류 (8채널)",
+    "Pt100 −200 ~ +850 °C, −0.5 ~ 12 V, −5 ~ 50 mA",
+    "Pt100 ±0.1 °C (−200 ~ +400 °C)",
+    "USB · Wi-Fi · 이더넷"
    ],
    "links": [
     [
-     "Shock300",
-     "/products/logger/shock-logger/madgetech-shock300"
+     "Titan S8",
+     "/products/logger/multichannel-logger/madgetech-titan-s8"
     ],
     [
-     "충격 데이터로거 전체",
-     "/brands/madgetech?cat=shock-logger"
+     "다채널 데이터로거 전체",
+     "/brands/madgetech?cat=multichannel-logger"
     ]
    ],
-   "img": "/uploads/shop/1576112923/Shock300web.jpg",
-   "alt": "MadgeTech Shock300 3축 충격 데이터로거 본체",
-   "name": "Shock300",
-   "use": "운송·낙하 충격",
-   "row": [
-    "3축 충격",
-    "±15 / ±100 / ±300 g",
-    "±0.3 / ±2.0 / ±6.0 g",
-    "USB-C"
-   ]
+   "img": "/uploads/shop/2000/2017413_Titan_S8_Web_1%20copy-500x500.jpg",
+   "alt": "MadgeTech Titan S8 8채널 데이터 수집 시스템 본체와 터치스크린"
   }
  ],
  "sysh": "MadgeTech 시스템 구성",
