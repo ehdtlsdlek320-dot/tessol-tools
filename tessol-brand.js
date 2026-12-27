@@ -77,7 +77,7 @@
     + '.tbi-sy b{display:block;font-size:19px;font-weight:700;color:#10202d;line-height:1.4}.tbi-sy p{font-size:15px;color:#4a5763;line-height:1.6;margin-top:8px}'
     + '.tbi-tb.tbi-ap thead th{width:auto;font-size:15px;white-space:normal}.tbi-tb.tbi-ap tbody th{background:none;width:20%;font-size:17px;white-space:normal}.tbi-tb.tbi-ap td{width:40%}'
     + '.tbi-mk{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;margin-bottom:34px}.tbi-mk .im{position:relative;aspect-ratio:3/2;overflow:hidden;background:#eef2f5}.tbi-mk .im+.im{aspect-ratio:auto}.tbi-mk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}'
-    + '.tbi-mt{max-width:860px;font-size:17px;color:#2c3a47;margin-bottom:28px!important}'
+    + '.tbi-mk.w1{grid-template-columns:minmax(0,1fr)}.tbi-mk.w1 .im{aspect-ratio:3/1}.tbi-mt{max-width:860px;font-size:17px;color:#2c3a47;margin-bottom:28px!important}'
     + '.tbi-bot{padding:8px 0 76px}'
     + '.tbi-i{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.tbi-i.n4{grid-template-columns:repeat(4,minmax(0,1fr))}.tbi-i.n3{grid-template-columns:repeat(3,minmax(0,1fr))}'
     + '.tbi-i .im{aspect-ratio:4/3;overflow:hidden;background:#eef2f5}.tbi-i img{width:100%;height:100%;object-fit:cover;display:block}.tbi-i b{display:block;margin-top:12px;font-size:16px;font-weight:700}'
@@ -143,7 +143,7 @@
   function maker(d) {
     var m = d.maker; if (!m) return '';
     var h = '<div class="tbi-s"><h3>' + esc(m.h || ('제조사 ' + d.name)) + '</h3>';
-    if (m.imgs && m.imgs.length) { h += '<div class="tbi-mk">'; m.imgs.forEach(function (x) { h += '<div class="im">' + img(x) + '</div>'; }); h += '</div>'; }
+    if (m.imgs && m.imgs.length) { h += '<div class="tbi-mk' + (m.wide ? ' w1' : '') + '">'; m.imgs.forEach(function (x) { h += '<div class="im">' + img(x) + '</div>'; }); h += '</div>'; }
     if (m.text) h += '<p class="tbi-mt">' + esc(m.text) + '</p>';
     if (d.ov && d.ov.length) h += rows(d.ov, 1);
     return h + (m.src ? '<p class="tbi-src">' + esc(m.src) + '</p>' : '') + '</div>';
