@@ -228,7 +228,15 @@
    "img": "img/madgetech-hitemp140-lineup.webp",
    "alt": "프로브 길이가 다른 MadgeTech HiTemp140 고온 데이터로거 네 가지",
    "wb": 1,
-   "tall": 1
+   "tall": 1,
+   "name": "HiTemp140",
+   "use": "멸균기·오븐 고온 공정 온도",
+   "row": [
+    "온도 (RTD 프로브)",
+    "−200 ~ +260 °C",
+    "±0.1 °C (+20 ~ +140 °C)",
+    "IFC400 · IFC406"
+   ]
   },
   {
    "tag": "PR140",
@@ -269,7 +277,15 @@
     ]
    ],
    "img": "/uploads/shop/2026/12/1797383515_57ab85f5e75cb84972bb_2x.webp",
-   "alt": "MadgeTech PR140 고온 압력 데이터로거 본체"
+   "alt": "MadgeTech PR140 고온 압력 데이터로거 본체",
+   "name": "PR140",
+   "use": "증기 멸균·레토르트 압력",
+   "row": [
+    "압력",
+    "0 ~ 5 bar",
+    "±0.03 bar (+20 ~ +140 °C)",
+    "IFC400 · IFC406"
+   ]
   },
   {
    "tag": "RHTEMP101A · TEMP101A",
@@ -320,6 +336,14 @@
      "src": "/uploads/shop/351/Temp101Aweb1.jpg",
      "alt": "MadgeTech Temp101A 소형 온도 데이터로거"
     }
+   ],
+   "name": "RHTemp101A",
+   "use": "창고·실험실·운송 온습도",
+   "row": [
+    "온도 · 습도",
+    "−40 ~ +80 °C, 0 ~ 95 %RH",
+    "±0.5 °C, ±3.0 %RH",
+    "IFC200"
    ]
   },
   {
@@ -359,7 +383,15 @@
     ]
    ],
    "img": "/uploads/shop/1576112923/Shock300web.jpg",
-   "alt": "MadgeTech Shock300 3축 충격 데이터로거 본체"
+   "alt": "MadgeTech Shock300 3축 충격 데이터로거 본체",
+   "name": "Shock300",
+   "use": "운송·낙하 충격",
+   "row": [
+    "3축 충격",
+    "±15 / ±100 / ±300 g",
+    "±0.3 / ±2.0 / ±6.0 g",
+    "USB-C"
+   ]
   }
  ],
  "sysh": "MadgeTech 시스템 구성",
@@ -394,5 +426,13 @@
  "top": {
   "src": "img/madgetech-sign.webp",
   "alt": "MadgeTech 로고가 새겨진 본사 화강암 표지석"
- }
+ },
+ "cat": 1,
+ "cath": [
+  "모델",
+  "측정 항목",
+  "측정 범위",
+  "정확도",
+  "PC 연결"
+ ]
 }

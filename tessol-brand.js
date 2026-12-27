@@ -77,7 +77,7 @@
     + '.tbi-sy b{display:block;font-size:19px;font-weight:700;color:#10202d;line-height:1.4}.tbi-sy p{font-size:15px;color:#4a5763;line-height:1.6;margin-top:8px}'
     + '.tbi-tb.tbi-ap thead th{width:auto;font-size:15px;white-space:normal}.tbi-tb.tbi-ap tbody th{background:none;width:20%;font-size:17px;white-space:normal}.tbi-tb.tbi-ap td{width:40%}'
     + '.tbi-mk{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;margin-bottom:34px}.tbi-mk .im{position:relative;aspect-ratio:3/2;overflow:hidden;background:#eef2f5}.tbi-mk .im+.im{aspect-ratio:auto}.tbi-mk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}'
-    + '.tbi-tp{position:relative;aspect-ratio:3/1;overflow:hidden;background:#eef2f5;margin-top:44px}.tbi-tp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}@media (max-width:991px){.tbi-tp{margin-top:0;width:100vw;margin-left:calc(50% - 50vw);aspect-ratio:5/2}.tbi.tp .tbi-ph{order:0;width:auto;margin-left:0}}.tbi-mk.w1{grid-template-columns:minmax(0,1fr)}.tbi-mk.w1 .im{aspect-ratio:3/1}.tbi-mt{max-width:860px;font-size:17px;color:#2c3a47;margin-bottom:28px!important}'
+    + '.tbi-tp{position:relative;aspect-ratio:3/1;overflow:hidden;background:#eef2f5;margin-top:44px}.tbi-tp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}@media (max-width:991px){.tbi-tp{margin-top:0;width:100vw;margin-left:calc(50% - 50vw);aspect-ratio:5/2}.tbi.tp .tbi-ph{order:0;width:auto;margin-left:0}}.tbi-cg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-bottom:34px}.tbi-cg a{display:block;color:inherit!important}.tbi-cg .im{aspect-ratio:1;border:1px solid #d3dae0;background:#fff;display:flex;align-items:center;justify-content:center;padding:26px}.tbi-cg .im img{max-width:100%;max-height:100%;object-fit:contain}.tbi-cg b{display:block;margin-top:14px;font-size:19px;font-weight:700;color:#10202d}.tbi-cg p{font-size:15.5px;color:#4a5763;line-height:1.55;margin-top:4px}.tbi-tb.tbi-ct thead th{width:auto;white-space:normal;font-size:15px}.tbi-tb.tbi-ct tbody th{background:none;width:17%;white-space:nowrap}.tbi-tb.tbi-ct td{width:auto}@media (max-width:991px){.tbi-cg{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.tbi-cg .im{padding:14px}.tbi-cg b{font-size:17px}.tbi-cg p{font-size:14.5px}.tbi-tb.tbi-ct,.tbi-tb.tbi-ct tbody{display:block}.tbi-tb.tbi-ct thead{display:none}.tbi-tb.tbi-ct tr{display:block;padding:14px 0;border-bottom:1px solid #d3dae0}.tbi-tb.tbi-ct th,.tbi-tb.tbi-ct td{display:block;width:auto;border:0;padding:2px 0}.tbi-tb.tbi-ct tbody th{font-size:17px}.tbi-tb.tbi-ct td:before{content:attr(data-l);display:inline-block;min-width:76px;font-size:13px;font-weight:700;color:#6b7783}}.tbi-mk.w1{grid-template-columns:minmax(0,1fr)}.tbi-mk.w1 .im{aspect-ratio:3/1}.tbi-mt{max-width:860px;font-size:17px;color:#2c3a47;margin-bottom:28px!important}'
     + '.tbi-bot{padding:8px 0 76px}'
     + '.tbi-i{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.tbi-i.n4{grid-template-columns:repeat(4,minmax(0,1fr))}.tbi-i.n3{grid-template-columns:repeat(3,minmax(0,1fr))}'
     + '.tbi-i .im{aspect-ratio:4/3;overflow:hidden;background:#eef2f5}.tbi-i img{width:100%;height:100%;object-fit:cover;display:block}.tbi-i b{display:block;margin-top:12px;font-size:16px;font-weight:700}'
@@ -109,13 +109,14 @@
 
   /* 확장 구성(선택 칸): stats 수치 띠, feat 대표 제품, sys 시스템 구성, app 적용 표, maker 제조사 */
   function stats(d) {
-    if (!d.stats || !d.stats.length) return '';
+    if (!d.stats || !d.stats.length || d.cat) return '';
     var h = '<div class="tbi-st">';
     d.stats.forEach(function (x) { h += '<div><b>' + esc(x[0]) + (x[2] ? '<small>' + esc(x[2]) + '</small>' : '') + '</b><span>' + esc(x[1]) + '</span></div>'; });
     return h + '</div>' + (d.statsrc ? '<p class="tbi-src">' + esc(d.statsrc) + '</p>' : '');
   }
   function feat(d) {
     if (!d.feat || !d.feat.length) return '';
+    if (d.cat) return featCat(d);
     var h = '<div class="tbi-s"><h3>' + esc(d.feath || (d.name + ' 대표 제품')) + '</h3>';
     d.feat.forEach(function (f, i) {
       var ims = f.imgs || (f.img ? [{ src: f.img, alt: f.alt }] : []);
@@ -128,8 +129,17 @@
     });
     return h + '</div>';
   }
+  function featCat(d) { /* 카탈로그형: 사진 칸 + 비교표 */
+    var h = '<div class="tbi-s"><h3>' + esc(d.feath || (d.name + ' 대표 제품')) + '</h3><div class="tbi-cg">';
+    d.feat.forEach(function (f) { var m = f.imgs ? f.imgs[0] : { src: f.img, alt: f.alt }; h += '<a href="' + esc(f.links[0][1]) + '"><div class="im">' + img(m) + '</div><b>' + esc(f.name) + '</b><p>' + esc(f.use) + '</p></a>'; });
+    h += '</div><table class="tbi-tb tbi-ct"><thead><tr>'; (d.cath || []).forEach(function (x) { h += '<th scope="col">' + esc(x) + '</th>'; });
+    h += '</tr></thead><tbody>';
+    d.feat.forEach(function (f) { h += '<tr><th scope="row"><a href="' + esc(f.links[0][1]) + '">' + esc(f.name) + '</a></th>'; f.row.forEach(function (c, i) { h += '<td data-l="' + esc(d.cath[i + 1]) + '">' + esc(c) + '</td>'; }); h += '</tr>'; });
+    return h + '</tbody></table></div>';
+  }
   function sys(d) {
     if (!d.sys || !d.sys.length) return '';
+    if (d.cat) return '<div class="tbi-s"><h3>' + esc(d.sysh || '시스템 구성') + '</h3>' + rows(d.sys.map(function (x) { return [x.name, x.desc]; })) + '</div>';
     var h = '<div class="tbi-s"><h3>' + esc(d.sysh || '시스템 구성') + '</h3><div class="tbi-sy n' + d.sys.length + '">';
     d.sys.forEach(function (x, i) { h += '<div><i>' + (i < 9 ? '0' : '') + (i + 1) + ' ' + esc(x.step) + '</i><div class="im">' + img({ src: x.img, alt: x.alt }) + '</div><b>' + esc(x.name) + '</b><p>' + esc(x.desc) + '</p></div>'; });
     return h + '</div></div>';
