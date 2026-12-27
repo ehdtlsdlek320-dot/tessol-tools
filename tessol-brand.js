@@ -58,6 +58,25 @@
     + '.tbi-f .im img{max-width:100%;max-height:100%;object-fit:contain;mix-blend-mode:multiply}'
     + '.tbi-f b{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:19px;font-weight:700;margin:16px 0 4px;color:#10202d;line-height:1.4;padding-bottom:10px;border-bottom:1px solid #10202d}.tbi-f b:after{content:"\\2192";font-weight:400}'
     + '.tbi-f p{font-size:15.5px;color:#4a5763;line-height:1.6;margin-top:10px}'
+    /* 확장 구성: 수치 띠 · 대표 제품 · 시스템 구성 · 적용 표 · 제조사 */
+    + '.tbi-st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid #10202d;border-bottom:1px solid #d3dae0}.tbi-st>div{padding:30px 28px 28px;border-left:1px solid #d3dae0}.tbi-st>div:first-child{border-left:0;padding-left:0}'
+    + '.tbi-st b{display:block;font-size:46px;line-height:1.1;font-weight:800;letter-spacing:-.04em;color:#10202d}.tbi-st b small{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-left:3px}.tbi-st span{display:block;margin-top:10px;font-size:15.5px;color:#4a5763;line-height:1.5}'
+    + '.tbi-src{margin-top:12px!important;font-size:13px;color:#6b7783}'
+    + '.tbi-ft{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:28px;background:#f4f6f8}.tbi-ft+.tbi-ft{margin-top:20px}'
+    + '.tbi-ft .v{position:relative;min-height:440px;display:flex;align-items:center;justify-content:center;padding:44px;overflow:hidden}.tbi-ft .v img{max-width:100%;max-height:350px;object-fit:contain}'
+    + '.tbi-ft .v.cv{padding:0;background:#fff}.tbi-ft .v.cv img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover}.tbi-ft .v.tri{gap:10px;padding:44px 34px}.tbi-ft .v.tri img{flex:1 1 0;min-width:0;max-height:230px}'
+    + '.tbi-ft .x{padding:52px 56px;display:flex;flex-direction:column;justify-content:center}.tbi-ft.r .v{order:2}'
+    + '.tbi-ft .e{font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--c1);margin-bottom:14px}'
+    + '.tbi-ft h4{font-size:29px;line-height:1.34;font-weight:800;letter-spacing:-.03em;color:#10202d;margin-bottom:16px}.tbi-ft .x>p{font-size:16.5px;color:#2c3a47;margin-bottom:22px}'
+    + '.tbi-ft dl{margin:0;border-top:1px solid #10202d}.tbi-ft dl div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid #d3dae0;font-size:15.5px;line-height:1.55}.tbi-ft dt{font-weight:700;color:#10202d}.tbi-ft dd{margin:0;color:#2c3a47}'
+    + '.tbi-ft .ln{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:24px}.tbi-ft .ln a{font-size:15.5px;font-weight:700;color:#10202d!important;border-bottom:1px solid #10202d;padding-bottom:2px}.tbi-ft .ln a:after{content:" \\2192";font-weight:400}'
+    + '.tbi-ft.dk{background:#0d1b2a}.tbi-ft.dk h4,.tbi-ft.dk dt{color:#fff}.tbi-ft.dk .x>p,.tbi-ft.dk dd{color:#c5d0da}.tbi-ft.dk .e{color:#8fb4d9}.tbi-ft.dk dl{border-top-color:#fff}.tbi-ft.dk dl div{border-bottom-color:#2b3b4d}.tbi-ft.dk .ln a{color:#fff!important;border-bottom-color:#fff}'
+    + '.tbi-sy{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid #10202d}.tbi-sy>div{padding:26px 26px 30px;border-left:1px solid #d3dae0;border-bottom:1px solid #d3dae0}.tbi-sy>div:first-child{border-left:0;padding-left:0}'
+    + '.tbi-sy i{display:block;font-style:normal;font-size:14px;font-weight:700;letter-spacing:.12em;color:var(--c1)}.tbi-sy .im{height:150px;display:flex;align-items:center;justify-content:center;margin:14px 0 18px}.tbi-sy .im img{max-height:150px;max-width:78%;object-fit:contain}'
+    + '.tbi-sy b{display:block;font-size:19px;font-weight:700;color:#10202d;line-height:1.4}.tbi-sy p{font-size:15px;color:#4a5763;line-height:1.6;margin-top:8px}'
+    + '.tbi-tb.tbi-ap thead th{width:auto;font-size:15px;white-space:normal}.tbi-tb.tbi-ap tbody th{background:none;width:20%;font-size:17px;white-space:normal}.tbi-tb.tbi-ap td{width:40%}'
+    + '.tbi-mk{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;margin-bottom:34px}.tbi-mk .im{position:relative;aspect-ratio:3/2;overflow:hidden;background:#eef2f5}.tbi-mk .im+.im{aspect-ratio:auto}.tbi-mk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}'
+    + '.tbi-mt{max-width:860px;font-size:17px;color:#2c3a47;margin-bottom:28px!important}'
     + '.tbi-bot{padding:8px 0 76px}'
     + '.tbi-i{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.tbi-i.n4{grid-template-columns:repeat(4,minmax(0,1fr))}.tbi-i.n3{grid-template-columns:repeat(3,minmax(0,1fr))}'
     + '.tbi-i .im{aspect-ratio:4/3;overflow:hidden;background:#eef2f5}.tbi-i img{width:100%;height:100%;object-fit:cover;display:block}.tbi-i b{display:block;margin-top:12px;font-size:16px;font-weight:700}'
@@ -74,7 +93,7 @@
     + '.tbi-tb,.tbi-tb tbody,.tbi-tb tr{display:block}.tbi-tb tr{display:grid;grid-template-columns:104px minmax(0,1fr)}.tbi-tb th,.tbi-tb td,.tbi-tb.w2 td{width:auto;padding:12px 12px;font-size:15px}.tbi-tb th{white-space:normal}'
     + '.tbi-s{padding-top:46px}.tbi-s>h3{font-size:21px;margin-bottom:16px}.tbi-f,.tbi-f.n4,.tbi-f.n2{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid #d3dae0}.tbi-f a{display:grid;grid-template-columns:104px minmax(0,1fr);column-gap:16px;padding:14px 0;border-bottom:1px solid #d3dae0;align-content:center}.tbi-f .im{grid-row:1/3;aspect-ratio:1;padding:10px}.tbi-f b{font-size:17px;margin:0;padding:0;border:0;align-self:end}.tbi-f p{font-size:14.5px;margin-top:2px}'
     + '.tbi-bot{padding:0 0 48px}.tbi-i,.tbi-i.n4,.tbi-i.n3{grid-template-columns:repeat(2,minmax(0,1fr))}.tbi-q>div{grid-template-columns:minmax(0,1fr);gap:8px;padding:18px 0}.tbi-q h4{font-size:17px}.tbi-q p{font-size:15.5px}.tbi-end{margin-top:44px}'
-    + '.tbi-c{padding:26px 0 18px;gap:6px 12px}.tbi-c h2{font-size:23px;flex:1 0 100%}.tbi-c a{margin-left:auto}}';
+    + '.tbi-st{grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:0}.tbi-st>div,.tbi-st>div:first-child{padding:20px 12px 18px 0;border-left:0;border-bottom:1px solid #d3dae0}.tbi-st b{font-size:32px}.tbi-st b small{font-size:17px}.tbi-st span{font-size:14px;margin-top:6px}.tbi-ft{grid-template-columns:minmax(0,1fr);margin-left:calc(50% - 50vw);width:100vw;margin-top:20px}.tbi-ft .v{min-height:0;height:260px;padding:28px}.tbi-ft .v img{max-height:204px}.tbi-ft .v.tri{padding:28px 16px 32px}.tbi-ft .v.tri img{max-height:150px}.tbi-ft.r .v{order:0}.tbi-ft .x{padding:28px 20px 34px}.tbi-ft h4{font-size:23px;margin-bottom:12px}.tbi-ft .x>p{font-size:15.5px;margin-bottom:18px}.tbi-ft dl div{grid-template-columns:86px minmax(0,1fr);font-size:14.5px}.tbi-ft .ln{margin-top:20px}.tbi-sy{grid-template-columns:minmax(0,1fr)}.tbi-sy>div,.tbi-sy>div:first-child{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:16px;padding:16px 0;border-left:0}.tbi-sy .im{grid-row:1/4;height:96px;margin:0}.tbi-sy .im img{max-height:86px;max-width:100%}.tbi-sy i{font-size:12.5px;align-self:end}.tbi-sy b{font-size:17px}.tbi-sy p{font-size:14.5px;margin-top:2px}.tbi-tb.tbi-ap,.tbi-tb.tbi-ap tbody{display:block}.tbi-tb.tbi-ap thead{display:none}.tbi-tb.tbi-ap tr{display:block;padding:14px 0;border-bottom:1px solid #d3dae0}.tbi-tb.tbi-ap th,.tbi-tb.tbi-ap td{display:block;width:auto;border:0;padding:2px 0}.tbi-tb.tbi-ap td:before{content:attr(data-l);display:block;font-size:13px;font-weight:700;color:#6b7783;margin-top:8px}.tbi-mk{grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:22px}.tbi-mk .im+.im{aspect-ratio:3/2}.tbi-mt{font-size:16px}.tbi-c{padding:26px 0 18px;gap:6px 12px}.tbi-c h2{font-size:23px;flex:1 0 100%}.tbi-c a{margin-left:auto}}';
 
   function css() { if (document.getElementById('tbi-css')) return; var s = document.createElement('style'); s.id = 'tbi-css'; s.textContent = CSS; document.head.appendChild(s); }
   function U(p) { return /^(\/|https?:)/.test(p) ? p : BASE + p; }
@@ -85,6 +104,48 @@
     function cell(r) { var v = esc(r[1]); if (r[2] && /^https:\/\//.test(r[2])) v = '<a href="' + esc(r[2]) + '" target="_blank" rel="noopener">' + v + ' \u2197</a>'; return '<th scope="row">' + esc(r[0]) + '</th><td' + (r.w ? ' colspan="3"' : '') + '>' + v + '</td>'; }
     for (i = 0; i < a.length; i++) { r = a[i]; if (two && a[i + 1] && !r[3] && !a[i + 1][3]) { h += '<tr>' + cell(r) + cell(a[i + 1]) + '</tr>'; i++; } else { r = r.slice(); if (two) r.w = 1; h += '<tr>' + cell(r) + '</tr>'; } }
     return h + '</tbody></table>';
+  }
+
+  /* 확장 구성(선택 칸): stats 수치 띠, feat 대표 제품, sys 시스템 구성, app 적용 표, maker 제조사 */
+  function stats(d) {
+    if (!d.stats || !d.stats.length) return '';
+    var h = '<div class="tbi-st">';
+    d.stats.forEach(function (x) { h += '<div><b>' + esc(x[0]) + (x[2] ? '<small>' + esc(x[2]) + '</small>' : '') + '</b><span>' + esc(x[1]) + '</span></div>'; });
+    return h + '</div>' + (d.statsrc ? '<p class="tbi-src">' + esc(d.statsrc) + '</p>' : '');
+  }
+  function feat(d) {
+    if (!d.feat || !d.feat.length) return '';
+    var h = '<div class="tbi-s"><h3>' + esc(d.feath || (d.name + ' 대표 제품')) + '</h3>';
+    d.feat.forEach(function (f, i) {
+      var ims = f.imgs || (f.img ? [{ src: f.img, alt: f.alt }] : []);
+      h += '<div class="tbi-ft' + (i % 2 ? ' r' : '') + (f.dark ? ' dk' : '') + '"><div class="v' + (f.cover ? ' cv' : ims.length > 1 ? ' tri' : '') + '">';
+      ims.forEach(function (m) { h += img(m); });
+      h += '</div><div class="x">' + (f.tag ? '<span class="e">' + esc(f.tag) + '</span>' : '') + '<h4>' + rich(f.title) + '</h4><p>' + esc(f.text) + '</p>';
+      if (f.spec && f.spec.length) { h += '<dl>'; f.spec.forEach(function (r) { h += '<div><dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd></div>'; }); h += '</dl>'; }
+      if (f.links && f.links.length) { h += '<div class="ln">'; f.links.forEach(function (l) { h += '<a href="' + esc(l[1]) + '">' + esc(l[0]) + '</a>'; }); h += '</div>'; }
+      h += '</div></div>';
+    });
+    return h + '</div>';
+  }
+  function sys(d) {
+    if (!d.sys || !d.sys.length) return '';
+    var h = '<div class="tbi-s"><h3>' + esc(d.sysh || '시스템 구성') + '</h3><div class="tbi-sy">';
+    d.sys.forEach(function (x, i) { h += '<div><i>' + (i < 9 ? '0' : '') + (i + 1) + ' ' + esc(x.step) + '</i><div class="im">' + img({ src: x.img, alt: x.alt }) + '</div><b>' + esc(x.name) + '</b><p>' + esc(x.desc) + '</p></div>'; });
+    return h + '</div></div>';
+  }
+  function app(d) {
+    if (!d.app || !d.app.length) return '';
+    var H = d.apph || ['분야', '감시 대상', '주요 구성'], h = '<div class="tbi-s"><h3>' + esc(d.indh || '주요 적용 분야') + '</h3><table class="tbi-tb tbi-ap"><thead><tr><th scope="col">' + esc(H[0]) + '</th><th scope="col">' + esc(H[1]) + '</th><th scope="col">' + esc(H[2]) + '</th></tr></thead><tbody>';
+    d.app.forEach(function (r) { h += '<tr><th scope="row">' + esc(r[0]) + '</th><td data-l="' + esc(H[1]) + '">' + esc(r[1]) + '</td><td data-l="' + esc(H[2]) + '">' + esc(r[2]) + '</td></tr>'; });
+    return h + '</tbody></table></div>';
+  }
+  function maker(d) {
+    var m = d.maker; if (!m) return '';
+    var h = '<div class="tbi-s"><h3>' + esc(m.h || ('제조사 ' + d.name)) + '</h3>';
+    if (m.imgs && m.imgs.length) { h += '<div class="tbi-mk">'; m.imgs.forEach(function (x) { h += '<div class="im">' + img(x) + '</div>'; }); h += '</div>'; }
+    if (m.text) h += '<p class="tbi-mt">' + esc(m.text) + '</p>';
+    if (d.ov && d.ov.length) h += rows(d.ov, 1);
+    return h + (m.src ? '<p class="tbi-src">' + esc(m.src) + '</p>' : '') + '</div>';
   }
 
   function html(k, d) {
@@ -103,18 +164,22 @@
     if (d.main) h += '<div class="tbi-ph' + (d.main.fit === 'contain' ? ' ct' : '') + '">' + img(d.main) + '</div>';
     h += '</div>';
     /* 3. 개요 표 */
-    if (d.ov && d.ov.length) h += rows(d.ov, 1);
+    h += stats(d);
+    if (d.ov && d.ov.length && !d.maker) h += rows(d.ov, 1);
+    h += feat(d) + sys(d);
     /* 4. 제품군 */
     if (d.fam && d.fam.length) {
-      h += '<div class="tbi-s"><h3>' + esc(d.famh || (d.name + ' 제품군')) + '</h3><div class="tbi-f n' + d.fam.length + '">';
+      h += '<div class="tbi-s"><h3>' + esc(d.famh || (d.name + ' 제품군')) + '</h3><div class="tbi-f n' + (d.fam.length > 4 ? 4 : d.fam.length) + '">';
       d.fam.forEach(function (f) { h += '<a href="' + esc(f.href) + '"><div class="im">' + img({ src: f.img, alt: f.alt || f.name }) + '</div><b>' + esc(f.name) + '</b>' + (f.desc ? '<p>' + esc(f.desc) + '</p>' : '') + '</a>'; });
       h += '</div></div>';
     }
+    h += maker(d);
     h += '<div class="tbi-end" id="tbi-list"></div></div></section>';
     /* 아래쪽(제품 목록 뒤) */
     var t = '<section class="tbi tbi-bot"' + st + '><div class="container">', h0 = h; h = '';
+    h += app(d);
     if (d.sup && d.sup.length) h += '<div class="tbi-s"><h3>' + esc(d.suph || '공급 및 기술 지원') + '</h3>' + rows(d.sup) + '</div>';
-    if (d.ind && d.ind.length) {
+    if (d.ind && d.ind.length && !d.app) {
       var pic = d.ind.every(function (x) { return x.src; });
       h += '<div class="tbi-s"><h3>' + esc(d.indh || '주요 적용 분야') + '</h3>';
       if (pic) { h += '<div class="tbi-i n' + d.ind.length + '">'; d.ind.forEach(function (x) { h += '<div><div class="im">' + img({ src: x.src, alt: x.alt || (x.name + ' 현장') }) + '</div><b>' + esc(x.name) + '</b></div>'; }); h += '</div>'; }
