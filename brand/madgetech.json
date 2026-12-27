@@ -225,16 +225,9 @@
      "/brands/madgetech?cat=temperature-logger"
     ]
    ],
-   "imgs": [
-    {
-     "src": "/uploads/shop/2026/12/1797383485_1ae3eaa11f6a32f07033_2x.webp",
-     "alt": "MadgeTech HiTemp140 고온 온도 데이터로거 본체"
-    },
-    {
-     "src": "/uploads/shop/2026/12/1797383502_fc0f201607932ccf5e9d_2x.webp",
-     "alt": "MadgeTech HiTemp140-PT 굽힘 프로브 데이터로거"
-    }
-   ]
+   "img": "img/madgetech-hitemp-scene.webp",
+   "alt": "멸균기 트레이 앞에 놓인 MadgeTech HiTemp140과 HiTemp140-PT 고온 데이터로거",
+   "cover": 1
   },
   {
    "tag": "PR140",
