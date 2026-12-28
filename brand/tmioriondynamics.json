@@ -1,21 +1,21 @@
 {
- "name": "TMI-Orion Dynamics",
+ "name": "TMI-SubAxis",
  "c1": "#10578f",
  "status": "한국 독점 공급 파트너",
  "sub": "수중 전동 매니퓰레이터 · 액추에이터",
- "h2": "TMI-Orion Dynamics 수중 액추에이터\n수심 600 m급 ROV 매니퓰레이터",
+ "h2": "TMI-SubAxis 수중 액추에이터\n수심 600 m급 ROV 매니퓰레이터",
  "lead": [
-  "TMI-Orion Dynamics는 프랑스 몽펠리에에서 ROV용 전동 매니퓰레이터 암과 리니어·로터리 액추에이터를 설계·제조합니다. JRI-TMI의 수중 로봇 사업부이며, 현재 제조사 사이트에서는 TMI-SubAxis라는 이름을 씁니다.",
-  "(주)테솔은 TMI-Orion Dynamics 제품의 한국 내 공급과 견적, 기술 지원을 담당합니다."
+  "TMI-SubAxis는 프랑스 몽펠리에에서 ROV용 전동 매니퓰레이터 암과 리니어·로터리 액추에이터를 설계·제조합니다. JRI-TMI의 수중 로봇 사업부입니다.",
+  "(주)테솔은 TMI-SubAxis 제품의 한국 내 공급과 견적, 기술 지원을 담당합니다."
  ],
  "main": {
   "src": "img/tmid-actuators.webp",
-  "alt": "작업대 위에 나란히 놓인 TMI-Orion Dynamics 수중 전동 액추에이터"
+  "alt": "작업대 위에 나란히 놓인 TMI-SubAxis 수중 전동 액추에이터"
  },
  "ov": [
   [
    "제조사",
-   "TMI-Orion Dynamics · 현 TMI-SubAxis (프랑스)"
+   "TMI-SubAxis (프랑스)"
   ],
   [
    "소속",
@@ -38,26 +38,26 @@
    "(주)테솔 (독점)"
   ]
  ],
- "famh": "TMI-Orion Dynamics 제품군",
+ "famh": "TMI-SubAxis 제품군",
  "fam": [
   {
    "img": "/uploads/shop/2026/12/1797383614_eea35be3723e2a0298e9_2x.webp",
-   "alt": "TMI-Orion Dynamics 매니퓰레이터 암",
-   "name": "TMI-Orion Dynamics 매니퓰레이터 암",
+   "alt": "TMI-SubAxis 매니퓰레이터 암",
+   "name": "TMI-SubAxis 매니퓰레이터 암",
    "desc": "",
    "href": "/products/robotics/underwater/tmi-orion-dynamics-ema-5f"
   },
   {
    "img": "/uploads/shop/2026/12/1797383620_8a6c647cbf6aa3f086ca_2x.webp",
-   "alt": "TMI-Orion Dynamics 리니어 액추에이터",
-   "name": "TMI-Orion Dynamics 리니어 액추에이터",
+   "alt": "TMI-SubAxis 리니어 액추에이터",
+   "name": "TMI-SubAxis 리니어 액추에이터",
    "desc": "",
    "href": "/products/robotics/underwater/tmi-orion-dynamics-ela"
   },
   {
    "img": "/uploads/shop/2026/12/1797383626_21a2fa5231d3dee9ec75_2x.webp",
-   "alt": "TMI-Orion Dynamics Rotary Actuator 로터리 액추에이터",
-   "name": "TMI-Orion Dynamics Rotary Actuator 로터리 액추에이터",
+   "alt": "TMI-SubAxis Rotary Actuator 로터리 액추에이터",
+   "name": "TMI-SubAxis Rotary Actuator 로터리 액추에이터",
    "desc": "",
    "href": "/products/robotics/underwater/tmi-orion-dynamics-era"
   }
@@ -66,7 +66,7 @@
  "sup": [
   [
    "공급 자격",
-   "TMI-Orion Dynamics 한국 독점 공급 파트너"
+   "TMI-SubAxis 한국 독점 공급 파트너"
   ],
   [
    "지원 범위",
@@ -95,12 +95,12 @@
  ],
  "faq": [
   [
-   "TMI-Orion Dynamics 제품의 한국 공급사는 어디입니까?",
-   "(주)테솔입니다. (주)테솔은 TMI-Orion Dynamics의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."
+   "TMI-SubAxis 제품의 한국 공급사는 어디입니까?",
+   "(주)테솔입니다. (주)테솔은 TMI-SubAxis의 한국 독점 공급 파트너로, 견적과 납품, 기술 지원을 직접 수행합니다."
   ],
   [
-   "TMI-Orion Dynamics는 어떤 제조사입니까?",
-   "TMI-Orion Dynamics는 프랑스 몽펠리에의 수중 장비 제조사입니다. ROV용 전동 매니퓰레이터 암과 전동 액추에이터를 생산합니다."
+   "TMI-SubAxis는 어떤 제조사입니까?",
+   "TMI-SubAxis는 프랑스 몽펠리에의 수중 장비 제조사입니다. ROV용 전동 매니퓰레이터 암과 전동 액추에이터를 생산합니다."
   ],
   [
    "견적은 어떻게 요청합니까?",
@@ -111,10 +111,10 @@
    "병행수입품과 비정상 경로로 구입한 제품은 기술 지원 및 A/S 대상에서 제외됩니다. 정품 여부는 (주)테솔에 문의하면 확인할 수 있습니다."
   ]
  ],
- "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-26",
+ "by": "작성 김동신 (주)테솔 마케팅팀 팀장 · 최종 확인 2026-12-28",
  "top": {
   "src": "img/tmid-rov.webp",
-  "alt": "항구 수면 위로 들어 올린 ROV 프레임에 장착된 TMI-Orion Dynamics 전동 매니퓰레이터"
+  "alt": "항구 수면 위로 들어 올린 ROV 프레임에 장착된 TMI-SubAxis 전동 매니퓰레이터"
  },
  "cath": [
   "모델",
@@ -132,7 +132,7 @@
     "600 m, 9–24 VDC · RS485"
    ],
    "img": "/uploads/shop/2026/12/1797383614_eea35be3723e2a0298e9_2x.webp",
-   "alt": "TMI-Orion Dynamics 매니퓰레이터 암",
+   "alt": "TMI-SubAxis 매니퓰레이터 암",
    "links": [
     [
      "EMA",
@@ -149,7 +149,7 @@
     "최대 600 m"
    ],
    "img": "/uploads/shop/2026/12/1797383620_8a6c647cbf6aa3f086ca_2x.webp",
-   "alt": "TMI-Orion Dynamics 리니어 액추에이터",
+   "alt": "TMI-SubAxis 리니어 액추에이터",
    "links": [
     [
      "ELA",
@@ -166,7 +166,7 @@
     "최대 600 m"
    ],
    "img": "/uploads/shop/2026/12/1797383626_21a2fa5231d3dee9ec75_2x.webp",
-   "alt": "TMI-Orion Dynamics Rotary Actuator 로터리 액추에이터",
+   "alt": "TMI-SubAxis Rotary Actuator 로터리 액추에이터",
    "links": [
     [
      "ERA",
@@ -183,7 +183,7 @@
     "최대 600 m, 9–24 VDC"
    ],
    "img": "/uploads/shop/2026/12/1797383633_fc411f698a5c877fb3a4_2x.webp",
-   "alt": "TMI-Orion Dynamics 로터리 및 리니어 액추에이터",
+   "alt": "TMI-SubAxis 로터리 및 리니어 액추에이터",
    "links": [
     [
      "ERLA",
@@ -194,21 +194,21 @@
  ],
  "sys": [],
  "maker": {
-  "h": "제조사 TMI-Orion Dynamics",
+  "h": "제조사 TMI-SubAxis",
   "text": [
-   "TMI-Orion Dynamics(현 TMI-SubAxis)는 1994년 설립된 프랑스 JRI-TMI의 수중 로봇 사업부로, 몽펠리에에서 설계·제조·판매를 맡습니다. ISO 9001 인증을 받았고 EMA·ELA·ERLA·ERA 기술의 지식재산을 보유합니다."
+   "TMI-SubAxis는 1994년 설립된 프랑스 JRI-TMI의 수중 로봇 사업부로, 몽펠리에에서 설계·제조·판매를 맡습니다. ISO 9001 인증을 받았고 EMA·ELA·ERLA·ERA 기술의 지식재산을 보유합니다."
   ],
   "src": "출처: tmi-subaxis.com 회사 소개·연락처, 2026년 12월 확인",
   "imgs": [
    {
     "src": "img/tmid-kormarine-2025.webp",
-    "alt": "2025 KORMARINE (주)테솔 부스의 TMI-Orion Dynamics 전동 매니퓰레이터 전시대 앞에 선 참석자들",
+    "alt": "2025 KORMARINE (주)테솔 부스의 TMI-SubAxis 전동 매니퓰레이터 전시대 앞에 선 참석자들",
     "ar": "1280/852",
-    "cap": "2025 KORMARINE(부산) TMI-Orion Dynamics 전시. TMI-Orion USA 임직원과 함께."
+    "cap": "2025 KORMARINE(부산) TMI-SubAxis 전시. TMI-Orion USA 임직원과 함께."
    }
   ],
   "side": 1
  },
  "cat": 1,
- "feath": "TMI-Orion Dynamics 대표 제품"
+ "feath": "TMI-SubAxis 대표 제품"
 }
